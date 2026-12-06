@@ -11,19 +11,19 @@ and answer-format combination. The tier reflects the full task, including hints 
 
 | Tier | Genes | Labels | Evidence | Response | Support |
 | --- | --- | --- | --- | --- | --- |
-| Easy | 4 | Random letters | Deletion list | MC | First-gene hint |
+| Easy | 4 | Random letters | Deletion table | MC | No first-gene hint |
 | Medium | 5 or 6, mixed | Dictionary word | Deletion table | FiB | Word hint; no first-gene hint |
-| Hard | 8 | Random letters | Deletion table | MC | No first-gene hint |
-| Bonus | 12 | Random letters | Deletion list | FiB | No first-gene hint |
+| Rigorous | 6 | Random letters | Deletion table | MC | No first-gene hint |
+| Bonus | 12 | Random letters | Deletion table | FiB | No first-gene hint |
 
 Titles use the shared base `Gene Order from Deletion Mutants`, with tier, gene count, labels,
-evidence, hints, and response format in parentheses. `Deletion List` means uncovered-gene lists;
-`Deletion Table` means the plus/minus experimental results, whose legend explains complementation.
+evidence, and response format in parentheses. `Deletion Table` means the plus/minus experimental
+results, whose legend explains complementation.
 
-The word and random-letter generators still accept both MC and FiB, gene-list or complementation
-evidence, and custom gene counts. These alternatives remain available through the generators;
-the catalog does not need to repeat every combination. Gene counts above six use the random-letter
-generator so dictionary availability does not constrain the puzzle.
+The website uses `deletion_mutant_random.py` and `deletion_mutant_words.py` with their
+default complementation evidence. Easy and Rigorous use their difficulty presets, and
+Bonus specifies 12 genes. Gene counts above six use random letters so dictionary
+availability does not constrain the puzzle.
 Larger maps scroll within their own panels on narrow screens, preserving readable gene labels.
 The current word selector uses 25 five-letter words and 19 six-letter words. The word generator's
 `--medium` randomly selects five or six genes per question and combines both sizes in one bank,
@@ -33,10 +33,9 @@ other dictionary anagrams. Deletion intervals and presentation also vary between
 
 ## Other chapter content
 
-- Keep the four distinct cytogenetic tasks: aneuploidy interpretation, band proximity,
-  clinical-description-to-notation, and rearrangement notation. The file named
-  `cytogenetic_notation-sub-band_notation.py` actually repeats aneuploidy interpretation;
-  remove its misleading catalog entry without deleting the generator.
+- The five cytogenetic tasks cover aneuploidy interpretation, band proximity,
+  clinical-description-to-notation, rearrangement notation, and reading the region,
+  band, sub-band, and subdivision digits in a cytoband label.
 - Keep both Chromosomal Translocation Outcomes banks. Text and Chromosome Diagrams offer
   different representations of the same orientation problem; titles identify the difference.
 - Keep balanced-translocation segregation and Robertsonian gametes: they assess meiotic

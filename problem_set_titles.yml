@@ -457,12 +457,14 @@ bbq-cytogenetic_notation-disorders-5_choices-questions.txt: Cytogenetic Notation
   Disorder Descriptions (MC)
 bbq-cytogenetic_notation-rearrangements-questions.txt: Chromosome Rearrangements from
   Cytogenetic Notation (MC)
-bbq-deletion_mutant_random-04_genes-MC-questions.txt: Gene Order from Deletion Mutants
-  (Easy, 4 Genes, Random Labels, Deletion List, With Hint, MC)
-bbq-deletion_mutant_random-08_genes-complementation-MC-questions.txt: Gene Order from
-  Deletion Mutants (Hard, 8 Genes, Random Labels, Deletion Table, MC)
-bbq-deletion_mutant_random-12_genes-FIB-questions.txt: Gene Order from Deletion Mutants
-  (Bonus, 12 Genes, Random Labels, Deletion List, FiB)
+bbq-cytogenetic_notation-sub-band_notation-questions.txt: Regions, Bands, and Subdivisions
+  from Cytoband Labels (MC)
+bbq-deletion_mutant_random-04_genes-complementation-MC-questions.txt: Gene Order from
+  Deletion Mutants (Easy, 4 Genes, Random Labels, Deletion Table, MC)
+bbq-deletion_mutant_random-06_genes-complementation-MC-questions.txt: Gene Order from
+  Deletion Mutants (Rigorous, 6 Genes, Random Labels, Deletion Table, MC)
+bbq-deletion_mutant_random-12_genes-complementation-FIB-questions.txt: Gene Order from
+  Deletion Mutants (Bonus, 12 Genes, Random Labels, Deletion Table, FiB)
 bbq-deletion_mutant_words-05-06_genes-complementation-FIB-questions.txt: Gene Order
   from Deletion Mutants (Medium, 5-6 Genes, Word Labels, Deletion Table, FiB)
 bbq-delta_g_prime_standard_state-questions.txt: Biochemical vs Chemical Standard Free
@@ -581,6 +583,8 @@ bbq-hla_genotype-2_markers-black-questions.txt: Offspring HLA Genotypes (2 Marke
   Black-and-White, MC)
 bbq-hla_genotype-3_markers-color-questions.txt: Offspring HLA Genotypes (3 Markers,
   Color, MC)
+bbq-horse_coat_pattern_inference-questions.txt: Horse Coat Genotypes from Offspring
+  Patterns (MC)
 bbq-hypothesis_statement_errors-hypotheses_partner-questions.txt: Errors in Null and
   Alternative Hypotheses for Shannon Diversity Means and Variances (MC)
 bbq-inverse_pcr_design-len_15-questions.txt: Inverse PCR Primer Selection (15 nt,
@@ -734,6 +738,8 @@ bbq-tetrad_unordered_3_gene-find_one_distance-MC-5_choices-questions.txt: Gene-P
   Map Distance from Three-Gene Unordered Tetrads (5 Choices, MC)
 bbq-tetrad_unordered_3_gene-find_one_distance-NUM-questions.txt: Gene-Pair Map Distance
   from Three-Gene Unordered Tetrads (NUM)
+bbq-tetrad_unordered_4_gene-distances_plus-questions.txt: Gene Order and Map Distances
+  from Unordered Tetrads (Bonus, 4 Genes, MULTI_FIB)
 bbq-tetrapeptide_net_charge-tetrapeptide_net_charge-5_choices-questions.txt: Tetrapeptide
   Net Charge from pKa Values (5 Choices, MC)
 bbq-thermodynamics_law_statements-questions.txt: Thermodynamics Law Statements (MC)
@@ -746,6 +752,10 @@ bbq-translate_genetic_code-MC-5_aa-5_choices-questions.txt: Genetic Code Transla
   of mRNA into Five-Amino-Acid Peptides (5 Choices, MC)
 bbq-translocation_meiosis_table-questions.txt: Gametes from Balanced Translocation
   Segregation (MA)
+bbq-two_gene_dominance_probability-questions.txt: Two-Gene Phenotype Probabilities
+  with Incomplete Dominance and Codominance (MC)
+bbq-two_gene_selected_offspring_bonus-questions.txt: Offspring Phenotype Probabilities
+  After Selection for Brightness (Bonus, MC)
 bbq-unique_cross_genotypes-genotypes-with_hint-4_genes-questions.txt: Unique Offspring
   Genotype Counts from Parental Genotypes (4 Genes, With Hint, MC)
 bbq-unique_cross_phenotypes-phenotypes-with_hint-4_genes-questions.txt: Offspring

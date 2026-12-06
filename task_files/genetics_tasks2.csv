@@ -25,6 +25,7 @@ genetics,gene_mapping,{bp_root}/inheritance-problems/gene_mapping/tetrad_unorder
 genetics,gene_mapping,{bp_root}/inheritance-problems/gene_mapping/tetrad_unordered_3_gene-distances_plus.py,,,
 genetics,gene_mapping,{bp_root}/inheritance-problems/gene_mapping/tetrad_unordered_3_gene-find_one_distance.py,--mc,,
 genetics,gene_mapping,{bp_root}/inheritance-problems/gene_mapping/tetrad_unordered_3_gene-find_one_distance.py,--num,,
+genetics,gene_mapping,{bp_root}/inheritance-problems/gene_mapping/tetrad_unordered_4_gene-distances_plus.py,,,
 ,,,,,
 genetics,population_genetics,{bp_root}/inheritance-problems/hardy_weinberg/hardy_weinberg_mc_type.py,,,
 genetics,population_genetics,{bp_root}/inheritance-problems/hardy_weinberg/hardy_weinberg_numeric.py,,,

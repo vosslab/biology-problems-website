@@ -1,6 +1,6 @@
 {
 	"name": "biology-problems-website",
-	"version": "26.10.0",
+	"version": "26.12.0",
 	"description": "Biology problems website Playwright test harness",
 	"private": true,
 	"scripts": {

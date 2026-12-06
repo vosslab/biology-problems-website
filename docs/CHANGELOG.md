@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-06
+
+### Additions and New Features
+
+- Register five genetics banks covering horse coat patterns, two-gene phenotype
+  probabilities, selected-offspring crosses, four-gene unordered tetrads, and
+  cytogenetic sub-band notation.
+
+### Fixes and Maintenance
+
+- Use the current deletion-table generators for all four genetics tiers. Use the
+  Easy and Rigorous presets for four and six genes, and keep 12 genes for Bonus.
+  Match the output filenames to the title and Bloom metadata.
+
 ## 2026-11-18
 
 ### Fixes and Maintenance
