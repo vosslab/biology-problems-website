@@ -5,7 +5,7 @@
 ## DBsubject('Biotechnology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-11-18')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -35,8 +35,8 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Biologics Control Act</span>',
       '<span style="color: #007a00; font-weight:700;">Pure Food and Drug Act</span>',
-      '<span style="color: #076dad; font-weight:700;">Food, Drug, and Cosmetic Act</span>',
       '<span style="color: #c80085; font-weight:700;">Kefauver-Harris Amendments</span>',
+      '<span style="color: #a719db; font-weight:700;">Durham-Humphrey Amendment</span>',
     ],
     'correct' => '<span style="color: #935d00; font-weight:700;">Biologics Control Act</span>',
   },
@@ -46,8 +46,8 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'example',
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Biologics Control Act</span>',
-      '<span style="color: #007a00; font-weight:700;">Pure Food and Drug Act</span>',
       '<span style="color: #076dad; font-weight:700;">Food, Drug, and Cosmetic Act</span>',
+      '<span style="color: #c80085; font-weight:700;">Kefauver-Harris Amendments</span>',
       '<span style="color: #a719db; font-weight:700;">Durham-Humphrey Amendment</span>',
     ],
     'correct' => '<span style="color: #935d00; font-weight:700;">Biologics Control Act</span>',
@@ -59,7 +59,7 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Biologics Control Act</span>',
       '<span style="color: #007a00; font-weight:700;">Pure Food and Drug Act</span>',
-      '<span style="color: #c80085; font-weight:700;">Kefauver-Harris Amendments</span>',
+      '<span style="color: #076dad; font-weight:700;">Food, Drug, and Cosmetic Act</span>',
       '<span style="color: #a719db; font-weight:700;">Durham-Humphrey Amendment</span>',
     ],
     'correct' => '<span style="color: #935d00; font-weight:700;">Biologics Control Act</span>',
@@ -70,8 +70,8 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'example',
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Biologics Control Act</span>',
-      '<span style="color: #007a00; font-weight:700;">Pure Food and Drug Act</span>',
       '<span style="color: #076dad; font-weight:700;">Food, Drug, and Cosmetic Act</span>',
+      '<span style="color: #c80085; font-weight:700;">Kefauver-Harris Amendments</span>',
       '<span style="color: #a719db; font-weight:700;">Durham-Humphrey Amendment</span>',
     ],
     'correct' => '<span style="color: #935d00; font-weight:700;">Biologics Control Act</span>',
@@ -96,7 +96,7 @@ $showPartialCorrectAnswers = 0;
       '<span style="color: #935d00; font-weight:700;">Biologics Control Act</span>',
       '<span style="color: #007a00; font-weight:700;">Pure Food and Drug Act</span>',
       '<span style="color: #076dad; font-weight:700;">Food, Drug, and Cosmetic Act</span>',
-      '<span style="color: #c80085; font-weight:700;">Kefauver-Harris Amendments</span>',
+      '<span style="color: #a719db; font-weight:700;">Durham-Humphrey Amendment</span>',
     ],
     'correct' => '<span style="color: #007a00; font-weight:700;">Pure Food and Drug Act</span>',
   },
@@ -119,7 +119,7 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Biologics Control Act</span>',
       '<span style="color: #007a00; font-weight:700;">Pure Food and Drug Act</span>',
-      '<span style="color: #076dad; font-weight:700;">Food, Drug, and Cosmetic Act</span>',
+      '<span style="color: #c80085; font-weight:700;">Kefauver-Harris Amendments</span>',
       '<span style="color: #a719db; font-weight:700;">Durham-Humphrey Amendment</span>',
     ],
     'correct' => '<span style="color: #007a00; font-weight:700;">Pure Food and Drug Act</span>',
@@ -129,8 +129,8 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'food and drug laws',
     'singular_item' => 'example',
     'choices' => [
+      '<span style="color: #935d00; font-weight:700;">Biologics Control Act</span>',
       '<span style="color: #007a00; font-weight:700;">Pure Food and Drug Act</span>',
-      '<span style="color: #076dad; font-weight:700;">Food, Drug, and Cosmetic Act</span>',
       '<span style="color: #c80085; font-weight:700;">Kefauver-Harris Amendments</span>',
       '<span style="color: #a719db; font-weight:700;">Durham-Humphrey Amendment</span>',
     ],
@@ -192,7 +192,7 @@ $showPartialCorrectAnswers = 0;
       '<span style="color: #935d00; font-weight:700;">Biologics Control Act</span>',
       '<span style="color: #007a00; font-weight:700;">Pure Food and Drug Act</span>',
       '<span style="color: #076dad; font-weight:700;">Food, Drug, and Cosmetic Act</span>',
-      '<span style="color: #a719db; font-weight:700;">Durham-Humphrey Amendment</span>',
+      '<span style="color: #c80085; font-weight:700;">Kefauver-Harris Amendments</span>',
     ],
     'correct' => '<span style="color: #076dad; font-weight:700;">Food, Drug, and Cosmetic Act</span>',
   },
@@ -214,7 +214,7 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'example',
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Biologics Control Act</span>',
-      '<span style="color: #076dad; font-weight:700;">Food, Drug, and Cosmetic Act</span>',
+      '<span style="color: #007a00; font-weight:700;">Pure Food and Drug Act</span>',
       '<span style="color: #c80085; font-weight:700;">Kefauver-Harris Amendments</span>',
       '<span style="color: #a719db; font-weight:700;">Durham-Humphrey Amendment</span>',
     ],
@@ -239,8 +239,8 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Biologics Control Act</span>',
       '<span style="color: #007a00; font-weight:700;">Pure Food and Drug Act</span>',
-      '<span style="color: #076dad; font-weight:700;">Food, Drug, and Cosmetic Act</span>',
       '<span style="color: #c80085; font-weight:700;">Kefauver-Harris Amendments</span>',
+      '<span style="color: #a719db; font-weight:700;">Durham-Humphrey Amendment</span>',
     ],
     'correct' => '<span style="color: #c80085; font-weight:700;">Kefauver-Harris Amendments</span>',
   },
@@ -261,10 +261,10 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'food and drug laws',
     'singular_item' => 'example',
     'choices' => [
+      '<span style="color: #935d00; font-weight:700;">Biologics Control Act</span>',
       '<span style="color: #007a00; font-weight:700;">Pure Food and Drug Act</span>',
       '<span style="color: #076dad; font-weight:700;">Food, Drug, and Cosmetic Act</span>',
       '<span style="color: #c80085; font-weight:700;">Kefauver-Harris Amendments</span>',
-      '<span style="color: #a719db; font-weight:700;">Durham-Humphrey Amendment</span>',
     ],
     'correct' => '<span style="color: #c80085; font-weight:700;">Kefauver-Harris Amendments</span>',
   },
@@ -275,7 +275,7 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Biologics Control Act</span>',
       '<span style="color: #007a00; font-weight:700;">Pure Food and Drug Act</span>',
-      '<span style="color: #c80085; font-weight:700;">Kefauver-Harris Amendments</span>',
+      '<span style="color: #076dad; font-weight:700;">Food, Drug, and Cosmetic Act</span>',
       '<span style="color: #a719db; font-weight:700;">Durham-Humphrey Amendment</span>',
     ],
     'correct' => '<span style="color: #a719db; font-weight:700;">Durham-Humphrey Amendment</span>',
@@ -297,8 +297,8 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'food and drug laws',
     'singular_item' => 'example',
     'choices' => [
-      '<span style="color: #935d00; font-weight:700;">Biologics Control Act</span>',
       '<span style="color: #007a00; font-weight:700;">Pure Food and Drug Act</span>',
+      '<span style="color: #076dad; font-weight:700;">Food, Drug, and Cosmetic Act</span>',
       '<span style="color: #c80085; font-weight:700;">Kefauver-Harris Amendments</span>',
       '<span style="color: #a719db; font-weight:700;">Durham-Humphrey Amendment</span>',
     ],
@@ -309,8 +309,8 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'food and drug laws',
     'singular_item' => 'example',
     'choices' => [
-      '<span style="color: #935d00; font-weight:700;">Biologics Control Act</span>',
       '<span style="color: #007a00; font-weight:700;">Pure Food and Drug Act</span>',
+      '<span style="color: #076dad; font-weight:700;">Food, Drug, and Cosmetic Act</span>',
       '<span style="color: #c80085; font-weight:700;">Kefauver-Harris Amendments</span>',
       '<span style="color: #a719db; font-weight:700;">Durham-Humphrey Amendment</span>',
     ],
@@ -323,7 +323,7 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Biologics Control Act</span>',
       '<span style="color: #007a00; font-weight:700;">Pure Food and Drug Act</span>',
-      '<span style="color: #076dad; font-weight:700;">Food, Drug, and Cosmetic Act</span>',
+      '<span style="color: #c80085; font-weight:700;">Kefauver-Harris Amendments</span>',
       '<span style="color: #a719db; font-weight:700;">Durham-Humphrey Amendment</span>',
     ],
     'correct' => '<span style="color: #a719db; font-weight:700;">Durham-Humphrey Amendment</span>',

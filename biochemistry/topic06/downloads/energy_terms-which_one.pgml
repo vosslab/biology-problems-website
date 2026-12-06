@@ -5,7 +5,7 @@
 ## DBsubject('Biochemistry')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-10-15')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -89,7 +89,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #076dad; font-weight:700;">requires&nbsp;energy&nbsp;input</span>',
   },
   {
-    'item_name' => '<strong>dehydration <span style="color: #3b7600; font-weight:700;">reactions</span></strong>',
+    'item_name' => '<strong>dehydration reactions</strong>',
     'plural_choice' => 'energy requirement categories',
     'singular_item' => 'energy term',
     'choices' => [
@@ -99,7 +99,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #076dad; font-weight:700;">requires&nbsp;energy&nbsp;input</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #a719db; font-weight:700;">formation</span> of polymers</strong>',
+    'item_name' => '<strong>formation of polymers</strong>',
     'plural_choice' => 'energy requirement categories',
     'singular_item' => 'energy term',
     'choices' => [
@@ -109,7 +109,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #076dad; font-weight:700;">requires&nbsp;energy&nbsp;input</span>',
   },
   {
-    'item_name' => '<strong>condensation <span style="color: #3b7600; font-weight:700;">reactions</span></strong>',
+    'item_name' => '<strong>condensation reactions</strong>',
     'plural_choice' => 'energy requirement categories',
     'singular_item' => 'energy term',
     'choices' => [
@@ -129,7 +129,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #076dad; font-weight:700;">requires&nbsp;energy&nbsp;input</span>',
   },
   {
-    'item_name' => '<strong>bond <span style="color: #a719db; font-weight:700;">formation</span></strong>',
+    'item_name' => '<strong>bond formation</strong>',
     'plural_choice' => 'energy requirement categories',
     'singular_item' => 'energy term',
     'choices' => [
@@ -149,7 +149,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #076dad; font-weight:700;">requires&nbsp;energy&nbsp;input</span>',
   },
   {
-    'item_name' => '<strong>polymer <span style="color: #a719db; font-weight:700;">formation</span></strong>',
+    'item_name' => '<strong>polymer formation</strong>',
     'plural_choice' => 'energy requirement categories',
     'singular_item' => 'energy term',
     'choices' => [
@@ -179,7 +179,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #076dad; font-weight:700;">requires&nbsp;energy&nbsp;input</span>',
   },
   {
-    'item_name' => '<strong>isomerization, bond rearrangement <span style="color: #3b7600; font-weight:700;">reactions</span></strong>',
+    'item_name' => '<strong>isomerization, bond rearrangement reactions</strong>',
     'plural_choice' => 'energy requirement categories',
     'singular_item' => 'energy term',
     'choices' => [
@@ -249,7 +249,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #d40000; font-weight:700;">releases&nbsp;energy</span>',
   },
   {
-    'item_name' => '<strong>hydrolysis <span style="color: #3b7600; font-weight:700;">reactions</span></strong>',
+    'item_name' => '<strong>hydrolysis reactions</strong>',
     'plural_choice' => 'energy requirement categories',
     'singular_item' => 'energy term',
     'choices' => [
@@ -269,7 +269,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #d40000; font-weight:700;">releases&nbsp;energy</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #c80085; font-weight:700;">breaking</span> bonds</strong>',
+    'item_name' => '<strong>breaking bonds</strong>',
     'plural_choice' => 'energy requirement categories',
     'singular_item' => 'energy term',
     'choices' => [
@@ -279,7 +279,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #d40000; font-weight:700;">releases&nbsp;energy</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #c80085; font-weight:700;">breaking</span> down food</strong>',
+    'item_name' => '<strong>breaking down food</strong>',
     'plural_choice' => 'energy requirement categories',
     'singular_item' => 'energy term',
     'choices' => [
@@ -289,7 +289,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #d40000; font-weight:700;">releases&nbsp;energy</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #c80085; font-weight:700;">breaking</span> down polymers</strong>',
+    'item_name' => '<strong>breaking down polymers</strong>',
     'plural_choice' => 'energy requirement categories',
     'singular_item' => 'energy term',
     'choices' => [

@@ -5,7 +5,7 @@
 ## DBsubject('Cell Biology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-10-15')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -29,7 +29,7 @@ $showPartialCorrectAnswers = 0;
 # All questions data
 @questions_data = (
   {
-    'item_name' => '<strong>a dense attachment of anchoring proteins that a provide strong adhesion <span style="color: #598231; font-weight:700;">between cells</span></strong>',
+    'item_name' => '<strong>a dense attachment of anchoring proteins that a provide strong adhesion between cells</strong>',
     'plural_choice' => 'intercellular junctions',
     'singular_item' => 'function',
     'choices' => [
@@ -53,7 +53,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #d40000; font-weight:700;">desmosome</span>',
   },
   {
-    'item_name' => '<strong>anchoring spots found all around cells that bind <span style="color: #3e3ec4; font-weight:700;">two adjacent cells</span> together</strong>',
+    'item_name' => '<strong>anchoring spots found all around cells that bind two adjacent cells together</strong>',
     'plural_choice' => 'intercellular junctions',
     'singular_item' => 'function',
     'choices' => [
@@ -77,7 +77,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #d40000; font-weight:700;">desmosome</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #7b7737; font-weight:700;">collection of protein channels</span> that allow the direct transfer of signal molecules <span style="color: #598231; font-weight:700;">between cells</span></strong>',
+    'item_name' => '<strong>collection of protein channels that allow the direct transfer of signal molecules between cells</strong>',
     'plural_choice' => 'intercellular junctions',
     'singular_item' => 'function',
     'choices' => [
@@ -89,7 +89,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #b74300; font-weight:700;">gap junction</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #7b7737; font-weight:700;">collection of protein channels</span> that facilitates passage of ions, hormones, and neurotransmitters</strong>',
+    'item_name' => '<strong>collection of protein channels that facilitates passage of ions, hormones, and neurotransmitters</strong>',
     'plural_choice' => 'intercellular junctions',
     'singular_item' => 'function',
     'choices' => [
@@ -101,7 +101,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #b74300; font-weight:700;">gap junction</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #7b7737; font-weight:700;">collection of protein channels</span> that allow for intercellular communication</strong>',
+    'item_name' => '<strong>collection of protein channels that allow for intercellular communication</strong>',
     'plural_choice' => 'intercellular junctions',
     'singular_item' => 'function',
     'choices' => [
@@ -113,7 +113,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #b74300; font-weight:700;">gap junction</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #3e3ec4; font-weight:700;">two adjacent cells</span> are connected through a <span style="color: #7b7737; font-weight:700;">collection of protein channels</span></strong>',
+    'item_name' => '<strong>two adjacent cells are connected through a collection of protein channels</strong>',
     'plural_choice' => 'intercellular junctions',
     'singular_item' => 'function',
     'choices' => [
@@ -125,7 +125,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #b74300; font-weight:700;">gap junction</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #7b7737; font-weight:700;">collection of protein channels</span> that directly connect the cytoplasm of <span style="color: #3e3ec4; font-weight:700;">two adjacent cells</span></strong>',
+    'item_name' => '<strong>collection of protein channels that directly connect the cytoplasm of two adjacent cells</strong>',
     'plural_choice' => 'intercellular junctions',
     'singular_item' => 'function',
     'choices' => [
@@ -137,7 +137,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #b74300; font-weight:700;">gap junction</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #7b7737; font-weight:700;">collection of protein channels</span> that allow electrical impulses to directly pass <span style="color: #598231; font-weight:700;">between cells</span></strong>',
+    'item_name' => '<strong>collection of protein channels that allow electrical impulses to directly pass between cells</strong>',
     'plural_choice' => 'intercellular junctions',
     'singular_item' => 'function',
     'choices' => [
@@ -149,7 +149,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #b74300; font-weight:700;">gap junction</span>',
   },
   {
-    'item_name' => '<strong>large tubes which traverse <span style="color: #b45918; font-weight:700;">cell walls</span> enabling transport and communication <span style="color: #598231; font-weight:700;">between cells</span></strong>',
+    'item_name' => '<strong>large tubes which traverse cell walls enabling transport and communication between cells</strong>',
     'plural_choice' => 'intercellular junctions',
     'singular_item' => 'function',
     'choices' => [
@@ -161,7 +161,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #935d00; font-weight:700;">plasmodesmata</span>',
   },
   {
-    'item_name' => '<strong>large tubes that pass through openings in <span style="color: #b45918; font-weight:700;">cell walls</span> linking one cell to another</strong>',
+    'item_name' => '<strong>large tubes that pass through openings in cell walls linking one cell to another</strong>',
     'plural_choice' => 'intercellular junctions',
     'singular_item' => 'function',
     'choices' => [
@@ -173,7 +173,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #935d00; font-weight:700;">plasmodesmata</span>',
   },
   {
-    'item_name' => '<strong>forms a seal between the two <span style="color: #793aaa; font-weight:700;">membranes</span> to prevent passive flow <span style="color: #598231; font-weight:700;">between cells</span></strong>',
+    'item_name' => '<strong>forms a seal between the two membranes to prevent passive flow between cells</strong>',
     'plural_choice' => 'intercellular junctions',
     'singular_item' => 'function',
     'choices' => [
@@ -185,7 +185,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #6c6c00; font-weight:700;">tight junction</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #793aaa; font-weight:700;">membranes</span> join together forming a virtual impermeable barrier to fluid</strong>',
+    'item_name' => '<strong>membranes join together forming a virtual impermeable barrier to fluid</strong>',
     'plural_choice' => 'intercellular junctions',
     'singular_item' => 'function',
     'choices' => [
@@ -197,7 +197,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #6c6c00; font-weight:700;">tight junction</span>',
   },
   {
-    'item_name' => '<strong>areas where the <span style="color: #793aaa; font-weight:700;">membranes</span> of <span style="color: #3e3ec4; font-weight:700;">two adjacent cells</span> join together to form a barrier</strong>',
+    'item_name' => '<strong>areas where the membranes of two adjacent cells join together to form a barrier</strong>',
     'plural_choice' => 'intercellular junctions',
     'singular_item' => 'function',
     'choices' => [
@@ -209,7 +209,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #6c6c00; font-weight:700;">tight junction</span>',
   },
   {
-    'item_name' => '<strong>parallel interweaving strands between two <span style="color: #793aaa; font-weight:700;">membranes</span> that greatly reduce the flow of macromolecules <span style="color: #598231; font-weight:700;">between cells</span></strong>',
+    'item_name' => '<strong>parallel interweaving strands between two membranes that greatly reduce the flow of macromolecules between cells</strong>',
     'plural_choice' => 'intercellular junctions',
     'singular_item' => 'function',
     'choices' => [
@@ -221,7 +221,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #6c6c00; font-weight:700;">tight junction</span>',
   },
   {
-    'item_name' => '<strong>outer layers of the cell <span style="color: #793aaa; font-weight:700;">membranes</span> are fused, reducing the ability of larger molecules to pass between</strong>',
+    'item_name' => '<strong>outer layers of the cell membranes are fused, reducing the ability of larger molecules to pass between</strong>',
     'plural_choice' => 'intercellular junctions',
     'singular_item' => 'function',
     'choices' => [
@@ -233,7 +233,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #6c6c00; font-weight:700;">tight junction</span>',
   },
   {
-    'item_name' => '<strong>closely associated areas of <span style="color: #3e3ec4; font-weight:700;">two adjacent cells</span> whose <span style="color: #793aaa; font-weight:700;">membranes</span> join together to form a virtually impermeable barrier to fluid</strong>',
+    'item_name' => '<strong>closely associated areas of two adjacent cells whose membranes join together to form a virtually impermeable barrier to fluid</strong>',
     'plural_choice' => 'intercellular junctions',
     'singular_item' => 'function',
     'choices' => [
@@ -245,7 +245,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #6c6c00; font-weight:700;">tight junction</span>',
   },
   {
-    'item_name' => '<strong>seal between the <span style="color: #793aaa; font-weight:700;">membranes</span> of <span style="color: #3e3ec4; font-weight:700;">two adjacent cells</span> to prevent leakage of solutes and water</strong>',
+    'item_name' => '<strong>seal between the membranes of two adjacent cells to prevent leakage of solutes and water</strong>',
     'plural_choice' => 'intercellular junctions',
     'singular_item' => 'function',
     'choices' => [

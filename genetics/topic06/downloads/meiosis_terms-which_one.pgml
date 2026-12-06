@@ -5,7 +5,7 @@
 ## DBsubject('Genetics')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-11-09')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -34,8 +34,8 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'definition',
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
-      '<span style="color: #007576; font-weight:700;">homologous</span>',
-      '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
+      '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
+      '<span style="color: #b74300; font-weight:700;">crossing over</span>',
       '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
@@ -70,9 +70,9 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'definition',
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
-      '<span style="color: #007576; font-weight:700;">homologous</span>',
+      '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
+      '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
       '<span style="color: #b74300; font-weight:700;">crossing over</span>',
-      '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
   },
@@ -83,8 +83,8 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
       '<span style="color: #007576; font-weight:700;">homologous</span>',
-      '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
       '<span style="color: #b74300; font-weight:700;">crossing over</span>',
+      '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
   },
@@ -94,8 +94,8 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'definition',
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
-      '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
-      '<span style="color: #b74300; font-weight:700;">crossing over</span>',
+      '<span style="color: #007576; font-weight:700;">homologous</span>',
+      '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
       '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
@@ -107,8 +107,8 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
       '<span style="color: #007576; font-weight:700;">homologous</span>',
-      '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
-      '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
+      '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
+      '<span style="color: #b74300; font-weight:700;">crossing over</span>',
     ],
     'correct' => '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
   },
@@ -119,7 +119,7 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
       '<span style="color: #007576; font-weight:700;">homologous</span>',
-      '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
+      '<span style="color: #b74300; font-weight:700;">crossing over</span>',
       '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #007576; font-weight:700;">homologous</span>',
@@ -129,10 +129,10 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'Meiosis terms',
     'singular_item' => 'definition',
     'choices' => [
+      '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
       '<span style="color: #007576; font-weight:700;">homologous</span>',
       '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
       '<span style="color: #b74300; font-weight:700;">crossing over</span>',
-      '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #007576; font-weight:700;">homologous</span>',
   },
@@ -141,10 +141,10 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'Meiosis terms',
     'singular_item' => 'definition',
     'choices' => [
-      '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
       '<span style="color: #007576; font-weight:700;">homologous</span>',
       '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
-      '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
+      '<span style="color: #b74300; font-weight:700;">crossing over</span>',
+      '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #007576; font-weight:700;">homologous</span>',
   },
@@ -154,9 +154,9 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'definition',
     'choices' => [
       '<span style="color: #007576; font-weight:700;">homologous</span>',
+      '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
       '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
       '<span style="color: #b74300; font-weight:700;">crossing over</span>',
-      '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #007576; font-weight:700;">homologous</span>',
   },
@@ -177,9 +177,9 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'Meiosis terms',
     'singular_item' => 'definition',
     'choices' => [
+      '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
       '<span style="color: #007576; font-weight:700;">homologous</span>',
       '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
-      '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
       '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #007576; font-weight:700;">homologous</span>',
@@ -192,7 +192,7 @@ $showPartialCorrectAnswers = 0;
       '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
       '<span style="color: #007576; font-weight:700;">homologous</span>',
       '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
-      '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
+      '<span style="color: #b74300; font-weight:700;">crossing over</span>',
     ],
     'correct' => '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
   },
@@ -204,7 +204,7 @@ $showPartialCorrectAnswers = 0;
       '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
       '<span style="color: #007576; font-weight:700;">homologous</span>',
       '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
-      '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
+      '<span style="color: #b74300; font-weight:700;">crossing over</span>',
     ],
     'correct' => '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
   },
@@ -214,9 +214,9 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'definition',
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
-      '<span style="color: #007576; font-weight:700;">homologous</span>',
       '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
-      '<span style="color: #b74300; font-weight:700;">crossing over</span>',
+      '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
+      '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
   },
@@ -237,8 +237,8 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'Meiosis terms',
     'singular_item' => 'definition',
     'choices' => [
+      '<span style="color: #007576; font-weight:700;">homologous</span>',
       '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
-      '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
       '<span style="color: #b74300; font-weight:700;">crossing over</span>',
       '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
@@ -252,7 +252,7 @@ $showPartialCorrectAnswers = 0;
       '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
       '<span style="color: #007576; font-weight:700;">homologous</span>',
       '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
-      '<span style="color: #b74300; font-weight:700;">crossing over</span>',
+      '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
   },
@@ -262,9 +262,9 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'definition',
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
-      '<span style="color: #007576; font-weight:700;">homologous</span>',
+      '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
       '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
-      '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
+      '<span style="color: #b74300; font-weight:700;">crossing over</span>',
     ],
     'correct' => '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
   },
@@ -274,8 +274,8 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'definition',
     'choices' => [
       '<span style="color: #007576; font-weight:700;">homologous</span>',
+      '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
       '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
-      '<span style="color: #b74300; font-weight:700;">crossing over</span>',
       '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
@@ -285,7 +285,7 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'Meiosis terms',
     'singular_item' => 'definition',
     'choices' => [
-      '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
+      '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
       '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
       '<span style="color: #b74300; font-weight:700;">crossing over</span>',
       '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
@@ -297,10 +297,10 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'Meiosis terms',
     'singular_item' => 'definition',
     'choices' => [
-      '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
-      '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
+      '<span style="color: #007576; font-weight:700;">homologous</span>',
       '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
       '<span style="color: #b74300; font-weight:700;">crossing over</span>',
+      '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
   },
@@ -311,8 +311,8 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
       '<span style="color: #007576; font-weight:700;">homologous</span>',
+      '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
       '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
-      '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
   },
@@ -322,9 +322,9 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'definition',
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
+      '<span style="color: #007576; font-weight:700;">homologous</span>',
       '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
       '<span style="color: #b74300; font-weight:700;">crossing over</span>',
-      '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
   },
@@ -333,9 +333,9 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'Meiosis terms',
     'singular_item' => 'definition',
     'choices' => [
-      '<span style="color: #007576; font-weight:700;">homologous</span>',
       '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
       '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
+      '<span style="color: #b74300; font-weight:700;">crossing over</span>',
       '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
@@ -345,9 +345,9 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'Meiosis terms',
     'singular_item' => 'definition',
     'choices' => [
-      '<span style="color: #007576; font-weight:700;">homologous</span>',
+      '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
+      '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
       '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
-      '<span style="color: #b74300; font-weight:700;">crossing over</span>',
       '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
@@ -357,10 +357,10 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'Meiosis terms',
     'singular_item' => 'definition',
     'choices' => [
-      '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
-      '<span style="color: #007576; font-weight:700;">homologous</span>',
       '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
+      '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
       '<span style="color: #b74300; font-weight:700;">crossing over</span>',
+      '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #b74300; font-weight:700;">crossing over</span>',
   },
@@ -370,7 +370,7 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'definition',
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
-      '<span style="color: #007576; font-weight:700;">homologous</span>',
+      '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
       '<span style="color: #b74300; font-weight:700;">crossing over</span>',
       '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
@@ -381,8 +381,8 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'Meiosis terms',
     'singular_item' => 'definition',
     'choices' => [
-      '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
       '<span style="color: #007576; font-weight:700;">homologous</span>',
+      '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
       '<span style="color: #b74300; font-weight:700;">crossing over</span>',
       '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
@@ -417,10 +417,10 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'Meiosis terms',
     'singular_item' => 'definition',
     'choices' => [
+      '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
       '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
       '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
       '<span style="color: #b74300; font-weight:700;">crossing over</span>',
-      '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #b74300; font-weight:700;">crossing over</span>',
   },
@@ -430,7 +430,7 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'definition',
     'choices' => [
       '<span style="color: #007576; font-weight:700;">homologous</span>',
-      '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
+      '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
       '<span style="color: #b74300; font-weight:700;">crossing over</span>',
       '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
@@ -443,7 +443,7 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
       '<span style="color: #007576; font-weight:700;">homologous</span>',
-      '<span style="color: #b74300; font-weight:700;">crossing over</span>',
+      '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
       '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
@@ -453,8 +453,8 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'Meiosis terms',
     'singular_item' => 'definition',
     'choices' => [
-      '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
       '<span style="color: #007576; font-weight:700;">homologous</span>',
+      '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
       '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
       '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
@@ -465,9 +465,9 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'Meiosis terms',
     'singular_item' => 'definition',
     'choices' => [
-      '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
-      '<span style="color: #007576; font-weight:700;">homologous</span>',
       '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
+      '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
+      '<span style="color: #b74300; font-weight:700;">crossing over</span>',
       '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
@@ -479,7 +479,7 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
       '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
-      '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
+      '<span style="color: #b74300; font-weight:700;">crossing over</span>',
       '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
@@ -489,9 +489,9 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'Meiosis terms',
     'singular_item' => 'definition',
     'choices' => [
-      '<span style="color: #007576; font-weight:700;">homologous</span>',
-      '<span style="color: #cc0066; font-weight:700;">synapsis</span>',
+      '<span style="color: #d40000; font-weight:700;">homologous chromosomes</span>',
       '<span style="color: #003fff; font-weight:700;">sister chromatids</span>',
+      '<span style="color: #b74300; font-weight:700;">crossing over</span>',
       '<span style="color: #935d00; font-weight:700;">chiasmata</span>',
     ],
     'correct' => '<span style="color: #935d00; font-weight:700;">chiasmata</span>',

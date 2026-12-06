@@ -5,7 +5,7 @@
 ## DBsubject('Molecular Biology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-10-15')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -29,7 +29,7 @@ $showPartialCorrectAnswers = 0;
 # All questions data
 @questions_data = (
   {
-    'item_name' => '<strong>DNA <span style="color: #3b7600; font-weight:700;">polymerase</span></strong>',
+    'item_name' => '<strong>DNA polymerase</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -81,7 +81,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #0067cc; font-weight:700;">DNA replication</span>',
   },
   {
-    'item_name' => '<strong>leading <span style="color: #6c6c00; font-weight:700;">strand</span></strong>',
+    'item_name' => '<strong>leading strand</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -94,7 +94,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #0067cc; font-weight:700;">DNA replication</span>',
   },
   {
-    'item_name' => '<strong>lagging <span style="color: #6c6c00; font-weight:700;">strand</span></strong>',
+    'item_name' => '<strong>lagging strand</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -185,7 +185,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #0067cc; font-weight:700;">DNA replication</span>',
   },
   {
-    'item_name' => '<strong>single-<span style="color: #6c6c00; font-weight:700;">stranded</span> binding proteins</strong>',
+    'item_name' => '<strong>single-stranded binding proteins</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -276,7 +276,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #0067cc; font-weight:700;">DNA replication</span>',
   },
   {
-    'item_name' => '<strong>daughter DNA <span style="color: #6c6c00; font-weight:700;">strand</span></strong>',
+    'item_name' => '<strong>daughter DNA strand</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -341,7 +341,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #0067cc; font-weight:700;">DNA replication</span>',
   },
   {
-    'item_name' => '<strong>RNA <span style="color: #3b7600; font-weight:700;">polymerase</span></strong>',
+    'item_name' => '<strong>RNA polymerase</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -354,7 +354,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #d40000; font-weight:700;">RNA transcription</span>',
   },
   {
-    'item_name' => '<strong>RNA <span style="color: #3b7600; font-weight:700;">polymerase</span> II</strong>',
+    'item_name' => '<strong>RNA polymerase II</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -367,7 +367,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #d40000; font-weight:700;">RNA transcription</span>',
   },
   {
-    'item_name' => '<strong>-35 and -10 <span style="color: #007576; font-weight:700;">promoter</span> regions</strong>',
+    'item_name' => '<strong>-35 and -10 promoter regions</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -393,7 +393,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #d40000; font-weight:700;">RNA transcription</span>',
   },
   {
-    'item_name' => '<strong>-35 <span style="color: #007576; font-weight:700;">promoter</span> region</strong>',
+    'item_name' => '<strong>-35 promoter region</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -406,7 +406,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #d40000; font-weight:700;">RNA transcription</span>',
   },
   {
-    'item_name' => '<strong>-75 and -25 <span style="color: #007576; font-weight:700;">promoter</span> regions</strong>',
+    'item_name' => '<strong>-75 and -25 promoter regions</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -445,7 +445,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #d40000; font-weight:700;">RNA transcription</span>',
   },
   {
-    'item_name' => '<strong>non-template or coding <span style="color: #6c6c00; font-weight:700;">strand</span></strong>',
+    'item_name' => '<strong>non-template or coding strand</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -484,7 +484,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #d40000; font-weight:700;">RNA transcription</span>',
   },
   {
-    'item_name' => '<strong>template <span style="color: #6c6c00; font-weight:700;">strand</span></strong>',
+    'item_name' => '<strong>template strand</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -497,7 +497,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #d40000; font-weight:700;">RNA transcription</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #003fff; font-weight:700;">terminator</span></strong>',
+    'item_name' => '<strong>terminator</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -510,7 +510,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #d40000; font-weight:700;">RNA transcription</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #003fff; font-weight:700;">terminator</span> sequence</strong>',
+    'item_name' => '<strong>terminator sequence</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -549,7 +549,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #d40000; font-weight:700;">RNA transcription</span>',
   },
   {
-    'item_name' => '<strong>proximal <span style="color: #007576; font-weight:700;">promoter</span> elements</strong>',
+    'item_name' => '<strong>proximal promoter elements</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -562,7 +562,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #d40000; font-weight:700;">RNA transcription</span>',
   },
   {
-    'item_name' => '<strong>distal <span style="color: #007576; font-weight:700;">promoter</span> elements</strong>',
+    'item_name' => '<strong>distal promoter elements</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -627,7 +627,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #cc0066; font-weight:700;">mRNA processing</span>',
   },
   {
-    'item_name' => '<strong>poly-A <span style="color: #3b7600; font-weight:700;">polymerase</span></strong>',
+    'item_name' => '<strong>poly-A polymerase</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -666,7 +666,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #cc0066; font-weight:700;">mRNA processing</span>',
   },
   {
-    'item_name' => '<strong>removes <span style="color: #00775f; font-weight:700;">introns</span> and joins exons</strong>',
+    'item_name' => '<strong>removes introns and joins exons</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -692,7 +692,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #cc0066; font-weight:700;">mRNA processing</span>',
   },
   {
-    'item_name' => '<strong>GT-AG <span style="color: #00775f; font-weight:700;">introns</span></strong>',
+    'item_name' => '<strong>GT-AG introns</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -705,7 +705,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #cc0066; font-weight:700;">mRNA processing</span>',
   },
   {
-    'item_name' => '<strong>group I self-splicing <span style="color: #00775f; font-weight:700;">introns</span></strong>',
+    'item_name' => '<strong>group I self-splicing introns</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -744,7 +744,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #cc0066; font-weight:700;">mRNA processing</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #00775f; font-weight:700;">introns</span> are cut out</strong>',
+    'item_name' => '<strong>introns are cut out</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -757,7 +757,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #cc0066; font-weight:700;">mRNA processing</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #00775f; font-weight:700;">introns</span> are removed</strong>',
+    'item_name' => '<strong>introns are removed</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -796,7 +796,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #cc0066; font-weight:700;">mRNA processing</span>',
   },
   {
-    'item_name' => '<strong>anti-<span style="color: #c80085; font-weight:700;">codon</span> recognition for <span style="color: #935d00; font-weight:700;">amino acid</span> <span style="color: #076dad; font-weight:700;">attachment</span></strong>',
+    'item_name' => '<strong>anti-codon recognition for amino acid attachment</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -809,7 +809,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #b74300; font-weight:700;">tRNA charging</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #a719db; font-weight:700;">synthetase</span> enzymes</strong>',
+    'item_name' => '<strong>synthetase enzymes</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -822,7 +822,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #b74300; font-weight:700;">tRNA charging</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #076dad; font-weight:700;">attachment</span> of <span style="color: #935d00; font-weight:700;">amino acid</span> to tRNA</strong>',
+    'item_name' => '<strong>attachment of amino acid to tRNA</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -835,7 +835,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #b74300; font-weight:700;">tRNA charging</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #076dad; font-weight:700;">attachment</span> of <span style="color: #935d00; font-weight:700;">amino acid</span> to CCA tail</strong>',
+    'item_name' => '<strong>attachment of amino acid to CCA tail</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -848,7 +848,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #b74300; font-weight:700;">tRNA charging</span>',
   },
   {
-    'item_name' => '<strong>tRNA binds to the <span style="color: #a719db; font-weight:700;">synthetase</span></strong>',
+    'item_name' => '<strong>tRNA binds to the synthetase</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -861,7 +861,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #b74300; font-weight:700;">tRNA charging</span>',
   },
   {
-    'item_name' => '<strong>correct match between a tRNA and an <span style="color: #935d00; font-weight:700;">amino acid</span></strong>',
+    'item_name' => '<strong>correct match between a tRNA and an amino acid</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -874,7 +874,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #b74300; font-weight:700;">tRNA charging</span>',
   },
   {
-    'item_name' => '<strong>creates aminoacyl-tRNA <span style="color: #a719db; font-weight:700;">synthetase</span></strong>',
+    'item_name' => '<strong>creates aminoacyl-tRNA synthetase</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -900,7 +900,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #b74300; font-weight:700;">tRNA charging</span>',
   },
   {
-    'item_name' => '<strong>start <span style="color: #c80085; font-weight:700;">codon</span></strong>',
+    'item_name' => '<strong>start codon</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -913,7 +913,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #007a00; font-weight:700;">Protein translation</span>',
   },
   {
-    'item_name' => '<strong>AUG start <span style="color: #c80085; font-weight:700;">codon</span></strong>',
+    'item_name' => '<strong>AUG start codon</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -926,7 +926,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #007a00; font-weight:700;">Protein translation</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #c80085; font-weight:700;">codons</span>, triplets of bases</strong>',
+    'item_name' => '<strong>codons, triplets of bases</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -952,7 +952,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #007a00; font-weight:700;">Protein translation</span>',
   },
   {
-    'item_name' => '<strong>stop <span style="color: #c80085; font-weight:700;">codon</span></strong>',
+    'item_name' => '<strong>stop codon</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -965,7 +965,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #007a00; font-weight:700;">Protein translation</span>',
   },
   {
-    'item_name' => '<strong>UAA, UAG, UGA stop <span style="color: #c80085; font-weight:700;">codons</span></strong>',
+    'item_name' => '<strong>UAA, UAG, UGA stop codons</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -991,7 +991,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #007a00; font-weight:700;">Protein translation</span>',
   },
   {
-    'item_name' => '<strong>mRNA <span style="color: #c80085; font-weight:700;">codon</span> recognition by tRNA</strong>',
+    'item_name' => '<strong>mRNA codon recognition by tRNA</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -1004,7 +1004,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #007a00; font-weight:700;">Protein translation</span>',
   },
   {
-    'item_name' => '<strong>mRNA <span style="color: #c80085; font-weight:700;">codon</span> recognition</strong>',
+    'item_name' => '<strong>mRNA codon recognition</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -1030,7 +1030,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #007a00; font-weight:700;">Protein translation</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #c80085; font-weight:700;">codon</span>/anti-<span style="color: #c80085; font-weight:700;">codon</span> binding</strong>',
+    'item_name' => '<strong>codon/anti-codon binding</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -1199,7 +1199,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #007a00; font-weight:700;">Protein translation</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #cc0066; font-weight:700;">translocation</span></strong>',
+    'item_name' => '<strong>translocation</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -1212,7 +1212,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #007a00; font-weight:700;">Protein translation</span>',
   },
   {
-    'item_name' => '<strong>tRNA <span style="color: #cc0066; font-weight:700;">translocation</span></strong>',
+    'item_name' => '<strong>tRNA translocation</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [
@@ -1225,7 +1225,7 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #007a00; font-weight:700;">Protein translation</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #cc0066; font-weight:700;">translocation</span> of peptidyl-tRNA</strong>',
+    'item_name' => '<strong>translocation of peptidyl-tRNA</strong>',
     'plural_choice' => 'stages in the central dogma of biology',
     'singular_item' => 'related terminology',
     'choices' => [

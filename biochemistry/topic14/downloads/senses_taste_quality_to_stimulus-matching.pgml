@@ -5,7 +5,7 @@
 ## DBsubject('Cell Biology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-10-15')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -119,11 +119,11 @@ push(@answers, (map { $_->[1] } @q_and_a));
 # HTML-safe answer labels
 # -------------------------------
 %answer_html = (
-  'Sweet' => 'Sweet',
-  'Umami' => 'Umami',
-  'Sour' => 'Sour',
-  'Salty' => 'Salty',
-  'Bitter' => 'Bitter',
+  'Sweet' => '<span style="color: #935d00; font-weight:700;">Sweet</span>',
+  'Umami' => '<span style="color: #007a00; font-weight:700;">Umami</span>',
+  'Sour' => '<span style="color: #076dad; font-weight:700;">Sour</span>',
+  'Salty' => '<span style="color: #a719db; font-weight:700;">Salty</span>',
+  'Bitter' => '<span style="color: #c80085; font-weight:700;">Bitter</span>',
 );
 
 @answers_sorted_html = map { $answer_html{$_} || $_ } @answers_sorted;
@@ -157,6 +157,7 @@ my @answer_letters_with_blank = ('', @answer_letters);
 # -------------------------------
 HEADER_TEXT(<<END_STYLE);
 <style>
+.pgml-bold { font-weight: 700; }
 .two-column {
     display: flex;
 	flex-wrap: wrap;

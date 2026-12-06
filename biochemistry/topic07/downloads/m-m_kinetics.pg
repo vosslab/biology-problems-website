@@ -6,7 +6,7 @@
 ## DBsubject('Biochemistry')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-10-15')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -29,7 +29,7 @@ $showPartialCorrectAnswers = 1;
 
 @true_groups = (
   [
-    'The <span style="color: #c80085; font-weight:700;">reaction rate</span> is <span style="color: #007a00; font-weight:700;">proportional</span> to the substrate <span style="color: #d40000; font-weight:700;">concentration</span>.',
+    'The <span style="color: #c80085; font-weight:700;">reaction rate</span> is proportional to the substrate concentration.',
   ],
   [
     '<span style="color: #076dad; font-weight:700;">M-M kinetics</span> assumes the enzyme has a single active site.',
@@ -39,9 +39,9 @@ $showPartialCorrectAnswers = 1;
     '<span style="color: #076dad; font-weight:700;">M-M kinetics</span> was developed by German biochemist Leonor Michaelis and Canadian physician Maud Menten in 1913.',
   ],
   [
-    '<span style="color: #076dad; font-weight:700;">M-M kinetics</span> assumes a quasi-steady state, that the <span style="color: #3b7600; font-weight:700;">enzyme-substrate complex [ES]</span> is <span style="color: #a719db; font-weight:700;">constant</span>.',
-    '<span style="color: #076dad; font-weight:700;">M-M kinetics</span> assumes that the change in <span style="color: #d40000; font-weight:700;">concentration</span> of <span style="color: #3b7600; font-weight:700;">enzyme-substrate complex [ES]</span> does NOT change.',
-    '<span style="color: #076dad; font-weight:700;">M-M kinetics</span> assumes that the <span style="color: #d40000; font-weight:700;">concentration</span> of <span style="color: #3b7600; font-weight:700;">enzyme-substrate complex [ES]</span> is <span style="color: #a719db; font-weight:700;">constant</span>.',
+    '<span style="color: #076dad; font-weight:700;">M-M kinetics</span> assumes a quasi-steady state, that the <span style="color: #3b7600; font-weight:700;">enzyme-substrate complex [ES]</span> is constant.',
+    '<span style="color: #076dad; font-weight:700;">M-M kinetics</span> assumes that the change in concentration of <span style="color: #3b7600; font-weight:700;">enzyme-substrate complex [ES]</span> does NOT change.',
+    '<span style="color: #076dad; font-weight:700;">M-M kinetics</span> assumes that the concentration of <span style="color: #3b7600; font-weight:700;">enzyme-substrate complex [ES]</span> is constant.',
     '<span style="color: #076dad; font-weight:700;">M-M kinetics</span> assumes that the rate of breaking the <span style="color: #3b7600; font-weight:700;">enzyme-substrate complex [ES]</span> is equal to the rate of its formation.',
   ],
   [
@@ -53,22 +53,22 @@ $showPartialCorrectAnswers = 1;
     '<span style="color: #076dad; font-weight:700;">M-M kinetics</span> assumes that the product is NOT available and there is no measureable reverse <span style="color: #c80085; font-weight:700;">reaction rate</span>.',
   ],
   [
-    'When the substrate <span style="color: #d40000; font-weight:700;">concentration</span>, [S], is much larger than K<sub>M</sub>, the <span style="color: #c80085; font-weight:700;">reaction rate</span> is <span style="color: #a719db; font-weight:700;">constant</span>.',
-    'When the substrate <span style="color: #d40000; font-weight:700;">concentration</span>, [S], is much smaller than K<sub>M</sub>, the <span style="color: #c80085; font-weight:700;">reaction rate</span> is linear.',
+    'When the substrate concentration, [S], is much larger than K<sub>M</sub>, the <span style="color: #c80085; font-weight:700;">reaction rate</span> is constant.',
+    'When the substrate concentration, [S], is much smaller than K<sub>M</sub>, the <span style="color: #c80085; font-weight:700;">reaction rate</span> is linear.',
   ],
 );
 @false_groups = (
   [
-    'The <span style="color: #c80085; font-weight:700;">reaction rate</span> is <span style="color: #007a00; font-weight:700;">proportional</span> to the product <span style="color: #d40000; font-weight:700;">concentration</span>.',
+    'The <span style="color: #c80085; font-weight:700;">reaction rate</span> is proportional to the product concentration.',
   ],
   [
     '<span style="color: #076dad; font-weight:700;">M-M kinetics</span> was developed by American linguist Laura Michaelis and Belgian cyclist Milan Menten in 1913.',
     '<span style="color: #076dad; font-weight:700;">M-M kinetics</span> was developed by Greek economist Leo Michelis and Dutch bobsledder Hubert Menten in 1913.',
   ],
   [
-    '<span style="color: #076dad; font-weight:700;">M-M kinetics</span> assumes that the <span style="color: #b74300; font-weight:700;">enzyme-product complex [EP]</span> is <span style="color: #a719db; font-weight:700;">constant</span>.',
-    '<span style="color: #076dad; font-weight:700;">M-M kinetics</span> assumes that the change in <span style="color: #d40000; font-weight:700;">concentration</span> of <span style="color: #b74300; font-weight:700;">enzyme-product complex [EP]</span> does NOT change.',
-    '<span style="color: #076dad; font-weight:700;">M-M kinetics</span> assumes that the <span style="color: #d40000; font-weight:700;">concentration</span> of <span style="color: #b74300; font-weight:700;">enzyme-product complex [EP]</span> is <span style="color: #a719db; font-weight:700;">constant</span>.',
+    '<span style="color: #076dad; font-weight:700;">M-M kinetics</span> assumes that the <span style="color: #b74300; font-weight:700;">enzyme-product complex [EP]</span> is constant.',
+    '<span style="color: #076dad; font-weight:700;">M-M kinetics</span> assumes that the change in concentration of <span style="color: #b74300; font-weight:700;">enzyme-product complex [EP]</span> does NOT change.',
+    '<span style="color: #076dad; font-weight:700;">M-M kinetics</span> assumes that the concentration of <span style="color: #b74300; font-weight:700;">enzyme-product complex [EP]</span> is constant.',
     '<span style="color: #076dad; font-weight:700;">M-M kinetics</span> assumes that the rate of breaking the <span style="color: #b74300; font-weight:700;">enzyme-product complex [EP]</span> is equal to the rate of its formation.',
   ],
   [
@@ -80,8 +80,8 @@ $showPartialCorrectAnswers = 1;
     '<span style="color: #076dad; font-weight:700;">M-M kinetics</span> assumes that the substrate is NOT available and there is no measureable reverse <span style="color: #c80085; font-weight:700;">reaction rate</span>.',
   ],
   [
-    'When the substrate <span style="color: #d40000; font-weight:700;">concentration</span>, [S], is much larger than K<sub>M</sub>, the <span style="color: #c80085; font-weight:700;">reaction rate</span> is linear.',
-    'When the substrate <span style="color: #d40000; font-weight:700;">concentration</span>, [S], is much smaller than K<sub>M</sub>, the <span style="color: #c80085; font-weight:700;">reaction rate</span> is <span style="color: #a719db; font-weight:700;">constant</span>.',
+    'When the substrate concentration, [S], is much larger than K<sub>M</sub>, the <span style="color: #c80085; font-weight:700;">reaction rate</span> is linear.',
+    'When the substrate concentration, [S], is much smaller than K<sub>M</sub>, the <span style="color: #c80085; font-weight:700;">reaction rate</span> is constant.',
   ],
 );
 

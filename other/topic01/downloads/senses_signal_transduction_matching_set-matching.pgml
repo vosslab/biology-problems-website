@@ -5,7 +5,7 @@
 ## DBsubject('Cell Biology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-10-15')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -29,17 +29,17 @@ our @ALPHABET = ('A' .. 'Z');
   'Olfactory receptor (GPCR)' => [
     'Receptor that binds odorants and activates G proteins',
     'GPCR that initiates olfactory signaling in sensory neurons',
-    'Odorant-activated GPCR upstream of cAMP production',
+    'Odorant-activated GPCR upstream of <span style="color: #775800; font-weight:700;">cAMP</span> production',
   ],
   'G<sub>olf</sub>' => [
     'Olfactory G protein that activates adenylyl cyclase',
-    'G protein coupling olfactory receptors to cAMP signaling',
+    'G protein coupling olfactory receptors to <span style="color: #775800; font-weight:700;">cAMP</span> signaling',
     'Heterotrimeric G protein used in olfactory GPCR pathways',
   ],
   'Adenylyl cyclase (AC3)' => [
-    'Enzyme that converts ATP to cAMP in olfactory neurons',
-    'Enzyme that produces cAMP as a second messenger',
-    'ATP-to-cAMP enzyme downstream of G<sub>olf</sub>',
+    'Enzyme that converts ATP to <span style="color: #775800; font-weight:700;">cAMP</span> in olfactory neurons',
+    'Enzyme that produces <span style="color: #775800; font-weight:700;">cAMP</span> as a second messenger',
+    'ATP-to-<span style="color: #775800; font-weight:700;">cAMP</span> enzyme downstream of <span style="color: #993e11; font-weight:700;">G<sub>olf</sub></span>',
   ],
   'cAMP' => [
     'Second messenger made from ATP that rises during odor detection',
@@ -57,19 +57,19 @@ our @ALPHABET = ('A' .. 'Z');
     'Heterotrimeric G protein in taste receptor signaling',
   ],
   'Phospholipase C-&beta;2 (PLC-&beta;2)' => [
-    'Enzyme that cleaves PIP<sub>2</sub> to generate IP<sub>3</sub>',
+    'Enzyme that cleaves PIP<sub>2</sub> to generate <span style="color: #006e59; font-weight:700;">IP<sub>3</sub></span>',
     'PIP<sub>2</sub>-cleaving enzyme in bitter, sweet, and umami taste signaling',
-    'Enzyme that produces IP<sub>3</sub> downstream of taste GPCRs',
+    'Enzyme that produces <span style="color: #006e59; font-weight:700;">IP<sub>3</sub></span> downstream of taste GPCRs',
   ],
   'IP<sub>3</sub>' => [
     'Second messenger that triggers Ca<sup>2+</sup> release from ER stores',
     'Diffusible messenger that raises cytosolic Ca<sup>2+</sup> in taste cells',
-    'Molecule that opens IP<sub>3</sub> receptors on internal Ca<sup>2+</sup> stores',
+    'Molecule that opens <span style="color: #006e59; font-weight:700;">IP<sub>3</sub></span> receptors on internal Ca<sup>2+</sup> stores',
   ],
   'TRPM5' => [
     'Cation channel activated downstream of Ca<sup>2+</sup> signaling in taste cells',
     'Channel that helps depolarize taste receptor cells after GPCR activation',
-    'Ion channel involved in taste transduction downstream of IP<sub>3</sub>',
+    'Ion channel involved in taste transduction downstream of <span style="color: #006e59; font-weight:700;">IP<sub>3</sub></span>',
   ],
   'Rhodopsin' => [
     'Opsin plus retinal that activates transducin when retinal isomerizes',
@@ -78,13 +78,13 @@ our @ALPHABET = ('A' .. 'Z');
   ],
   'Transducin' => [
     'G protein that activates PDE6 in rod phototransduction',
-    'Rod G protein linking rhodopsin to cGMP breakdown',
+    'Rod G protein linking rhodopsin to <span style="color: #4f49c6; font-weight:700;">cGMP</span> breakdown',
     'Heterotrimeric G protein in the visual cascade',
   ],
   'Phosphodiesterase 6 (PDE6)' => [
-    'Enzyme that hydrolyzes cGMP in rods after light activation',
-    'Enzyme that lowers cGMP concentration during phototransduction',
-    'cGMP-degrading enzyme downstream of transducin',
+    'Enzyme that hydrolyzes <span style="color: #4f49c6; font-weight:700;">cGMP</span> in rods after light activation',
+    'Enzyme that lowers <span style="color: #4f49c6; font-weight:700;">cGMP</span> concentration during phototransduction',
+    '<span style="color: #4f49c6; font-weight:700;">cGMP</span>-degrading enzyme downstream of transducin',
   ],
   'cGMP' => [
     'Second messenger that keeps rod CNG channels open in the dark',
@@ -92,9 +92,9 @@ our @ALPHABET = ('A' .. 'Z');
     'Cyclic nucleotide that gates rod outer segment ion channels',
   ],
   'CNG channel (rod outer segment)' => [
-    'Ion channel that closes when cGMP falls, hyperpolarizing the rod',
-    'cGMP-gated channel that is open in darkness and closes in light',
-    'Rod channel controlled by cGMP levels',
+    'Ion channel that closes when <span style="color: #4f49c6; font-weight:700;">cGMP</span> falls, hyperpolarizing the rod',
+    '<span style="color: #4f49c6; font-weight:700;">cGMP</span>-gated channel that is open in darkness and closes in light',
+    'Rod channel controlled by <span style="color: #4f49c6; font-weight:700;">cGMP</span> levels',
   ],
   'Tip link (hair cell bundle)' => [
     'Mechanical tether that transmits force to open mechanotransduction channels',
@@ -185,22 +185,22 @@ push(@answers, (map { $_->[1] } @q_and_a));
 # HTML-safe answer labels
 # -------------------------------
 %answer_html = (
-  'Olfactory receptor (GPCR)' => 'Olfactory receptor (GPCR)',
-  'G<sub>olf</sub>' => 'G<sub>olf</sub>',
-  'Adenylyl cyclase (AC3)' => 'Adenylyl cyclase (AC3)',
-  'cAMP' => 'cAMP',
-  'CNG channel (olfactory)' => 'CNG channel (olfactory)',
-  'Gustducin' => 'Gustducin',
-  'Phospholipase C-&beta;2 (PLC-&beta;2)' => 'Phospholipase C-&beta;2 (PLC-&beta;2)',
-  'IP<sub>3</sub>' => 'IP<sub>3</sub>',
-  'TRPM5' => 'TRPM5',
-  'Rhodopsin' => 'Rhodopsin',
-  'Transducin' => 'Transducin',
-  'Phosphodiesterase 6 (PDE6)' => 'Phosphodiesterase 6 (PDE6)',
-  'cGMP' => 'cGMP',
-  'CNG channel (rod outer segment)' => 'CNG channel (rod outer segment)',
-  'Tip link (hair cell bundle)' => 'Tip link (hair cell bundle)',
-  'Mechanotransduction channel (hair cell MET channel)' => 'Mechanotransduction channel (hair cell MET channel)',
+  'Olfactory receptor (GPCR)' => '<span style="color: #a0303a; font-weight:700;">Olfactory receptor (GPCR)</span>',
+  'G<sub>olf</sub>' => '<span style="color: #993e11; font-weight:700;">G<sub>olf</sub></span>',
+  'Adenylyl cyclase (AC3)' => '<span style="color: #884e00; font-weight:700;">Adenylyl cyclase (AC3)</span>',
+  'cAMP' => '<span style="color: #775800; font-weight:700;">cAMP</span>',
+  'CNG channel (olfactory)' => '<span style="color: #656100; font-weight:700;">CNG channel (olfactory)</span>',
+  'Gustducin' => '<span style="color: #4b6920; font-weight:700;">Gustducin</span>',
+  'Phospholipase C-&beta;2 (PLC-&beta;2)' => '<span style="color: #286e3e; font-weight:700;">Phospholipase C-&beta;2 (PLC-&beta;2)</span>',
+  'IP<sub>3</sub>' => '<span style="color: #006e59; font-weight:700;">IP<sub>3</sub></span>',
+  'TRPM5' => '<span style="color: #006b6d; font-weight:700;">TRPM5</span>',
+  'Rhodopsin' => '<span style="color: #00697e; font-weight:700;">Rhodopsin</span>',
+  'Transducin' => '<span style="color: #186490; font-weight:700;">Transducin</span>',
+  'Phosphodiesterase 6 (PDE6)' => '<span style="color: #315da4; font-weight:700;">Phosphodiesterase 6 (PDE6)</span>',
+  'cGMP' => '<span style="color: #4f49c6; font-weight:700;">cGMP</span>',
+  'CNG channel (rod outer segment)' => '<span style="color: #7342a6; font-weight:700;">CNG channel (rod outer segment)</span>',
+  'Tip link (hair cell bundle)' => '<span style="color: #8e3090; font-weight:700;">Tip link (hair cell bundle)</span>',
+  'Mechanotransduction channel (hair cell MET channel)' => '<span style="color: #943864; font-weight:700;">Mechanotransduction channel (hair cell MET channel)</span>',
 );
 
 @answers_sorted_html = map { $answer_html{$_} || $_ } @answers_sorted;
@@ -234,6 +234,7 @@ my @answer_letters_with_blank = ('', @answer_letters);
 # -------------------------------
 HEADER_TEXT(<<END_STYLE);
 <style>
+.pgml-bold { font-weight: 700; }
 .two-column {
     display: flex;
 	flex-wrap: wrap;

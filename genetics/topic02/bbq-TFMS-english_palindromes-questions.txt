@@ -1,50 +1,50 @@
-MC	<p>8e8b_28a8</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Pop	Incorrect	mirror	Correct	Noon	Incorrect	Stats	Incorrect	Madam	Incorrect
-MC	<p>8e8b_10fd</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Stats	Incorrect	Radar	Incorrect	Noon	Incorrect	Redder	Incorrect	suns	Correct
-MC	<p>8e8b_b438</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Pop	Incorrect	Sos	Incorrect	Madam	Incorrect	Redder	Incorrect	bop	Correct
-MC	<p>8e8b_2cf9</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Redder	Incorrect	Mom	Incorrect	Solos	Incorrect	Stats	Incorrect	dog	Correct
-MC	<p>8e8b_fdc5</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Stats	Incorrect	Refer	Incorrect	Rotator	Incorrect	Rotor	Incorrect	yeah	Correct
-MC	<p>8741_0b59</p> Which one of the following English words is a palindrome?	mirror	Incorrect	leaves	Incorrect	Level	Correct	wog	Incorrect	bid	Incorrect
-MC	<p>8741_a20c</p> Which one of the following English words is a palindrome?	dodo	Incorrect	bop	Incorrect	Civic	Correct	roto	Incorrect	mirror	Incorrect
-MC	<p>8e8b_8261</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Madam	Incorrect	Racecar	Incorrect	joy	Correct	Radar	Incorrect	Rotor	Incorrect
-MC	<p>8741_4098</p> Which one of the following English words is a palindrome?	mirror	Incorrect	solo	Incorrect	Racecar	Correct	bid	Incorrect	Rattat	Incorrect
-MC	<p>8741_77c0</p> Which one of the following English words is a palindrome?	dollop	Incorrect	bud	Incorrect	Pop	Correct	mirror	Incorrect	civil	Incorrect
-MC	<p>8741_40bd</p> Which one of the following English words is a palindrome?	mirror	Incorrect	dollop	Incorrect	solo	Incorrect	Stat	Incorrect	Civic	Correct
-MC	<p>8e8b_75a9</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Kayak	Incorrect	leaves	Correct	Solos	Incorrect	Mom	Incorrect	Madam	Incorrect
-MC	<p>8741_f244</p> Which one of the following English words is a palindrome?	bid	Incorrect	dob	Incorrect	solo	Incorrect	dop	Incorrect	Rotator	Correct
-MC	<p>8e8b_5742</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	mirror	Correct	Level	Incorrect	Pop	Incorrect	Racecar	Incorrect	Kayak	Incorrect
-MC	<p>8e8b_14f5</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Noon	Incorrect	suns	Correct	Sos	Incorrect	Solos	Incorrect	Pop	Incorrect
-MC	<p>8e8b_0f2f</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Madam	Incorrect	Anna	Incorrect	yeah	Correct	Stats	Incorrect	Noon	Incorrect
-MC	<p>8741_dc59</p> Which one of the following English words is a palindrome?	yeah	Incorrect	lima	Incorrect	mow	Incorrect	joy	Incorrect	Madam	Correct
-MC	<p>8741_3dc5</p> Which one of the following English words is a palindrome?	Stat	Incorrect	lima	Incorrect	stand	Incorrect	Level	Correct	pod	Incorrect
-MC	<p>8e8b_14db</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Refer	Incorrect	Mom	Incorrect	Rotator	Incorrect	Solos	Incorrect	bud	Correct
-MC	<p>8e8b_db0b</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Noon	Incorrect	Civic	Incorrect	Mom	Incorrect	Stat	Correct	Level	Incorrect
-MC	<p>8e8b_224c</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Refer	Incorrect	dop	Correct	Sos	Incorrect	Mom	Incorrect	Radar	Incorrect
-MC	<p>8741_abe7</p> Which one of the following English words is a palindrome?	Noon	Correct	mow	Incorrect	mirror	Incorrect	lulu	Incorrect	bod	Incorrect
-MC	<p>8e8b_5213</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Redder	Incorrect	Sos	Incorrect	Stat	Correct	Radar	Incorrect	Rotor	Incorrect
-MC	<p>8e8b_3dbe</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Pop	Incorrect	mow	Correct	Redder	Incorrect	Sos	Incorrect	Solos	Incorrect
-MC	<p>8e8b_deee</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Solos	Incorrect	Mom	Incorrect	Pop	Incorrect	bop	Correct	Rotor	Incorrect
-MC	<p>8e8b_046a</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Solos	Incorrect	Anna	Incorrect	Civic	Incorrect	lulu	Correct	Sos	Incorrect
-MC	<p>8e8b_b7e7</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Redder	Incorrect	Stat	Correct	Pop	Incorrect	Kayak	Incorrect	Solos	Incorrect
-MC	<p>8741_8222</p> Which one of the following English words is a palindrome?	suns	Incorrect	dop	Incorrect	bod	Incorrect	pod	Incorrect	Rotator	Correct
-MC	<p>8e8b_380f</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Refer	Incorrect	Redder	Incorrect	Pop	Incorrect	bod	Correct	Kayak	Incorrect
-MC	<p>8741_70b8</p> Which one of the following English words is a palindrome?	mali	Incorrect	bid	Incorrect	civil	Incorrect	dop	Incorrect	Civic	Correct
-MC	<p>8741_be92</p> Which one of the following English words is a palindrome?	dop	Incorrect	dodo	Incorrect	solo	Incorrect	roto	Incorrect	Madam	Correct
-MC	<p>8741_60fa</p> Which one of the following English words is a palindrome?	mow	Incorrect	Rattat	Incorrect	suns	Incorrect	solo	Incorrect	Noon	Correct
-MC	<p>8e8b_6480</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	mali	Correct	Pop	Incorrect	Stats	Incorrect	Radar	Incorrect	Mom	Incorrect
-MC	<p>8e8b_59f9</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	bod	Correct	Noon	Incorrect	Solos	Incorrect	Sos	Incorrect	Anna	Incorrect
-MC	<p>8741_6876</p> Which one of the following English words is a palindrome?	passed	Incorrect	lima	Incorrect	leaves	Incorrect	mali	Incorrect	Rotator	Correct
-MC	<p>8e8b_dfcf</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Redder	Incorrect	Level	Incorrect	Pop	Incorrect	mow	Correct	Madam	Incorrect
-MC	<p>8741_d7be</p> Which one of the following English words is a palindrome?	Anna	Correct	yeah	Incorrect	passed	Incorrect	civil	Incorrect	stand	Incorrect
-MC	<p>8741_a8d7</p> Which one of the following English words is a palindrome?	joy	Incorrect	Civic	Correct	Rattat	Incorrect	yeah	Incorrect	dog	Incorrect
-MC	<p>8741_5b64</p> Which one of the following English words is a palindrome?	solo	Incorrect	civil	Incorrect	Refer	Correct	mali	Incorrect	joy	Incorrect
-MC	<p>8e8b_4f0b</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	mali	Correct	Solos	Incorrect	Refer	Incorrect	Sos	Incorrect	Anna	Incorrect
-MC	<p>8e8b_9fc9</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Anna	Incorrect	Stats	Incorrect	Solos	Incorrect	wog	Correct	Racecar	Incorrect
-MC	<p>8e8b_164d</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Madam	Incorrect	Civic	Incorrect	Sos	Incorrect	Refer	Incorrect	bud	Correct
-MC	<p>8741_ca38</p> Which one of the following English words is a palindrome?	bop	Incorrect	Civic	Correct	lulu	Incorrect	swims	Incorrect	suns	Incorrect
-MC	<p>8741_12ef</p> Which one of the following English words is a palindrome?	civil	Incorrect	Racecar	Correct	stand	Incorrect	roto	Incorrect	yeah	Incorrect
-MC	<p>8e8b_346c</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Sos	Incorrect	Radar	Incorrect	solo	Correct	Madam	Incorrect	Rotor	Incorrect
-MC	<p>8e8b_0713</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Solos	Incorrect	Civic	Incorrect	mali	Correct	Redder	Incorrect	Kayak	Incorrect
-MC	<p>8e8b_e6d3</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Solos	Incorrect	dollop	Correct	Stats	Incorrect	Racecar	Incorrect	Madam	Incorrect
-MC	<p>8e8b_9808</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Kayak	Incorrect	Noon	Incorrect	joy	Correct	Refer	Incorrect	Redder	Incorrect
-MC	<p>8e8b_9f52</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Refer	Incorrect	Rotator	Incorrect	Mom	Incorrect	Pop	Incorrect	bod	Correct
-MC	<p>8e8b_e259</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Redder	Incorrect	Solos	Incorrect	Radar	Incorrect	roto	Correct	Civic	Incorrect
+MC	<p>8e8b_e6c6</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Kayak	Incorrect	Madam	Incorrect	Stat	Correct	Refer	Incorrect	Redder	Incorrect
+MC	<p>8741_7db6</p> Which one of the following English words is a palindrome?	stand	Incorrect	mirror	Incorrect	solo	Incorrect	passed	Incorrect	Radar	Correct
+MC	<p>8e8b_fdb2</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Mom	Incorrect	Rotator	Incorrect	leaves	Correct	Level	Incorrect	Pop	Incorrect
+MC	<p>8e8b_68a7</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Stats	Incorrect	pod	Correct	Sos	Incorrect	Pop	Incorrect	Kayak	Incorrect
+MC	<p>8741_4c7f</p> Which one of the following English words is a palindrome?	stand	Incorrect	bud	Incorrect	yeah	Incorrect	Level	Correct	bop	Incorrect
+MC	<p>8e8b_b55f</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Anna	Incorrect	Solos	Incorrect	Madam	Incorrect	Kayak	Incorrect	bud	Correct
+MC	<p>8e8b_02db</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Civic	Incorrect	Noon	Incorrect	Rotor	Incorrect	Stat	Correct	Rotator	Incorrect
+MC	<p>8741_4d89</p> Which one of the following English words is a palindrome?	lulu	Incorrect	mirror	Incorrect	roto	Incorrect	Solos	Correct	leaves	Incorrect
+MC	<p>8e8b_0f41</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Sos	Incorrect	Civic	Incorrect	Rotator	Incorrect	Noon	Incorrect	pod	Correct
+MC	<p>8741_6f99</p> Which one of the following English words is a palindrome?	stand	Incorrect	dollop	Incorrect	Civic	Correct	dop	Incorrect	dob	Incorrect
+MC	<p>8741_518e</p> Which one of the following English words is a palindrome?	joy	Incorrect	dodo	Incorrect	yeah	Incorrect	swims	Incorrect	Kayak	Correct
+MC	<p>8741_f2ac</p> Which one of the following English words is a palindrome?	mirror	Incorrect	Racecar	Correct	Rattat	Incorrect	lulu	Incorrect	dog	Incorrect
+MC	<p>8741_e4a9</p> Which one of the following English words is a palindrome?	mirror	Incorrect	joy	Incorrect	mali	Incorrect	Stats	Correct	pod	Incorrect
+MC	<p>8741_b07c</p> Which one of the following English words is a palindrome?	Madam	Correct	Stat	Incorrect	wog	Incorrect	dop	Incorrect	dob	Incorrect
+MC	<p>8741_d1f6</p> Which one of the following English words is a palindrome?	Racecar	Correct	dob	Incorrect	mow	Incorrect	pod	Incorrect	bid	Incorrect
+MC	<p>8e8b_db9d</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Rotator	Incorrect	Refer	Incorrect	Mom	Incorrect	bid	Correct	Racecar	Incorrect
+MC	<p>8741_283a</p> Which one of the following English words is a palindrome?	civil	Incorrect	Level	Correct	swims	Incorrect	bod	Incorrect	dob	Incorrect
+MC	<p>8741_7873</p> Which one of the following English words is a palindrome?	bod	Incorrect	mirror	Incorrect	lima	Incorrect	Noon	Correct	yeah	Incorrect
+MC	<p>8741_e49b</p> Which one of the following English words is a palindrome?	Civic	Correct	leaves	Incorrect	mirror	Incorrect	bop	Incorrect	bud	Incorrect
+MC	<p>8e8b_c7fe</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Rotator	Incorrect	swims	Correct	Radar	Incorrect	Solos	Incorrect	Level	Incorrect
+MC	<p>8e8b_55be</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Level	Incorrect	Racecar	Incorrect	Sos	Incorrect	Kayak	Incorrect	bod	Correct
+MC	<p>8741_46fb</p> Which one of the following English words is a palindrome?	Stats	Correct	bod	Incorrect	dodo	Incorrect	mow	Incorrect	solo	Incorrect
+MC	<p>8741_1497</p> Which one of the following English words is a palindrome?	bid	Incorrect	passed	Incorrect	pod	Incorrect	suns	Incorrect	Stats	Correct
+MC	<p>8741_9e1f</p> Which one of the following English words is a palindrome?	suns	Incorrect	Redder	Correct	Rattat	Incorrect	lima	Incorrect	bop	Incorrect
+MC	<p>8741_cd81</p> Which one of the following English words is a palindrome?	solo	Incorrect	Rotor	Correct	passed	Incorrect	leaves	Incorrect	joy	Incorrect
+MC	<p>8e8b_a82c</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Radar	Incorrect	Refer	Incorrect	leaves	Correct	Madam	Incorrect	Level	Incorrect
+MC	<p>8e8b_2b13</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	lima	Correct	Noon	Incorrect	Rotor	Incorrect	Solos	Incorrect	Madam	Incorrect
+MC	<p>8e8b_fbf8</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	dob	Correct	Civic	Incorrect	Rotor	Incorrect	Anna	Incorrect	Madam	Incorrect
+MC	<p>8e8b_0cdc</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Radar	Incorrect	Rotor	Incorrect	Noon	Incorrect	Stat	Correct	Kayak	Incorrect
+MC	<p>8e8b_4c7a</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Rattat	Correct	Sos	Incorrect	Racecar	Incorrect	Redder	Incorrect	Level	Incorrect
+MC	<p>8e8b_74e0</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Stats	Incorrect	stand	Correct	Rotator	Incorrect	Pop	Incorrect	Madam	Incorrect
+MC	<p>8e8b_2b59</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	mirror	Correct	Kayak	Incorrect	Madam	Incorrect	Rotator	Incorrect	Rotor	Incorrect
+MC	<p>8e8b_061f</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Kayak	Incorrect	leaves	Correct	Radar	Incorrect	Redder	Incorrect	Mom	Incorrect
+MC	<p>8741_2057</p> Which one of the following English words is a palindrome?	Madam	Correct	suns	Incorrect	lima	Incorrect	swims	Incorrect	mirror	Incorrect
+MC	<p>8741_4288</p> Which one of the following English words is a palindrome?	lima	Incorrect	joy	Incorrect	dog	Incorrect	Anna	Correct	mali	Incorrect
+MC	<p>8741_bda8</p> Which one of the following English words is a palindrome?	swims	Incorrect	pod	Incorrect	Rattat	Incorrect	leaves	Incorrect	Radar	Correct
+MC	<p>8741_8940</p> Which one of the following English words is a palindrome?	mow	Incorrect	Solos	Correct	dop	Incorrect	dog	Incorrect	dollop	Incorrect
+MC	<p>8741_5982</p> Which one of the following English words is a palindrome?	stand	Incorrect	dop	Incorrect	pod	Incorrect	Redder	Correct	mirror	Incorrect
+MC	<p>8741_3350</p> Which one of the following English words is a palindrome?	dodo	Incorrect	Mom	Correct	lima	Incorrect	civil	Incorrect	dob	Incorrect
+MC	<p>8741_cc62</p> Which one of the following English words is a palindrome?	lima	Incorrect	Stat	Incorrect	Rattat	Incorrect	mow	Incorrect	Level	Correct
+MC	<p>8741_f0d7</p> Which one of the following English words is a palindrome?	wog	Incorrect	Stat	Incorrect	dodo	Incorrect	dop	Incorrect	Madam	Correct
+MC	<p>8741_6a8f</p> Which one of the following English words is a palindrome?	lulu	Incorrect	leaves	Incorrect	Rotor	Correct	wog	Incorrect	lima	Incorrect
+MC	<p>8741_df2d</p> Which one of the following English words is a palindrome?	Stat	Incorrect	Mom	Correct	bud	Incorrect	lima	Incorrect	dop	Incorrect
+MC	<p>8e8b_575b</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Radar	Incorrect	Pop	Incorrect	dop	Correct	Mom	Incorrect	Rotator	Incorrect
+MC	<p>8e8b_58e4</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Radar	Incorrect	dollop	Correct	Madam	Incorrect	Refer	Incorrect	Level	Incorrect
+MC	<p>8e8b_8d16</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Madam	Incorrect	Anna	Incorrect	Sos	Incorrect	yeah	Correct	Stats	Incorrect
+MC	<p>8e8b_586d</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Refer	Incorrect	dodo	Correct	Solos	Incorrect	Rotor	Incorrect	Noon	Incorrect
+MC	<p>8741_c319</p> Which one of the following English words is a palindrome?	swims	Incorrect	mali	Incorrect	Racecar	Correct	stand	Incorrect	leaves	Incorrect
+MC	<p>8741_737c</p> Which one of the following English words is a palindrome?	Anna	Correct	Stat	Incorrect	swims	Incorrect	mirror	Incorrect	lulu	Incorrect
+MC	<p>8e8b_7892</p> Which one of the following English words is <strong>NOT</strong> a palindrome?	Kayak	Incorrect	stand	Correct	Stats	Incorrect	Madam	Incorrect	Anna	Incorrect

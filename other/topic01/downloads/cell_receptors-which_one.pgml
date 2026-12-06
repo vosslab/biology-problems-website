@@ -5,7 +5,7 @@
 ## DBsubject('Cell Biology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-10-15')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -29,35 +29,35 @@ $showPartialCorrectAnswers = 0;
 # All questions data
 @questions_data = (
   {
-    'item_name' => '<strong>the protein contains <span style="color: #b45918; font-weight:700;">7 transmembrane (7TM)</span> &alpha;-helices</strong>',
+    'item_name' => '<strong>the protein contains 7 transmembrane (7TM) &alpha;-helices</strong>',
     'plural_choice' => 'cell receptors',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #843232; font-weight:700;">G protein-coupled receptor (GPCR)</span>',
       '<span style="color: #693aaa; font-weight:700;">Receptor tyrosine kinase (RTK)</span>',
-      '<span style="color: #598231; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
+      '<span style="color: #3b7600; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
     ],
     'correct' => '<span style="color: #843232; font-weight:700;">G protein-coupled receptor (GPCR)</span>',
   },
   {
-    'item_name' => '<strong>often called <span style="color: #b45918; font-weight:700;">7 transmembrane (7TM)</span> receptors based on their structure</strong>',
+    'item_name' => '<strong>often called 7 transmembrane (7TM) receptors based on their structure</strong>',
     'plural_choice' => 'cell receptors',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #843232; font-weight:700;">G protein-coupled receptor (GPCR)</span>',
       '<span style="color: #693aaa; font-weight:700;">Receptor tyrosine kinase (RTK)</span>',
-      '<span style="color: #598231; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
+      '<span style="color: #3b7600; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
     ],
     'correct' => '<span style="color: #843232; font-weight:700;">G protein-coupled receptor (GPCR)</span>',
   },
   {
-    'item_name' => '<strong>the receptor acts as a <span style="color: #a86739; font-weight:700;">guanine nucleotide exchange factor (GEF)</span> by exchanging GDP for GTP to activate a nearby protein</strong>',
+    'item_name' => '<strong>the receptor acts as a guanine nucleotide exchange factor (GEF) by exchanging GDP for GTP to activate a nearby protein</strong>',
     'plural_choice' => 'cell receptors',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #843232; font-weight:700;">G protein-coupled receptor (GPCR)</span>',
       '<span style="color: #693aaa; font-weight:700;">Receptor tyrosine kinase (RTK)</span>',
-      '<span style="color: #598231; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
+      '<span style="color: #3b7600; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
     ],
     'correct' => '<span style="color: #843232; font-weight:700;">G protein-coupled receptor (GPCR)</span>',
   },
@@ -68,7 +68,7 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #843232; font-weight:700;">G protein-coupled receptor (GPCR)</span>',
       '<span style="color: #693aaa; font-weight:700;">Receptor tyrosine kinase (RTK)</span>',
-      '<span style="color: #598231; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
+      '<span style="color: #3b7600; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
     ],
     'correct' => '<span style="color: #843232; font-weight:700;">G protein-coupled receptor (GPCR)</span>',
   },
@@ -79,7 +79,7 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #843232; font-weight:700;">G protein-coupled receptor (GPCR)</span>',
       '<span style="color: #693aaa; font-weight:700;">Receptor tyrosine kinase (RTK)</span>',
-      '<span style="color: #598231; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
+      '<span style="color: #3b7600; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
     ],
     'correct' => '<span style="color: #843232; font-weight:700;">G protein-coupled receptor (GPCR)</span>',
   },
@@ -90,7 +90,7 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #843232; font-weight:700;">G protein-coupled receptor (GPCR)</span>',
       '<span style="color: #693aaa; font-weight:700;">Receptor tyrosine kinase (RTK)</span>',
-      '<span style="color: #598231; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
+      '<span style="color: #3b7600; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
     ],
     'correct' => '<span style="color: #843232; font-weight:700;">G protein-coupled receptor (GPCR)</span>',
   },
@@ -101,7 +101,7 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #843232; font-weight:700;">G protein-coupled receptor (GPCR)</span>',
       '<span style="color: #693aaa; font-weight:700;">Receptor tyrosine kinase (RTK)</span>',
-      '<span style="color: #598231; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
+      '<span style="color: #3b7600; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
     ],
     'correct' => '<span style="color: #693aaa; font-weight:700;">Receptor tyrosine kinase (RTK)</span>',
   },
@@ -112,7 +112,7 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #843232; font-weight:700;">G protein-coupled receptor (GPCR)</span>',
       '<span style="color: #693aaa; font-weight:700;">Receptor tyrosine kinase (RTK)</span>',
-      '<span style="color: #598231; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
+      '<span style="color: #3b7600; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
     ],
     'correct' => '<span style="color: #693aaa; font-weight:700;">Receptor tyrosine kinase (RTK)</span>',
   },
@@ -123,7 +123,7 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #843232; font-weight:700;">G protein-coupled receptor (GPCR)</span>',
       '<span style="color: #693aaa; font-weight:700;">Receptor tyrosine kinase (RTK)</span>',
-      '<span style="color: #598231; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
+      '<span style="color: #3b7600; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
     ],
     'correct' => '<span style="color: #693aaa; font-weight:700;">Receptor tyrosine kinase (RTK)</span>',
   },
@@ -134,7 +134,7 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #843232; font-weight:700;">G protein-coupled receptor (GPCR)</span>',
       '<span style="color: #693aaa; font-weight:700;">Receptor tyrosine kinase (RTK)</span>',
-      '<span style="color: #598231; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
+      '<span style="color: #3b7600; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
     ],
     'correct' => '<span style="color: #693aaa; font-weight:700;">Receptor tyrosine kinase (RTK)</span>',
   },
@@ -145,7 +145,7 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #843232; font-weight:700;">G protein-coupled receptor (GPCR)</span>',
       '<span style="color: #693aaa; font-weight:700;">Receptor tyrosine kinase (RTK)</span>',
-      '<span style="color: #598231; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
+      '<span style="color: #3b7600; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
     ],
     'correct' => '<span style="color: #693aaa; font-weight:700;">Receptor tyrosine kinase (RTK)</span>',
   },
@@ -156,7 +156,7 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #843232; font-weight:700;">G protein-coupled receptor (GPCR)</span>',
       '<span style="color: #693aaa; font-weight:700;">Receptor tyrosine kinase (RTK)</span>',
-      '<span style="color: #598231; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
+      '<span style="color: #3b7600; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
     ],
     'correct' => '<span style="color: #693aaa; font-weight:700;">Receptor tyrosine kinase (RTK)</span>',
   },
@@ -167,9 +167,9 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #843232; font-weight:700;">G protein-coupled receptor (GPCR)</span>',
       '<span style="color: #693aaa; font-weight:700;">Receptor tyrosine kinase (RTK)</span>',
-      '<span style="color: #598231; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
+      '<span style="color: #3b7600; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
     ],
-    'correct' => '<span style="color: #598231; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
+    'correct' => '<span style="color: #3b7600; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
   },
   {
     'item_name' => '<strong>upon binding of the extracellular primary messenger, this receptor opens to allow ions to pass through the membrane</strong>',
@@ -178,9 +178,9 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #843232; font-weight:700;">G protein-coupled receptor (GPCR)</span>',
       '<span style="color: #693aaa; font-weight:700;">Receptor tyrosine kinase (RTK)</span>',
-      '<span style="color: #598231; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
+      '<span style="color: #3b7600; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
     ],
-    'correct' => '<span style="color: #598231; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
+    'correct' => '<span style="color: #3b7600; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
   },
   {
     'item_name' => '<strong>often in neurons when this receptor is activated, it can cause membrane depolarization leading to an action potential</strong>',
@@ -189,9 +189,9 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #843232; font-weight:700;">G protein-coupled receptor (GPCR)</span>',
       '<span style="color: #693aaa; font-weight:700;">Receptor tyrosine kinase (RTK)</span>',
-      '<span style="color: #598231; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
+      '<span style="color: #3b7600; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
     ],
-    'correct' => '<span style="color: #598231; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
+    'correct' => '<span style="color: #3b7600; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
   },
   {
     'item_name' => '<strong>when this receptor is activated, it can cause a rapid depolarization of membrane potential due to an influx of ions</strong>',
@@ -200,9 +200,9 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #843232; font-weight:700;">G protein-coupled receptor (GPCR)</span>',
       '<span style="color: #693aaa; font-weight:700;">Receptor tyrosine kinase (RTK)</span>',
-      '<span style="color: #598231; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
+      '<span style="color: #3b7600; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
     ],
-    'correct' => '<span style="color: #598231; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
+    'correct' => '<span style="color: #3b7600; font-weight:700;">Ligand-gated ion channel (LGIC)</span>',
   },
 );
 

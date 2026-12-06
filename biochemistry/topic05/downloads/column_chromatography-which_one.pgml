@@ -5,7 +5,7 @@
 ## DBsubject('Laboratory Techniques')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-10-15')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -29,8 +29,8 @@ $showPartialCorrectAnswers = 0;
 # All questions data
 @questions_data = (
   {
-    'item_name' => '<strong>size <span style="color: #b74300; font-weight:700;">separation</span> in a <span style="color: #d40000; font-weight:700;">column</span> filled with porous beads</strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>size separation in a column filled with porous beads</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
@@ -41,44 +41,44 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #b74300; font-weight:700;">separates</span> molecules by differences in size as they pass through a porous <span style="color: #00775f; font-weight:700;">particles</span> in a <span style="color: #d40000; font-weight:700;">column</span></strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>separates molecules by differences in size as they pass through a porous particles in a column</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
       '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
-      '<span style="color: #935d00; font-weight:700;">reverse phase column (RPC)</span>',
+      '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
       '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
     ],
     'correct' => '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
   },
   {
-    'item_name' => '<strong>only liquid <span style="color: #c80085; font-weight:700;">chromatography</span> method where molecules do NOT bind to the <span style="color: #c80085; font-weight:700;">chromatography</span> <span style="color: #00775f; font-weight:700;">particles</span></strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>only liquid chromatography method where molecules do NOT bind to the chromatography particles</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
       '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
-      '<span style="color: #935d00; font-weight:700;">reverse phase column (RPC)</span>',
+      '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
       '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
     ],
     'correct' => '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
   },
   {
-    'item_name' => '<strong>ability to separate <span style="color: #007576; font-weight:700;">protein</span> samples by size using porous <span style="color: #00775f; font-weight:700;">particles</span></strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>ability to separate protein samples by size using porous particles</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
       '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
-      '<span style="color: #935d00; font-weight:700;">reverse phase column (RPC)</span>',
+      '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
       '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
     ],
     'correct' => '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
   },
   {
-    'item_name' => '<strong>size <span style="color: #b74300; font-weight:700;">separation</span> in a <span style="color: #d40000; font-weight:700;">column</span> filled with porous beads</strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>size separation in a column filled with porous beads</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
@@ -89,8 +89,20 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #b74300; font-weight:700;">separates</span> molecules by differences in size as they pass through a porous <span style="color: #00775f; font-weight:700;">particles</span> in a <span style="color: #d40000; font-weight:700;">column</span></strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>separates molecules by differences in size as they pass through a porous particles in a column</strong>',
+    'plural_choice' => 'types of column chromatography',
+    'singular_item' => 'description',
+    'choices' => [
+      '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
+      '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
+      '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
+      '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
+    ],
+    'correct' => '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
+  },
+  {
+    'item_name' => '<strong>only liquid chromatography method where molecules do NOT bind to the chromatography particles</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
@@ -101,8 +113,8 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
   },
   {
-    'item_name' => '<strong>only liquid <span style="color: #c80085; font-weight:700;">chromatography</span> method where molecules do NOT bind to the <span style="color: #c80085; font-weight:700;">chromatography</span> <span style="color: #00775f; font-weight:700;">particles</span></strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>ability to separate protein samples by size using porous particles</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
@@ -113,23 +125,11 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
   },
   {
-    'item_name' => '<strong>ability to separate <span style="color: #007576; font-weight:700;">protein</span> samples by size using porous <span style="color: #00775f; font-weight:700;">particles</span></strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>separate by charge, particle binding is controlled by pH of the solvent mobile phase</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
-      '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
-      '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
-      '<span style="color: #935d00; font-weight:700;">reverse phase column (RPC)</span>',
-      '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
-    ],
-    'correct' => '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
-  },
-  {
-    'item_name' => '<strong>separate by charge, <span style="color: #00775f; font-weight:700;">particle</span> binding is controlled by pH of the solvent mobile phase</strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
-    'singular_item' => 'description',
-    'choices' => [
-      '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
+      '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
       '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
       '<span style="color: #935d00; font-weight:700;">reverse phase column (RPC)</span>',
       '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
@@ -137,8 +137,8 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #b74300; font-weight:700;">separates</span> <span style="color: #007576; font-weight:700;">proteins</span> with differences in <span style="color: #076dad; font-weight:700;">surface</span> charge</strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>separates proteins with differences in surface charge</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
@@ -149,20 +149,8 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #0067cc; font-weight:700;">charged</span> <span style="color: #007576; font-weight:700;">proteins</span> interact with an oppositely <span style="color: #0067cc; font-weight:700;">charged</span> <span style="color: #c80085; font-weight:700;">chromatography</span> <span style="color: #00775f; font-weight:700;">particle</span> resin</strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
-    'singular_item' => 'description',
-    'choices' => [
-      '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
-      '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
-      '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
-      '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
-    ],
-    'correct' => '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
-  },
-  {
-    'item_name' => '<strong>above its isoelectric point (pI), a <span style="color: #007576; font-weight:700;">protein</span> will bind to a positively <span style="color: #0067cc; font-weight:700;">charged</span> anion exchanger</strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>charged proteins interact with an oppositely charged chromatography particle resin</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
@@ -173,32 +161,8 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
   },
   {
-    'item_name' => '<strong>below its isoelectric point (pI), a <span style="color: #007576; font-weight:700;">protein</span> will bind to a negatively <span style="color: #0067cc; font-weight:700;">charged</span> cation exchanger</strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
-    'singular_item' => 'description',
-    'choices' => [
-      '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
-      '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
-      '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
-      '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
-    ],
-    'correct' => '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
-  },
-  {
-    'item_name' => '<strong><span style="color: #b74300; font-weight:700;">separation</span> method essentially based on the net charge of the <span style="color: #007576; font-weight:700;">protein</span></strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
-    'singular_item' => 'description',
-    'choices' => [
-      '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
-      '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
-      '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
-      '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
-    ],
-    'correct' => '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
-  },
-  {
-    'item_name' => '<strong>relies on charge-charge interactions between the <span style="color: #007576; font-weight:700;">proteins</span> in your sample and the charges on the <span style="color: #00775f; font-weight:700;">particle</span> resin</strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>above its isoelectric point (pI), a protein will bind to a positively charged anion exchanger</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
@@ -209,8 +173,56 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #b74300; font-weight:700;">separates</span> by <span style="color: #076dad; font-weight:700;">surface</span> hydrophobicity, <span style="color: #00775f; font-weight:700;">particle</span> binding is controlled by salt concentration and/or organic solvents</strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>below its isoelectric point (pI), a protein will bind to a negatively charged cation exchanger</strong>',
+    'plural_choice' => 'types of column chromatography',
+    'singular_item' => 'description',
+    'choices' => [
+      '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
+      '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
+      '<span style="color: #935d00; font-weight:700;">reverse phase column (RPC)</span>',
+      '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
+    ],
+    'correct' => '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
+  },
+  {
+    'item_name' => '<strong>separation method essentially based on the net charge of the protein</strong>',
+    'plural_choice' => 'types of column chromatography',
+    'singular_item' => 'description',
+    'choices' => [
+      '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
+      '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
+      '<span style="color: #935d00; font-weight:700;">reverse phase column (RPC)</span>',
+      '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
+    ],
+    'correct' => '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
+  },
+  {
+    'item_name' => '<strong>relies on charge-charge interactions between the proteins in your sample and the charges on the particle resin</strong>',
+    'plural_choice' => 'types of column chromatography',
+    'singular_item' => 'description',
+    'choices' => [
+      '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
+      '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
+      '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
+      '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
+    ],
+    'correct' => '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
+  },
+  {
+    'item_name' => '<strong>separates by surface hydrophobicity, particle binding is controlled by salt concentration and/or organic solvents</strong>',
+    'plural_choice' => 'types of column chromatography',
+    'singular_item' => 'description',
+    'choices' => [
+      '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
+      '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
+      '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
+      '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
+    ],
+    'correct' => '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
+  },
+  {
+    'item_name' => '<strong>separates proteins according to differences in their surface hydrophobicity</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
@@ -221,23 +233,11 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #b74300; font-weight:700;">separates</span> <span style="color: #007576; font-weight:700;">proteins</span> according to differences in their <span style="color: #076dad; font-weight:700;">surface</span> hydrophobicity</strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>hydrophobic-based separations for protein characterization</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
-      '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
-      '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
-      '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
-      '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
-    ],
-    'correct' => '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
-  },
-  {
-    'item_name' => '<strong>hydrophobic-based <span style="color: #b74300; font-weight:700;">separations</span> for <span style="color: #007576; font-weight:700;">protein</span> characterization</strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
-    'singular_item' => 'description',
-    'choices' => [
-      '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
+      '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
       '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
       '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
       '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
@@ -246,10 +246,10 @@ $showPartialCorrectAnswers = 0;
   },
   {
     'item_name' => '<strong>for one type, high salt concentration enhances the interaction, whereas low salt concentrations weaken it</strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
-      '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
+      '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
       '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
       '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
       '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
@@ -258,19 +258,7 @@ $showPartialCorrectAnswers = 0;
   },
   {
     'item_name' => '<strong>for one type, a decreasing salt gradient is used to separate samples in order of increasing hydrophobicity</strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
-    'singular_item' => 'description',
-    'choices' => [
-      '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
-      '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
-      '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
-      '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
-    ],
-    'correct' => '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
-  },
-  {
-    'item_name' => '<strong>technique based on the ability to separate <span style="color: #007576; font-weight:700;">proteins</span> based on relative hydrophobic differences</strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
@@ -281,11 +269,11 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
   },
   {
-    'item_name' => '<strong>for one type, gradients of increasing organic solvent concentration are used to affect <span style="color: #b74300; font-weight:700;">separations</span></strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>technique based on the ability to separate proteins based on relative hydrophobic differences</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
-      '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
+      '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
       '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
       '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
       '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
@@ -293,20 +281,20 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #b74300; font-weight:700;">separates</span> by <span style="color: #076dad; font-weight:700;">surface</span> hydrophobicity, <span style="color: #00775f; font-weight:700;">particle</span> binding is controlled by salt concentration and/or organic solvents</strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>for one type, gradients of increasing organic solvent concentration are used to affect separations</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
       '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
-      '<span style="color: #935d00; font-weight:700;">reverse phase column (RPC)</span>',
+      '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
       '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
     ],
-    'correct' => '<span style="color: #935d00; font-weight:700;">reverse phase column (RPC)</span>',
+    'correct' => '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #b74300; font-weight:700;">separates</span> <span style="color: #007576; font-weight:700;">proteins</span> according to differences in their <span style="color: #076dad; font-weight:700;">surface</span> hydrophobicity</strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>separates by surface hydrophobicity, particle binding is controlled by salt concentration and/or organic solvents</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
@@ -317,8 +305,20 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #935d00; font-weight:700;">reverse phase column (RPC)</span>',
   },
   {
-    'item_name' => '<strong>hydrophobic-based <span style="color: #b74300; font-weight:700;">separations</span> for <span style="color: #007576; font-weight:700;">protein</span> characterization</strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>separates proteins according to differences in their surface hydrophobicity</strong>',
+    'plural_choice' => 'types of column chromatography',
+    'singular_item' => 'description',
+    'choices' => [
+      '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
+      '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
+      '<span style="color: #935d00; font-weight:700;">reverse phase column (RPC)</span>',
+      '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
+    ],
+    'correct' => '<span style="color: #935d00; font-weight:700;">reverse phase column (RPC)</span>',
+  },
+  {
+    'item_name' => '<strong>hydrophobic-based separations for protein characterization</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
@@ -330,10 +330,10 @@ $showPartialCorrectAnswers = 0;
   },
   {
     'item_name' => '<strong>for one type, high salt concentration enhances the interaction, whereas low salt concentrations weaken it</strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
-      '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
+      '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
       '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
       '<span style="color: #935d00; font-weight:700;">reverse phase column (RPC)</span>',
       '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
@@ -342,7 +342,7 @@ $showPartialCorrectAnswers = 0;
   },
   {
     'item_name' => '<strong>for one type, a decreasing salt gradient is used to separate samples in order of increasing hydrophobicity</strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
@@ -353,8 +353,8 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #935d00; font-weight:700;">reverse phase column (RPC)</span>',
   },
   {
-    'item_name' => '<strong>technique based on the ability to separate <span style="color: #007576; font-weight:700;">proteins</span> based on relative hydrophobic differences</strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>technique based on the ability to separate proteins based on relative hydrophobic differences</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
@@ -365,8 +365,8 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #935d00; font-weight:700;">reverse phase column (RPC)</span>',
   },
   {
-    'item_name' => '<strong>for one type, gradients of increasing organic solvent concentration are used to affect <span style="color: #b74300; font-weight:700;">separations</span></strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>for one type, gradients of increasing organic solvent concentration are used to affect separations</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
@@ -377,8 +377,8 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #935d00; font-weight:700;">reverse phase column (RPC)</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #b74300; font-weight:700;">separation</span> based on <span style="color: #007576; font-weight:700;">proteins</span> binding to a <span style="color: #a719db; font-weight:700;">ligand</span></strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>separation based on proteins binding to a ligand</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
@@ -389,11 +389,11 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #b74300; font-weight:700;">separates</span> <span style="color: #007576; font-weight:700;">proteins</span> on the basis of a reversible interaction between the target <span style="color: #007576; font-weight:700;">protein</span> and a specific <span style="color: #a719db; font-weight:700;">ligand</span></strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>separates proteins on the basis of a reversible interaction between the target protein and a specific ligand</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
-      '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
+      '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
       '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
       '<span style="color: #935d00; font-weight:700;">reverse phase column (RPC)</span>',
       '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
@@ -401,32 +401,20 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
   },
   {
-    'item_name' => '<strong>works using resin-attached <span style="color: #a719db; font-weight:700;">ligands</span> to grab hold of the corresponding <span style="color: #007576; font-weight:700;">proteins</span></strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>works using resin-attached ligands to grab hold of the corresponding proteins</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
       '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
-      '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
+      '<span style="color: #935d00; font-weight:700;">reverse phase column (RPC)</span>',
       '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
     ],
     'correct' => '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
   },
   {
-    'item_name' => '<strong>a specific <span style="color: #a719db; font-weight:700;">ligand</span> is attached to the <span style="color: #00775f; font-weight:700;">particle</span> resin in the <span style="color: #d40000; font-weight:700;">column</span></strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
-    'singular_item' => 'description',
-    'choices' => [
-      '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
-      '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
-      '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
-      '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
-    ],
-    'correct' => '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
-  },
-  {
-    'item_name' => '<strong>relies on the specific and reversible binding of a <span style="color: #007576; font-weight:700;">protein</span> to a matrix-bound <span style="color: #a719db; font-weight:700;">ligand</span></strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>a specific ligand is attached to the particle resin in the column</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
@@ -437,13 +425,25 @@ $showPartialCorrectAnswers = 0;
     'correct' => '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
   },
   {
-    'item_name' => '<strong><span style="color: #a719db; font-weight:700;">ligand</span>-attached beads bind directly to the <span style="color: #007576; font-weight:700;">protein</span> of interest</strong>',
-    'plural_choice' => 'types of <span style="color: #d40000; font-weight:700;">column</span> <span style="color: #c80085; font-weight:700;">chromatography</span>',
+    'item_name' => '<strong>relies on the specific and reversible binding of a protein to a matrix-bound ligand</strong>',
+    'plural_choice' => 'types of column chromatography',
     'singular_item' => 'description',
     'choices' => [
       '<span style="color: #007a00; font-weight:700;">size-exclusion column (SEC)</span>',
       '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
       '<span style="color: #6c6c00; font-weight:700;">hydrophobic interaction column (HIC)</span>',
+      '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
+    ],
+    'correct' => '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
+  },
+  {
+    'item_name' => '<strong>ligand-attached beads bind directly to the protein of interest</strong>',
+    'plural_choice' => 'types of column chromatography',
+    'singular_item' => 'description',
+    'choices' => [
+      '<span style="color: #3b7600; font-weight:700;">gel filtration column (GFC)</span>',
+      '<span style="color: #003fff; font-weight:700;">ion exchange column (IEX)</span>',
+      '<span style="color: #935d00; font-weight:700;">reverse phase column (RPC)</span>',
       '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',
     ],
     'correct' => '<span style="color: #cc0066; font-weight:700;">affinity column (AC)</span>',

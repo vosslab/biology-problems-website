@@ -5,7 +5,7 @@
 ## DBsubject('Molecular Biology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-10-15')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -27,35 +27,35 @@ our @ALPHABET = ('A' .. 'Z');
 # ================================
 %match_data = (
   'DNA&nbsp;gyrase' => [
-    'this enzyme relieves strain in the parental <span style="color: #228822; font-weight:700;">DNA double helix</span> caused by the supercoiling',
-    'this enzyme releases the supercoiling tension in the <span style="color: #228822; font-weight:700;">DNA double helix</span>',
+    'this enzyme relieves strain in the parental DNA double helix caused by the supercoiling',
+    'this enzyme releases the supercoiling tension in the DNA double helix',
   ],
   'primase' => [
-    'this enzyme builds <span style="color: #b33000; font-weight:700;">RNA primers</span> using the parental <span style="color: #228822; font-weight:700;">DNA strand</span> as a template',
-    'this enzyme creates the <span style="color: #b33000; font-weight:700;">RNA primers</span> that serve as a starting point for DNA synthesis',
+    'this enzyme builds RNA primers using the parental DNA strand as a template',
+    'this enzyme creates the RNA primers that serve as a starting point for DNA synthesis',
   ],
   'DNA&nbsp;helicase' => [
-    'this enzyme unwinds the parental <span style="color: #228822; font-weight:700;">DNA double helix</span>',
-    'this enzyme separates the two strands of the <span style="color: #228822; font-weight:700;">DNA double helix</span>',
+    'this enzyme unwinds the parental DNA double helix',
+    'this enzyme separates the two strands of the DNA double helix',
   ],
   'DNA&nbsp;ligase' => [
-    'this enzyme joins <span style="color: #3b7600; font-weight:700;">Okazaki fragments</span> together to create one continuous <span style="color: #228822; font-weight:700;">DNA strand</span>',
-    'this enzyme seals the gaps between the <span style="color: #3b7600; font-weight:700;">Okazaki fragments</span> to create one continuous <span style="color: #228822; font-weight:700;">DNA strand</span>',
+    'this enzyme joins Okazaki fragments together to create one continuous DNA strand',
+    'this enzyme seals the gaps between the Okazaki fragments to create one continuous DNA strand',
   ],
   'single-strand binding protein' => [
-    'this protein holds the <span style="color: #228822; font-weight:700;">DNA strands</span> apart while they are being replicated',
+    'this protein holds the DNA strands apart while they are being replicated',
     'this protein stabilizes the open conformation of the unwound DNA',
   ],
   'DNA&nbsp;polymerase&nbsp;&#8544;' => [
-    'this enzyme replaces the <span style="color: #b33000; font-weight:700;">RNA primers</span> with DNA in the <span style="color: #3b7600; font-weight:700;">Okazaki fragments</span>',
-    'this enzyme removes <span style="color: #b33000; font-weight:700;">RNA primers</span> and fills the gaps with DNA between <span style="color: #3b7600; font-weight:700;">Okazaki fragments</span>',
-    'this enzyme removes the <span style="color: #b33000; font-weight:700;">RNA primers</span> at the beginning of each Okazaki fragment and replaces them with DNA',
+    'this enzyme replaces the RNA primers with DNA in the Okazaki fragments',
+    'this enzyme removes RNA primers and fills the gaps with DNA between Okazaki fragments',
+    'this enzyme removes the RNA primers at the beginning of each Okazaki fragment and replaces them with DNA',
   ],
   'DNA&nbsp;polymerase&nbsp;&#8546;' => [
     'this enzyme produces the majority of DNA polymer during DNA replications',
     'this enzyme is responsible for the synthesis of most of the bacterial chromosome',
-    'this enzyme synthesizes DNA on both the <span style="color: #002699; font-weight:700;">leading strand</span> and the <span style="color: #995c00; font-weight:700;">lagging strand</span>',
-    'this enzyme is responsible for synthesizing the entire <span style="color: #002699; font-weight:700;">leading strand</span>',
+    'this enzyme synthesizes DNA on both the leading strand and the lagging strand',
+    'this enzyme is responsible for synthesizing the entire leading strand',
   ],
   'DNA sliding clamp' => [
     'this enzyme is a ring that tethers certain enzymes to DNA',
@@ -113,14 +113,14 @@ push(@answers, (map { $_->[1] } @q_and_a));
 # HTML-safe answer labels
 # -------------------------------
 %answer_html = (
-  'DNA&nbsp;gyrase' => '<span style="color: #935d00; font-weight:700;">DNA&nbsp;gyrase</span>',
-  'primase' => '<span style="color: #6c6c00; font-weight:700;">primase</span>',
-  'DNA&nbsp;helicase' => '<span style="color: #d40000; font-weight:700;">DNA&nbsp;helicase</span>',
-  'DNA&nbsp;ligase' => '<span style="color: #b74300; font-weight:700;">DNA&nbsp;ligase</span>',
-  'single-strand binding protein' => '<span style="color: #7b7737; font-weight:700;">single-strand binding protein</span>',
+  'DNA&nbsp;gyrase' => '<span style="color: indigo; font-weight:700;">DNA&nbsp;gyrase</span>',
+  'primase' => '<span style="color: #3b6d96; font-weight:700;">primase</span>',
+  'DNA&nbsp;helicase' => '<span style="color: darkgreen; font-weight:700;">DNA&nbsp;helicase</span>',
+  'DNA&nbsp;ligase' => '<span style="color: #c51584; font-weight:700;">DNA&nbsp;ligase</span>',
+  'single-strand binding protein' => '<span style="color: #00775f; font-weight:700;">single-strand binding protein</span>',
   'DNA&nbsp;polymerase&nbsp;&#8544;' => '<span style="color: #b45918; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8544;</span>',
   'DNA&nbsp;polymerase&nbsp;&#8546;' => '<span style="color: #3e3ec4; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8546;</span>',
-  'DNA sliding clamp' => 'DNA sliding clamp',
+  'DNA sliding clamp' => '<span style="color: #a719db; font-weight:700;">DNA sliding clamp</span>',
 );
 
 @answers_sorted_html = map { $answer_html{$_} || $_ } @answers_sorted;

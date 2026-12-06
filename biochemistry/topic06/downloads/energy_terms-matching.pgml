@@ -5,7 +5,7 @@
 ## DBsubject('Biochemistry')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-10-15')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -33,16 +33,16 @@ our @ALPHABET = ('A' .. 'Z');
     '&Delta;G&deg;&prime; &gt; 0',
     'Gibbs free energy greater than zero',
     'non-spontaneous',
-    'dehydration <span style="color: #3b7600; font-weight:700;">reactions</span>',
-    '<span style="color: #a719db; font-weight:700;">formation</span> of polymers',
-    'condensation <span style="color: #3b7600; font-weight:700;">reactions</span>',
+    'dehydration reactions',
+    'formation of polymers',
+    'condensation reactions',
     'forming bonds',
-    'bond <span style="color: #a719db; font-weight:700;">formation</span>',
+    'bond formation',
     'building muscle',
-    'polymer <span style="color: #a719db; font-weight:700;">formation</span>',
+    'polymer formation',
     'bio-synthesis',
     'making larger, complex molecules',
-    'isomerization, bond rearrangement <span style="color: #3b7600; font-weight:700;">reactions</span>',
+    'isomerization, bond rearrangement reactions',
   ],
   'releases&nbsp;energy' => [
     'catabolic',
@@ -51,11 +51,11 @@ our @ALPHABET = ('A' .. 'Z');
     '&Delta;G&deg;&prime; &lt; 0',
     'Gibbs free energy less than zero',
     'spontaneous',
-    'hydrolysis <span style="color: #3b7600; font-weight:700;">reactions</span>',
+    'hydrolysis reactions',
     'digestion',
-    '<span style="color: #c80085; font-weight:700;">breaking</span> bonds',
-    '<span style="color: #c80085; font-weight:700;">breaking</span> down food',
-    '<span style="color: #c80085; font-weight:700;">breaking</span> down polymers',
+    'breaking bonds',
+    'breaking down food',
+    'breaking down polymers',
     'polymer breakdown',
   ],
 );
