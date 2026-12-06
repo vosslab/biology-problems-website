@@ -5,7 +5,7 @@
 ## DBsubject('Biotechnology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-11-18')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -34,7 +34,7 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'regulatory job',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">USDA APHIS</span>',
-      '<span style="color: #c80085; font-weight:700;">EPA</span>',
+      'NIH',
       'CDC',
     ],
     'correct' => '<span style="color: #00775f; font-weight:700;">USDA APHIS</span>',
@@ -45,7 +45,7 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'regulatory job',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">USDA APHIS</span>',
-      'NIH',
+      '<span style="color: #003fff; font-weight:700;">FDA</span>',
       'CDC',
     ],
     'correct' => '<span style="color: #00775f; font-weight:700;">USDA APHIS</span>',
@@ -56,7 +56,7 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'regulatory job',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">USDA APHIS</span>',
-      'NIH',
+      '<span style="color: #c80085; font-weight:700;">EPA</span>',
       'CDC',
     ],
     'correct' => '<span style="color: #00775f; font-weight:700;">USDA APHIS</span>',
@@ -66,9 +66,9 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'federal agencies',
     'singular_item' => 'regulatory job',
     'choices' => [
+      '<span style="color: #00775f; font-weight:700;">USDA APHIS</span>',
       '<span style="color: #003fff; font-weight:700;">FDA</span>',
       'NIH',
-      'CDC',
     ],
     'correct' => '<span style="color: #003fff; font-weight:700;">FDA</span>',
   },
@@ -99,7 +99,7 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'federal agencies',
     'singular_item' => 'regulatory job',
     'choices' => [
-      '<span style="color: #003fff; font-weight:700;">FDA</span>',
+      '<span style="color: #00775f; font-weight:700;">USDA APHIS</span>',
       '<span style="color: #c80085; font-weight:700;">EPA</span>',
       'CDC',
     ],
@@ -121,7 +121,7 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'federal agencies',
     'singular_item' => 'regulatory job',
     'choices' => [
-      '<span style="color: #003fff; font-weight:700;">FDA</span>',
+      '<span style="color: #00775f; font-weight:700;">USDA APHIS</span>',
       '<span style="color: #c80085; font-weight:700;">EPA</span>',
       'CDC',
     ],

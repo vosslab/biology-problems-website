@@ -6,7 +6,7 @@
 ## DBsubject('Biochemistry')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-10-15')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -29,10 +29,10 @@ $showPartialCorrectAnswers = 1;
 
 @true_groups = (
   [
-    '<span style="color: #c80085; font-weight:700;">Chemical&nbsp;reactions</span> always involve a change in the chemical composition of <span style="color: #a719db; font-weight:700;">substances</span>.',
+    '<span style="color: #c80085; font-weight:700;">Chemical&nbsp;reactions</span> always involve a change in the chemical composition of substances.',
   ],
   [
-    '<span style="color: #c80085; font-weight:700;">Chemical&nbsp;reactions</span> always transform one or more <span style="color: #a719db; font-weight:700;">substances</span> into one or more different <span style="color: #a719db; font-weight:700;">substances</span>.',
+    '<span style="color: #c80085; font-weight:700;">Chemical&nbsp;reactions</span> always transform one or more substances into one or more different substances.',
   ],
   [
     'The rate of a chemical reaction depends on temperature, pressure, and the presence of catalysts.',
@@ -41,7 +41,7 @@ $showPartialCorrectAnswers = 1;
     '<span style="color: #c80085; font-weight:700;">Chemical&nbsp;reactions</span> always involve the forming and breaking of chemical bonds',
   ],
   [
-    'For <span style="color: #c80085; font-weight:700;">chemical&nbsp;reactions</span> to occur, the chemical identity of the <span style="color: #a719db; font-weight:700;">substances</span> must change.',
+    'For <span style="color: #c80085; font-weight:700;">chemical&nbsp;reactions</span> to occur, the chemical identity of the substances must change.',
     'For <span style="color: #c80085; font-weight:700;">chemical&nbsp;reactions</span> to occur, the chemical formulas of both the reactant and the product can be the same.',
   ],
   [
@@ -57,7 +57,7 @@ $showPartialCorrectAnswers = 1;
 );
 @false_groups = (
   [
-    'For <span style="color: #c80085; font-weight:700;">chemical&nbsp;reactions</span> to occur, the chemical formula of the <span style="color: #a719db; font-weight:700;">substances</span> must change.',
+    'For <span style="color: #c80085; font-weight:700;">chemical&nbsp;reactions</span> to occur, the chemical formula of the substances must change.',
     'For <span style="color: #c80085; font-weight:700;">chemical&nbsp;reactions</span> to occur, the chemical formulas of both the reactant and the product cannot be the same.',
     'For <span style="color: #c80085; font-weight:700;">chemical&nbsp;reactions</span> to happen, the chemical identity of both reactants and products remains the same.',
   ],
@@ -70,8 +70,8 @@ $showPartialCorrectAnswers = 1;
     'Salt (NaCl) dissolving in water is a chemical reaction since breaking ionic bonds forms new chemicals.',
   ],
   [
-    '<span style="color: #c80085; font-weight:700;">Chemical&nbsp;reactions</span> only occur when <span style="color: #007a00; font-weight:700;">energy</span> is added.',
-    '<span style="color: #c80085; font-weight:700;">Chemical&nbsp;reactions</span> only occur when <span style="color: #007a00; font-weight:700;">energy</span> is released.',
+    '<span style="color: #c80085; font-weight:700;">Chemical&nbsp;reactions</span> only occur when energy is added.',
+    '<span style="color: #c80085; font-weight:700;">Chemical&nbsp;reactions</span> only occur when energy is released.',
   ],
   [
     '<span style="color: #c80085; font-weight:700;">Chemical&nbsp;reactions</span> only occur at a specific temperature.',
@@ -90,8 +90,8 @@ $showPartialCorrectAnswers = 1;
     '<span style="color: #c80085; font-weight:700;">Chemical&nbsp;reactions</span> cannot be <span style="color: #076dad; font-weight:700;">endothermic</span>.',
   ],
   [
-    '<span style="color: #c80085; font-weight:700;">Chemical&nbsp;reactions</span> always result in a decrease in the total <span style="color: #007a00; font-weight:700;">energy</span> of the system.',
-    '<span style="color: #c80085; font-weight:700;">Chemical&nbsp;reactions</span> always result in an increase in the total <span style="color: #007a00; font-weight:700;">energy</span> of the system.',
+    '<span style="color: #c80085; font-weight:700;">Chemical&nbsp;reactions</span> always result in a decrease in the total energy of the system.',
+    '<span style="color: #c80085; font-weight:700;">Chemical&nbsp;reactions</span> always result in an increase in the total energy of the system.',
   ],
   [
     '<span style="color: #c80085; font-weight:700;">Chemical&nbsp;reactions</span> always result in a decrease in the number of atoms.',

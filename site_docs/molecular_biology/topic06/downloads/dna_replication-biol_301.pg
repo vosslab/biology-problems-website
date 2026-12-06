@@ -6,7 +6,7 @@
 ## DBsubject('Molecular Biology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-10-15')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -29,98 +29,98 @@ $showPartialCorrectAnswers = 1;
 
 @true_groups = (
   [
-    'the <span style="color: #002699; font-weight:700;">leading strand</span> is replicated continuously, while the <span style="color: #995c00; font-weight:700;">lagging strand</span> is replicated piecewise',
+    'the leading strand is replicated continuously, while the lagging strand is replicated piecewise',
   ],
   [
-    '<span style="color: #7b7737; font-weight:700;">single-strand binding proteins</span> stabilize the open conformation of the unwound DNA',
+    'single-strand binding proteins stabilize the open conformation of the unwound DNA',
   ],
   [
-    '<span style="color: darkgreen; font-weight:700;">DNA&nbsp;helicase</span> unwinds the <span style="color: #248f24; font-weight:700;">DNA double helix</span>',
-    '<span style="color: indigo; font-weight:700;">DNA&nbsp;topoisomerase</span> releases the supercoiling tension in the <span style="color: #248f24; font-weight:700;">DNA double helix</span>',
-    '<span style="color: darkgreen; font-weight:700;">DNA&nbsp;helicase</span> separates the two strands of the <span style="color: #248f24; font-weight:700;">DNA double helix</span>',
+    '<span style="color: darkgreen; font-weight:700;">DNA&nbsp;helicase</span> unwinds the DNA double helix',
+    '<span style="color: indigo; font-weight:700;">DNA&nbsp;topoisomerase</span> releases the supercoiling tension in the DNA double helix',
+    '<span style="color: darkgreen; font-weight:700;">DNA&nbsp;helicase</span> separates the two strands of the DNA double helix',
   ],
   [
-    '<span style="color: maroon; font-weight:700;">Okazaki fragments</span> are DNA fragments synthesized on the <span style="color: #995c00; font-weight:700;">lagging strand</span>',
+    'Okazaki fragments are DNA fragments synthesized on the lagging strand',
   ],
   [
     'all DNA polymerases add dNTP monomers in the 5&prime; to 3&prime; direction of the template strand',
     'all DNA polymerases add dNTP monomers to the terminal 3&prime;-OH of the newly synthesized strand',
   ],
   [
-    '<span style="color: steelblue; font-weight:700;">primase</span> creates the <span style="color: #b33000; font-weight:700;">RNA primers</span> that serve as a starting point for DNA synthesis',
-    '<span style="color: steelblue; font-weight:700;">primase</span> is a type of RNA polymerase that creates an RNA primer',
+    '<span style="color: #3b6d96; font-weight:700;">primase</span> creates the RNA primers that serve as a starting point for DNA synthesis',
+    '<span style="color: #3b6d96; font-weight:700;">primase</span> is a type of RNA polymerase that creates an RNA primer',
   ],
   [
-    'in the final step, <span style="color: mediumvioletred; font-weight:700;">DNA&nbsp;ligase</span> seals the gaps between the <span style="color: maroon; font-weight:700;">Okazaki fragments</span> to create one continuous <span style="color: #248f24; font-weight:700;">DNA strand</span>',
+    'in the final step, <span style="color: #c51584; font-weight:700;">DNA&nbsp;ligase</span> seals the gaps between the Okazaki fragments to create one continuous DNA strand',
   ],
   [
-    '<span style="color: #b45918; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8544;</span> removes <span style="color: #b33000; font-weight:700;">RNA primers</span> and fills the gaps with DNA between <span style="color: maroon; font-weight:700;">Okazaki fragments</span>',
-    '<span style="color: #b45918; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8544;</span> removes the <span style="color: #b33000; font-weight:700;">RNA primers</span> at the beginning of each Okazaki fragment and replaces them with DNA',
-    '<span style="color: #b45918; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8544;</span> replaces the <span style="color: #b33000; font-weight:700;">RNA primers</span> with DNA in the <span style="color: maroon; font-weight:700;">Okazaki fragments</span>',
+    '<span style="color: #b45918; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8544;</span> removes RNA primers and fills the gaps with DNA between Okazaki fragments',
+    '<span style="color: #b45918; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8544;</span> removes the RNA primers at the beginning of each Okazaki fragment and replaces them with DNA',
+    '<span style="color: #b45918; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8544;</span> replaces the RNA primers with DNA in the Okazaki fragments',
   ],
   [
     'the <span style="color: #3e3ec4; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8546;</span> holoenzyme is responsible for the synthesis of most of the bacterial chromosome',
-    '<span style="color: #3e3ec4; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8546;</span> is the major replicative polymerase that functions in the synthesis both the <span style="color: #002699; font-weight:700;">leading strand</span> and <span style="color: #995c00; font-weight:700;">lagging strand</span>',
-    'one complex of <span style="color: #3e3ec4; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8546;</span> is responsible for synthesizing the entire <span style="color: #002699; font-weight:700;">leading strand</span>',
+    '<span style="color: #3e3ec4; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8546;</span> is the major replicative polymerase that functions in the synthesis both the leading strand and lagging strand',
+    'one complex of <span style="color: #3e3ec4; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8546;</span> is responsible for synthesizing the entire leading strand',
   ],
 );
 @false_groups = (
   [
-    'the <span style="color: #002699; font-weight:700;">leading strand</span> is replicated piecewise, while the <span style="color: #995c00; font-weight:700;">lagging strand</span> is replicated continuously',
-    'both the <span style="color: #002699; font-weight:700;">leading strand</span> and <span style="color: #995c00; font-weight:700;">lagging strand</span> are replicated continuously',
-    'both the <span style="color: #002699; font-weight:700;">leading strand</span> and <span style="color: #995c00; font-weight:700;">lagging strand</span> are replicated discontinuously',
+    'the leading strand is replicated piecewise, while the lagging strand is replicated continuously',
+    'both the leading strand and lagging strand are replicated continuously',
+    'both the leading strand and lagging strand are replicated discontinuously',
   ],
   [
-    '<span style="color: #7b7737; font-weight:700;">single-strand binding proteins</span> stabilize the <span style="color: #248f24; font-weight:700;">DNA double helix</span> conformation of the newly synthesized DNA',
+    'single-strand binding proteins stabilize the DNA double helix conformation of the newly synthesized DNA',
   ],
   [
-    '<span style="color: indigo; font-weight:700;">DNA&nbsp;topoisomerase</span> unwinds the <span style="color: #248f24; font-weight:700;">DNA double helix</span>',
-    '<span style="color: darkgreen; font-weight:700;">DNA&nbsp;helicase</span> releases the supercoiling tension in the <span style="color: #248f24; font-weight:700;">DNA double helix</span>',
-    '<span style="color: indigo; font-weight:700;">DNA&nbsp;topoisomerase</span> separates the two strands of the <span style="color: #248f24; font-weight:700;">DNA double helix</span>',
+    '<span style="color: indigo; font-weight:700;">DNA&nbsp;topoisomerase</span> unwinds the DNA double helix',
+    '<span style="color: darkgreen; font-weight:700;">DNA&nbsp;helicase</span> releases the supercoiling tension in the DNA double helix',
+    '<span style="color: indigo; font-weight:700;">DNA&nbsp;topoisomerase</span> separates the two strands of the DNA double helix',
   ],
   [
-    '<span style="color: maroon; font-weight:700;">Okazaki fragments</span> are DNA fragments synthesized on the <span style="color: #002699; font-weight:700;">leading strand</span>',
+    'Okazaki fragments are DNA fragments synthesized on the leading strand',
   ],
   [
     'all DNA polymerases add dNTP monomers in the 3&prime; to 5&prime; direction of the template strand',
     'all DNA polymerases add dNTP monomers to the terminal 5&prime;-OH of the newly synthesized strand',
   ],
   [
-    '<span style="color: steelblue; font-weight:700;">primase</span> creates the <span style="color: #248f24; font-weight:700;">DNA primers</span> that serve as a starting point for DNA synthesis',
-    '<span style="color: steelblue; font-weight:700;">primase</span> is a type of DNA polymerase that creates a DNA primer',
+    '<span style="color: #3b6d96; font-weight:700;">primase</span> creates the DNA primers that serve as a starting point for DNA synthesis',
+    '<span style="color: #3b6d96; font-weight:700;">primase</span> is a type of DNA polymerase that creates a DNA primer',
   ],
   [
-    'in the final step, <span style="color: #b45918; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8544;</span> seals the gaps between the <span style="color: maroon; font-weight:700;">Okazaki fragments</span> to create one continuous <span style="color: #248f24; font-weight:700;">DNA strand</span>',
-    'in the final step, <span style="color: #793aaa; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8545;</span> seals the gaps between the <span style="color: maroon; font-weight:700;">Okazaki fragments</span> to create one continuous <span style="color: #248f24; font-weight:700;">DNA strand</span>',
-    'in the final step, <span style="color: #3e3ec4; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8546;</span> seals the gaps between the <span style="color: maroon; font-weight:700;">Okazaki fragments</span> to create one continuous <span style="color: #248f24; font-weight:700;">DNA strand</span>',
-    'in the final step, <span style="color: #5a8432; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8547;</span> seals the gaps between the <span style="color: maroon; font-weight:700;">Okazaki fragments</span> to create one continuous <span style="color: #248f24; font-weight:700;">DNA strand</span>',
-    'in the final step, <span style="color: darkgreen; font-weight:700;">DNA&nbsp;helicase</span> seals the gaps between the <span style="color: maroon; font-weight:700;">Okazaki fragments</span> to create one continuous <span style="color: #248f24; font-weight:700;">DNA strand</span>',
-    'in the final step, <span style="color: indigo; font-weight:700;">DNA&nbsp;topoisomerase</span> seals the gaps between the <span style="color: maroon; font-weight:700;">Okazaki fragments</span> to create one continuous <span style="color: #248f24; font-weight:700;">DNA strand</span>',
+    'in the final step, <span style="color: #b45918; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8544;</span> seals the gaps between the Okazaki fragments to create one continuous DNA strand',
+    'in the final step, <span style="color: #793aaa; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8545;</span> seals the gaps between the Okazaki fragments to create one continuous DNA strand',
+    'in the final step, <span style="color: #3e3ec4; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8546;</span> seals the gaps between the Okazaki fragments to create one continuous DNA strand',
+    'in the final step, <span style="color: #4e732c; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8547;</span> seals the gaps between the Okazaki fragments to create one continuous DNA strand',
+    'in the final step, <span style="color: darkgreen; font-weight:700;">DNA&nbsp;helicase</span> seals the gaps between the Okazaki fragments to create one continuous DNA strand',
+    'in the final step, <span style="color: indigo; font-weight:700;">DNA&nbsp;topoisomerase</span> seals the gaps between the Okazaki fragments to create one continuous DNA strand',
   ],
   [
-    '<span style="color: #793aaa; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8545;</span> removes <span style="color: #b33000; font-weight:700;">RNA primers</span> and fills the gaps with DNA between <span style="color: maroon; font-weight:700;">Okazaki fragments</span>',
-    '<span style="color: #793aaa; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8545;</span> removes the <span style="color: #b33000; font-weight:700;">RNA primers</span> at the beginning of each Okazaki fragment and replaces them with DNA',
-    '<span style="color: #3e3ec4; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8546;</span> removes <span style="color: #b33000; font-weight:700;">RNA primers</span> and fills the gaps with DNA between <span style="color: maroon; font-weight:700;">Okazaki fragments</span>',
-    '<span style="color: #3e3ec4; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8546;</span> removes the <span style="color: #b33000; font-weight:700;">RNA primers</span> at the beginning of each Okazaki fragment and replaces them with DNA',
-    '<span style="color: #5a8432; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8547;</span> removes <span style="color: #b33000; font-weight:700;">RNA primers</span> and fills the gaps with DNA between <span style="color: maroon; font-weight:700;">Okazaki fragments</span>',
-    '<span style="color: #5a8432; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8547;</span> removes the <span style="color: #b33000; font-weight:700;">RNA primers</span> at the beginning of each Okazaki fragment and replaces them with DNA',
-    '<span style="color: mediumvioletred; font-weight:700;">DNA&nbsp;ligase</span> removes <span style="color: #b33000; font-weight:700;">RNA primers</span> and fills the gaps with DNA between <span style="color: maroon; font-weight:700;">Okazaki fragments</span>',
-    '<span style="color: mediumvioletred; font-weight:700;">DNA&nbsp;ligase</span> removes the <span style="color: #b33000; font-weight:700;">RNA primers</span> at the beginning of each Okazaki fragment and replaces them with DNA',
-    '<span style="color: darkgreen; font-weight:700;">DNA&nbsp;helicase</span> removes <span style="color: #b33000; font-weight:700;">RNA primers</span> and fills the gaps with DNA between <span style="color: maroon; font-weight:700;">Okazaki fragments</span>',
-    '<span style="color: darkgreen; font-weight:700;">DNA&nbsp;helicase</span> removes the <span style="color: #b33000; font-weight:700;">RNA primers</span> at the beginning of each Okazaki fragment and replaces them with DNA',
-    '<span style="color: indigo; font-weight:700;">DNA&nbsp;topoisomerase</span> removes <span style="color: #b33000; font-weight:700;">RNA primers</span> and fills the gaps with DNA between <span style="color: maroon; font-weight:700;">Okazaki fragments</span>',
-    '<span style="color: indigo; font-weight:700;">DNA&nbsp;topoisomerase</span> removes the <span style="color: #b33000; font-weight:700;">RNA primers</span> at the beginning of each Okazaki fragment and replaces them with DNA',
+    '<span style="color: #793aaa; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8545;</span> removes RNA primers and fills the gaps with DNA between Okazaki fragments',
+    '<span style="color: #793aaa; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8545;</span> removes the RNA primers at the beginning of each Okazaki fragment and replaces them with DNA',
+    '<span style="color: #3e3ec4; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8546;</span> removes RNA primers and fills the gaps with DNA between Okazaki fragments',
+    '<span style="color: #3e3ec4; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8546;</span> removes the RNA primers at the beginning of each Okazaki fragment and replaces them with DNA',
+    '<span style="color: #4e732c; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8547;</span> removes RNA primers and fills the gaps with DNA between Okazaki fragments',
+    '<span style="color: #4e732c; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8547;</span> removes the RNA primers at the beginning of each Okazaki fragment and replaces them with DNA',
+    '<span style="color: #c51584; font-weight:700;">DNA&nbsp;ligase</span> removes RNA primers and fills the gaps with DNA between Okazaki fragments',
+    '<span style="color: #c51584; font-weight:700;">DNA&nbsp;ligase</span> removes the RNA primers at the beginning of each Okazaki fragment and replaces them with DNA',
+    '<span style="color: darkgreen; font-weight:700;">DNA&nbsp;helicase</span> removes RNA primers and fills the gaps with DNA between Okazaki fragments',
+    '<span style="color: darkgreen; font-weight:700;">DNA&nbsp;helicase</span> removes the RNA primers at the beginning of each Okazaki fragment and replaces them with DNA',
+    '<span style="color: indigo; font-weight:700;">DNA&nbsp;topoisomerase</span> removes RNA primers and fills the gaps with DNA between Okazaki fragments',
+    '<span style="color: indigo; font-weight:700;">DNA&nbsp;topoisomerase</span> removes the RNA primers at the beginning of each Okazaki fragment and replaces them with DNA',
   ],
   [
     'the <span style="color: #b45918; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8544;</span> holoenzyme is responsible for the synthesis of most of the bacterial chromosome',
     'the <span style="color: #793aaa; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8545;</span> holoenzyme is responsible for the synthesis of most of the bacterial chromosome',
-    'the <span style="color: #5a8432; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8547;</span> holoenzyme is responsible for the synthesis of most of the bacterial chromosome',
-    '<span style="color: #b45918; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8544;</span> is the major replicative polymerase that functions in the synthesis both the <span style="color: #002699; font-weight:700;">leading strand</span> and <span style="color: #995c00; font-weight:700;">lagging strand</span>',
-    '<span style="color: #793aaa; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8545;</span> is the major replicative polymerase that functions in the synthesis both the <span style="color: #002699; font-weight:700;">leading strand</span> and <span style="color: #995c00; font-weight:700;">lagging strand</span>',
-    '<span style="color: #5a8432; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8547;</span> is the major replicative polymerase that functions in the synthesis both the <span style="color: #002699; font-weight:700;">leading strand</span> and <span style="color: #995c00; font-weight:700;">lagging strand</span>',
-    'one complex of <span style="color: #b45918; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8544;</span> is responsible for synthesizing the entire <span style="color: #002699; font-weight:700;">leading strand</span>',
-    'one complex of <span style="color: #793aaa; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8545;</span> is responsible for synthesizing the entire <span style="color: #002699; font-weight:700;">leading strand</span>',
-    'one complex of <span style="color: #5a8432; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8547;</span> is responsible for synthesizing the entire <span style="color: #002699; font-weight:700;">leading strand</span>',
+    'the <span style="color: #4e732c; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8547;</span> holoenzyme is responsible for the synthesis of most of the bacterial chromosome',
+    '<span style="color: #b45918; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8544;</span> is the major replicative polymerase that functions in the synthesis both the leading strand and lagging strand',
+    '<span style="color: #793aaa; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8545;</span> is the major replicative polymerase that functions in the synthesis both the leading strand and lagging strand',
+    '<span style="color: #4e732c; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8547;</span> is the major replicative polymerase that functions in the synthesis both the leading strand and lagging strand',
+    'one complex of <span style="color: #b45918; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8544;</span> is responsible for synthesizing the entire leading strand',
+    'one complex of <span style="color: #793aaa; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8545;</span> is responsible for synthesizing the entire leading strand',
+    'one complex of <span style="color: #4e732c; font-weight:700;">DNA&nbsp;polymerase&nbsp;&#8547;</span> is responsible for synthesizing the entire leading strand',
   ],
 );
 

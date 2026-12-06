@@ -463,8 +463,8 @@ bbq-deletion_mutant_random-04_genes-complementation-MC-questions.txt: Gene Order
   Deletion Mutants (Easy, 4 Genes, Random Labels, Deletion Table, MC)
 bbq-deletion_mutant_random-06_genes-complementation-MC-questions.txt: Gene Order from
   Deletion Mutants (Rigorous, 6 Genes, Random Labels, Deletion Table, MC)
-bbq-deletion_mutant_random-12_genes-complementation-FIB-questions.txt: Gene Order from
-  Deletion Mutants (Bonus, 12 Genes, Random Labels, Deletion Table, FiB)
+bbq-deletion_mutant_random-12_genes-complementation-FIB-questions.txt: Gene Order
+  from Deletion Mutants (Bonus, 12 Genes, Random Labels, Deletion Table, FiB)
 bbq-deletion_mutant_words-05-06_genes-complementation-FIB-questions.txt: Gene Order
   from Deletion Mutants (Medium, 5-6 Genes, Word Labels, Deletion Table, FiB)
 bbq-delta_g_prime_standard_state-questions.txt: Biochemical vs Chemical Standard Free
@@ -812,4 +812,4 @@ bbq-x_linked_reciprocal_cross-questions.txt: X-Linked Eye Color Inheritance (MC)
 bbq-x_linked_tortoiseshell-questions.txt: X-Linked Coat Color Probability (MC)
 bbq-z_score_google_sheet-questions.txt: Z-Scores in Google Sheets (MC)
 bbq-z_score_table_interp-questions.txt: Biodiversity Comparisons Using Z-Scores (MC)
-last edit: Wed Nov 18 13:10:32 2026
+last edit: Sun Dec  6 17:15:09 2026

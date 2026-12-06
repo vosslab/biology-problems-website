@@ -6,7 +6,7 @@
 ## DBsubject('Biochemistry')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-10-15')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -51,11 +51,11 @@ $showPartialCorrectAnswers = 1;
     'Nucleophilic residues may form covalent intermediates with the substrate.',
   ],
   [
-    '<span style="color: #007576; font-weight:700;">Metal ions</span> in the active site stabilize negative charges or mediate redox reactions.',
-    '<span style="color: #007576; font-weight:700;">Metal ions</span> stabilize negative charges or assist in redox reactions.',
+    'Metal ions in the active site stabilize negative charges or mediate redox reactions.',
+    'Metal ions stabilize negative charges or assist in redox reactions.',
     'Electrostatic interactions in the active site can stabilize charged intermediates.',
-    'In <span style="color: #00775f; font-weight:700;">metal ion catalysis</span>, the <span style="color: #007576; font-weight:700;">metal ions</span> can help position water molecules for nucleophilic attack.',
-    'Positively charged side chains or bound <span style="color: #007576; font-weight:700;">metal ions</span> can stabilize anionic transition states.',
+    'In <span style="color: #00775f; font-weight:700;">metal ion catalysis</span>, the metal ions can help position water molecules for nucleophilic attack.',
+    'Positively charged side chains or bound metal ions can stabilize anionic transition states.',
   ],
   [
     'Enzymes may use local changes in pH or polarity to provide a favorable <span style="color: #c80085; font-weight:700;">active site microenvironment</span>.',
@@ -96,10 +96,10 @@ $showPartialCorrectAnswers = 1;
   [
     '<span style="color: #00775f; font-weight:700;">Metal ion catalysis</span> eliminates the need for substrate binding specificity.',
     '<span style="color: #00775f; font-weight:700;">Metal ion catalysis</span> is effective only in acidic conditions.',
-    '<span style="color: #00775f; font-weight:700;">Metal ion catalysis</span> is effective only when <span style="color: #007576; font-weight:700;">metal ions</span> form covalent bonds with substrates.',
-    '<span style="color: #007576; font-weight:700;">Metal ion cofactors</span> in enzymes only serve structural roles.',
-    'The catalytic role of <span style="color: #007576; font-weight:700;">metal ions</span> is limited to maintaining structural stability.',
-    'The only function of <span style="color: #007576; font-weight:700;">metal ions</span> is to stabilize the tertiary structure of the enzyme.',
+    '<span style="color: #00775f; font-weight:700;">Metal ion catalysis</span> is effective only when metal ions form covalent bonds with substrates.',
+    'Metal ion cofactors in enzymes only serve structural roles.',
+    'The catalytic role of metal ions is limited to maintaining structural stability.',
+    'The only function of metal ions is to stabilize the tertiary structure of the enzyme.',
   ],
   [
     'The <span style="color: #c80085; font-weight:700;">active site microenvironment</span> cannot influence charge stabilization.',

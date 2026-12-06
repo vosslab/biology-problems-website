@@ -5,7 +5,7 @@
 ## DBsubject('Biotechnology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-11-18')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -34,8 +34,8 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'remediation category',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">Exxon Valdez</span>',
-      '<span style="color: #076dad; font-weight:700;">Hudson River</span>',
-      '<span style="color: #a719db; font-weight:700;">Chernobyl</span>',
+      '<span style="color: #003fff; font-weight:700;">Love Canal</span>',
+      '<span style="color: #c80085; font-weight:700;">Fukushima</span>',
       '<span style="color: #cc0066; font-weight:700;">Hinkley</span>',
     ],
     'correct' => '<span style="color: #00775f; font-weight:700;">Exxon Valdez</span>',
@@ -46,9 +46,9 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'remediation category',
     'choices' => [
       '<span style="color: #007576; font-weight:700;">Deepwater Horizon</span>',
-      '<span style="color: #0067cc; font-weight:700;">Kerala</span>',
-      '<span style="color: #a719db; font-weight:700;">Chernobyl</span>',
-      '<span style="color: #cc0066; font-weight:700;">Hinkley</span>',
+      '<span style="color: #003fff; font-weight:700;">Love Canal</span>',
+      '<span style="color: #c80085; font-weight:700;">Fukushima</span>',
+      '<span style="color: #935d00; font-weight:700;">Parkersburg</span>',
     ],
     'correct' => '<span style="color: #007576; font-weight:700;">Deepwater Horizon</span>',
   },
@@ -57,10 +57,10 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'sites',
     'singular_item' => 'remediation category',
     'choices' => [
-      '<span style="color: #00775f; font-weight:700;">Exxon Valdez</span>',
       '<span style="color: #076dad; font-weight:700;">Hudson River</span>',
       '<span style="color: #c80085; font-weight:700;">Fukushima</span>',
-      '<span style="color: #d40000; font-weight:700;">Berkeley Pit</span>',
+      '<span style="color: #cc0066; font-weight:700;">Hinkley</span>',
+      '<span style="color: #b74300; font-weight:700;">East Metro Twin Cities (Minnesota)</span>',
     ],
     'correct' => '<span style="color: #076dad; font-weight:700;">Hudson River</span>',
   },
@@ -69,10 +69,10 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'sites',
     'singular_item' => 'remediation category',
     'choices' => [
-      '<span style="color: #00775f; font-weight:700;">Exxon Valdez</span>',
       '<span style="color: #003fff; font-weight:700;">Love Canal</span>',
       '<span style="color: #0067cc; font-weight:700;">Kerala</span>',
-      '<span style="color: #cc0066; font-weight:700;">Hinkley</span>',
+      '<span style="color: #c80085; font-weight:700;">Fukushima</span>',
+      '<span style="color: #935d00; font-weight:700;">Parkersburg</span>',
     ],
     'correct' => '<span style="color: #003fff; font-weight:700;">Love Canal</span>',
   },
@@ -84,7 +84,7 @@ $showPartialCorrectAnswers = 0;
       '<span style="color: #0067cc; font-weight:700;">Kerala</span>',
       '<span style="color: #c80085; font-weight:700;">Fukushima</span>',
       '<span style="color: #cc0066; font-weight:700;">Hinkley</span>',
-      '<span style="color: #b74300; font-weight:700;">East Metro Twin Cities (Minnesota)</span>',
+      '<span style="color: #935d00; font-weight:700;">Parkersburg</span>',
     ],
     'correct' => '<span style="color: #0067cc; font-weight:700;">Kerala</span>',
   },
@@ -94,9 +94,9 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'remediation category',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">Exxon Valdez</span>',
-      '<span style="color: #076dad; font-weight:700;">Hudson River</span>',
+      '<span style="color: #0067cc; font-weight:700;">Kerala</span>',
       '<span style="color: #a719db; font-weight:700;">Chernobyl</span>',
-      '<span style="color: #935d00; font-weight:700;">Parkersburg</span>',
+      '<span style="color: #b74300; font-weight:700;">East Metro Twin Cities (Minnesota)</span>',
     ],
     'correct' => '<span style="color: #a719db; font-weight:700;">Chernobyl</span>',
   },
@@ -105,9 +105,9 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'sites',
     'singular_item' => 'remediation category',
     'choices' => [
-      '<span style="color: #00775f; font-weight:700;">Exxon Valdez</span>',
       '<span style="color: #0067cc; font-weight:700;">Kerala</span>',
       '<span style="color: #c80085; font-weight:700;">Fukushima</span>',
+      '<span style="color: #cc0066; font-weight:700;">Hinkley</span>',
       '<span style="color: #b74300; font-weight:700;">East Metro Twin Cities (Minnesota)</span>',
     ],
     'correct' => '<span style="color: #c80085; font-weight:700;">Fukushima</span>',
@@ -118,9 +118,9 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'remediation category',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">Exxon Valdez</span>',
-      '<span style="color: #c80085; font-weight:700;">Fukushima</span>',
+      '<span style="color: #0067cc; font-weight:700;">Kerala</span>',
       '<span style="color: #cc0066; font-weight:700;">Hinkley</span>',
-      '<span style="color: #935d00; font-weight:700;">Parkersburg</span>',
+      '<span style="color: #b74300; font-weight:700;">East Metro Twin Cities (Minnesota)</span>',
     ],
     'correct' => '<span style="color: #cc0066; font-weight:700;">Hinkley</span>',
   },
@@ -129,8 +129,8 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'sites',
     'singular_item' => 'remediation category',
     'choices' => [
-      '<span style="color: #076dad; font-weight:700;">Hudson River</span>',
-      '<span style="color: #c80085; font-weight:700;">Fukushima</span>',
+      '<span style="color: #00775f; font-weight:700;">Exxon Valdez</span>',
+      '<span style="color: #0067cc; font-weight:700;">Kerala</span>',
       '<span style="color: #d40000; font-weight:700;">Berkeley Pit</span>',
       '<span style="color: #935d00; font-weight:700;">Parkersburg</span>',
     ],
@@ -141,9 +141,9 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'sites',
     'singular_item' => 'remediation category',
     'choices' => [
-      '<span style="color: #003fff; font-weight:700;">Love Canal</span>',
-      '<span style="color: #a719db; font-weight:700;">Chernobyl</span>',
-      '<span style="color: #d40000; font-weight:700;">Berkeley Pit</span>',
+      '<span style="color: #076dad; font-weight:700;">Hudson River</span>',
+      '<span style="color: #0067cc; font-weight:700;">Kerala</span>',
+      '<span style="color: #cc0066; font-weight:700;">Hinkley</span>',
       '<span style="color: #b74300; font-weight:700;">East Metro Twin Cities (Minnesota)</span>',
     ],
     'correct' => '<span style="color: #b74300; font-weight:700;">East Metro Twin Cities (Minnesota)</span>',
@@ -153,9 +153,9 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'sites',
     'singular_item' => 'remediation category',
     'choices' => [
-      '<span style="color: #007576; font-weight:700;">Deepwater Horizon</span>',
       '<span style="color: #076dad; font-weight:700;">Hudson River</span>',
-      '<span style="color: #d40000; font-weight:700;">Berkeley Pit</span>',
+      '<span style="color: #a719db; font-weight:700;">Chernobyl</span>',
+      '<span style="color: #cc0066; font-weight:700;">Hinkley</span>',
       '<span style="color: #935d00; font-weight:700;">Parkersburg</span>',
     ],
     'correct' => '<span style="color: #935d00; font-weight:700;">Parkersburg</span>',

@@ -6,7 +6,7 @@
 ## DBsubject('Biostatistics')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-11-04')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -29,42 +29,42 @@ $showPartialCorrectAnswers = 1;
 
 @true_groups = (
   [
-    'we <span style="color: #9c3b10; font-weight:700;">fail to reject</span> the <span style="color: #49358c; font-weight:700;">null hypothesis, H<sub>0</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is NOT past the <span style="color: #003fff; font-weight:700;">critical value</span>',
-    'we <span style="color: #17365d; font-weight:700;">reject</span> the <span style="color: #49358c; font-weight:700;">null hypothesis, H<sub>0</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is more extreme than the <span style="color: #003fff; font-weight:700;">critical value</span>',
-    'we <span style="color: #17365d; font-weight:700;">reject</span> the <span style="color: #49358c; font-weight:700;">null hypothesis, H<sub>0</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is past the <span style="color: #003fff; font-weight:700;">critical value</span>',
+    'we fail to reject the null hypothesis, <span style="color: #49358c; font-weight:700;">H<sub>0</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is NOT past the <span style="color: #003fff; font-weight:700;">critical value</span>',
+    'we reject the null hypothesis, <span style="color: #49358c; font-weight:700;">H<sub>0</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is more extreme than the <span style="color: #003fff; font-weight:700;">critical value</span>',
+    'we reject the null hypothesis, <span style="color: #49358c; font-weight:700;">H<sub>0</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is past the <span style="color: #003fff; font-weight:700;">critical value</span>',
   ],
   [
-    'we <span style="color: #9c3b10; font-weight:700;">fail to reject</span> the <span style="color: #49358c; font-weight:700;">null hypothesis, H<sub>0</sub></span> when the <span style="color: #c80085; font-weight:700;">p-value</span> is greater than the <span style="color: #a719db; font-weight:700;">significance level, &alpha;</span>',
-    'we <span style="color: #17365d; font-weight:700;">reject</span> the <span style="color: #49358c; font-weight:700;">null hypothesis, H<sub>0</sub></span> when the <span style="color: #c80085; font-weight:700;">p-value</span> is less than the <span style="color: #a719db; font-weight:700;">significance level, &alpha;</span>',
+    'we fail to reject the null hypothesis, <span style="color: #49358c; font-weight:700;">H<sub>0</sub></span> when the <span style="color: #c80085; font-weight:700;">p-value</span> is greater than the significance level, <span style="color: #a719db; font-weight:700;">&alpha;</span>',
+    'we reject the null hypothesis, <span style="color: #49358c; font-weight:700;">H<sub>0</sub></span> when the <span style="color: #c80085; font-weight:700;">p-value</span> is less than the significance level, <span style="color: #a719db; font-weight:700;">&alpha;</span>',
   ],
   [
-    'the evidence <span style="color: #17365d; font-weight:700;">supports</span> the <span style="color: #b74300; font-weight:700;">alternative hypothesis, H<sub>a</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is more extreme than the <span style="color: #003fff; font-weight:700;">critical value</span>',
-    'the evidence <span style="color: #9c3b10; font-weight:700;">does not support</span> the <span style="color: #b74300; font-weight:700;">alternative hypothesis, H<sub>a</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is NOT past the <span style="color: #003fff; font-weight:700;">critical value</span>',
-    'the evidence <span style="color: #17365d; font-weight:700;">supports</span> the <span style="color: #b74300; font-weight:700;">alternative hypothesis, H<sub>a</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is past the <span style="color: #003fff; font-weight:700;">critical value</span>',
+    'the evidence supports the alternative hypothesis, <span style="color: #b74300; font-weight:700;">H<sub>a</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is more extreme than the <span style="color: #003fff; font-weight:700;">critical value</span>',
+    'the evidence does not support the alternative hypothesis, <span style="color: #b74300; font-weight:700;">H<sub>a</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is NOT past the <span style="color: #003fff; font-weight:700;">critical value</span>',
+    'the evidence supports the alternative hypothesis, <span style="color: #b74300; font-weight:700;">H<sub>a</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is past the <span style="color: #003fff; font-weight:700;">critical value</span>',
   ],
   [
-    'the evidence <span style="color: #17365d; font-weight:700;">supports</span> the <span style="color: #b74300; font-weight:700;">alternative hypothesis, H<sub>a</sub></span> when the <span style="color: #c80085; font-weight:700;">p-value</span> is less than the <span style="color: #a719db; font-weight:700;">significance level, &alpha;</span>',
-    'the evidence <span style="color: #9c3b10; font-weight:700;">does not support</span> the <span style="color: #b74300; font-weight:700;">alternative hypothesis, H<sub>a</sub></span> when the <span style="color: #c80085; font-weight:700;">p-value</span> is greater than the <span style="color: #a719db; font-weight:700;">significance level, &alpha;</span>',
+    'the evidence supports the alternative hypothesis, <span style="color: #b74300; font-weight:700;">H<sub>a</sub></span> when the <span style="color: #c80085; font-weight:700;">p-value</span> is less than the significance level, <span style="color: #a719db; font-weight:700;">&alpha;</span>',
+    'the evidence does not support the alternative hypothesis, <span style="color: #b74300; font-weight:700;">H<sub>a</sub></span> when the <span style="color: #c80085; font-weight:700;">p-value</span> is greater than the significance level, <span style="color: #a719db; font-weight:700;">&alpha;</span>',
   ],
 );
 @false_groups = (
   [
-    'we <span style="color: #17365d; font-weight:700;">reject</span> the <span style="color: #49358c; font-weight:700;">null hypothesis, H<sub>0</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is NOT past the <span style="color: #003fff; font-weight:700;">critical value</span>',
-    'we <span style="color: #9c3b10; font-weight:700;">fail to reject</span> the <span style="color: #49358c; font-weight:700;">null hypothesis, H<sub>0</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is more extreme than the <span style="color: #003fff; font-weight:700;">critical value</span>',
-    'we <span style="color: #9c3b10; font-weight:700;">fail to reject</span> the <span style="color: #49358c; font-weight:700;">null hypothesis, H<sub>0</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is past the <span style="color: #003fff; font-weight:700;">critical value</span>',
+    'we reject the null hypothesis, <span style="color: #49358c; font-weight:700;">H<sub>0</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is NOT past the <span style="color: #003fff; font-weight:700;">critical value</span>',
+    'we fail to reject the null hypothesis, <span style="color: #49358c; font-weight:700;">H<sub>0</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is more extreme than the <span style="color: #003fff; font-weight:700;">critical value</span>',
+    'we fail to reject the null hypothesis, <span style="color: #49358c; font-weight:700;">H<sub>0</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is past the <span style="color: #003fff; font-weight:700;">critical value</span>',
   ],
   [
-    'we <span style="color: #17365d; font-weight:700;">reject</span> the <span style="color: #49358c; font-weight:700;">null hypothesis, H<sub>0</sub></span> when the <span style="color: #c80085; font-weight:700;">p-value</span> is greater than the <span style="color: #a719db; font-weight:700;">significance level, &alpha;</span>',
-    'we <span style="color: #9c3b10; font-weight:700;">fail to reject</span> the <span style="color: #49358c; font-weight:700;">null hypothesis, H<sub>0</sub></span> when the <span style="color: #c80085; font-weight:700;">p-value</span> is less than the <span style="color: #a719db; font-weight:700;">significance level, &alpha;</span>',
+    'we reject the null hypothesis, <span style="color: #49358c; font-weight:700;">H<sub>0</sub></span> when the <span style="color: #c80085; font-weight:700;">p-value</span> is greater than the significance level, <span style="color: #a719db; font-weight:700;">&alpha;</span>',
+    'we fail to reject the null hypothesis, <span style="color: #49358c; font-weight:700;">H<sub>0</sub></span> when the <span style="color: #c80085; font-weight:700;">p-value</span> is less than the significance level, <span style="color: #a719db; font-weight:700;">&alpha;</span>',
   ],
   [
-    'the evidence <span style="color: #17365d; font-weight:700;">supports</span> the <span style="color: #b74300; font-weight:700;">alternative hypothesis, H<sub>a</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is NOT past the <span style="color: #003fff; font-weight:700;">critical value</span>',
-    'the evidence <span style="color: #9c3b10; font-weight:700;">does not support</span> the <span style="color: #b74300; font-weight:700;">alternative hypothesis, H<sub>a</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is more extreme than the <span style="color: #003fff; font-weight:700;">critical value</span>',
-    'the evidence <span style="color: #9c3b10; font-weight:700;">does not support</span> the <span style="color: #b74300; font-weight:700;">alternative hypothesis, H<sub>a</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is past the <span style="color: #003fff; font-weight:700;">critical value</span>',
+    'the evidence supports the alternative hypothesis, <span style="color: #b74300; font-weight:700;">H<sub>a</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is NOT past the <span style="color: #003fff; font-weight:700;">critical value</span>',
+    'the evidence does not support the alternative hypothesis, <span style="color: #b74300; font-weight:700;">H<sub>a</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is more extreme than the <span style="color: #003fff; font-weight:700;">critical value</span>',
+    'the evidence does not support the alternative hypothesis, <span style="color: #b74300; font-weight:700;">H<sub>a</sub></span> when the <span style="color: #00775f; font-weight:700;">test statistic</span> is past the <span style="color: #003fff; font-weight:700;">critical value</span>',
   ],
   [
-    'the evidence <span style="color: #17365d; font-weight:700;">supports</span> the <span style="color: #b74300; font-weight:700;">alternative hypothesis, H<sub>a</sub></span> when the <span style="color: #c80085; font-weight:700;">p-value</span> is greater than the <span style="color: #a719db; font-weight:700;">significance level, &alpha;</span>',
-    'the evidence <span style="color: #9c3b10; font-weight:700;">does not support</span> the <span style="color: #b74300; font-weight:700;">alternative hypothesis, H<sub>a</sub></span> when the <span style="color: #c80085; font-weight:700;">p-value</span> is less than the <span style="color: #a719db; font-weight:700;">significance level, &alpha;</span>',
+    'the evidence supports the alternative hypothesis, <span style="color: #b74300; font-weight:700;">H<sub>a</sub></span> when the <span style="color: #c80085; font-weight:700;">p-value</span> is greater than the significance level, <span style="color: #a719db; font-weight:700;">&alpha;</span>',
+    'the evidence does not support the alternative hypothesis, <span style="color: #b74300; font-weight:700;">H<sub>a</sub></span> when the <span style="color: #c80085; font-weight:700;">p-value</span> is less than the significance level, <span style="color: #a719db; font-weight:700;">&alpha;</span>',
   ],
 );
 
@@ -72,14 +72,14 @@ $showPartialCorrectAnswers = 1;
 # GLOBAL SETTINGS
 #==========================================================
 
-$topic = '<span style="color: #935d00; font-weight:700;">statistical tests</span>';
+$topic = 'statistical tests';
 my $local_random = PGrandom->new();
 $local_random->srand($problemSeed);
 my @mode_choices = ("TRUE", "FALSE");
 $mode = $mode_choices[$local_random->random(0, $#mode_choices, 1)];
 $num_distractors = 4;
 # Question text with TRUE override
-$question_true = 'Which statement about <span style="color: #935d00; font-weight:700;">statistical tests</span> is TRUE?';
+$question_true = 'Which statement about statistical tests is TRUE?';
 #==========================================================
 # SELECT GROUP
 #==========================================================

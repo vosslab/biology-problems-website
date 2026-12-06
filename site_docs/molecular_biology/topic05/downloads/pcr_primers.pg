@@ -6,7 +6,7 @@
 ## DBsubject('Laboratory Techniques')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-10-15')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -29,62 +29,62 @@ $showPartialCorrectAnswers = 1;
 
 @true_groups = (
   [
-    'the <span style="color: #248f24; font-weight:700;">primers</span> are about 18 to 30 <span style="color: maroon; font-weight:700;">nucleotides</span> in length',
+    'the <span style="color: #1f791f; font-weight:700;">primers</span> are about 18 to 30 nucleotides in length',
   ],
   [
-    'the <span style="color: #248f24; font-weight:700;">primers</span> are <span style="color: #b33000; font-weight:700;">complementary</span> to highly conserved regions of the genome',
+    'the <span style="color: #1f791f; font-weight:700;">primers</span> are complementary to highly conserved regions of the genome',
   ],
   [
-    'both <span style="color: #248f24; font-weight:700;">primers</span> have about the same <span style="color: #995c00; font-weight:700;">melting temperature (T<sub>m</sub>)</span>',
+    'both <span style="color: #1f791f; font-weight:700;">primers</span> have about the same <span style="color: #975b00; font-weight:700;">melting temperature (T<sub>m</sub>)</span>',
   ],
   [
-    q{the <span style="color: #248f24; font-weight:700;">primers</span>' <span style="color: #002699; font-weight:700;">sequences</span> do NOT bind to each other to form <span style="color: #248f24; font-weight:700;">primer</span>-dimers},
-    'the <span style="color: #248f24; font-weight:700;">primers</span> do NOT have any <span style="color: #b33000; font-weight:700;">complementary</span> regions to each other',
+    q{the <span style="color: #1f791f; font-weight:700;">primers</span>' sequences do NOT bind to each other to form <span style="color: #1f791f; font-weight:700;">primer</span>-dimers},
+    'the <span style="color: #1f791f; font-weight:700;">primers</span> do NOT have any complementary regions to each other',
   ],
   [
-    'the ends of the <span style="color: #248f24; font-weight:700;">primer</span> <span style="color: #002699; font-weight:700;">sequence</span> must NOT bind to form secondary structures',
+    'the ends of the <span style="color: #1f791f; font-weight:700;">primer</span> sequence must NOT bind to form secondary structures',
   ],
   [
     'the percentage of G/C bases in the range of 40% to 60%',
   ],
   [
-    'the <span style="color: #248f24; font-weight:700;">primers</span> have a <span style="color: #995c00; font-weight:700;">melting temperature (T<sub>m</sub>)</span> in the range of 50&deg;C to 65&deg;C',
+    'the <span style="color: #1f791f; font-weight:700;">primers</span> have a <span style="color: #975b00; font-weight:700;">melting temperature (T<sub>m</sub>)</span> in the range of 50&deg;C to 65&deg;C',
   ],
   [
-    'the <span style="color: #248f24; font-weight:700;">primers</span> would ideally have unique <span style="color: #002699; font-weight:700;">sequences</span> that a deficient in 1 of the 4 <span style="color: maroon; font-weight:700;">nucleotides</span>',
+    'the <span style="color: #1f791f; font-weight:700;">primers</span> would ideally have unique sequences that a deficient in 1 of the 4 nucleotides',
   ],
 );
 @false_groups = (
   [
-    'the <span style="color: #248f24; font-weight:700;">primers</span> are shorter than 10 <span style="color: maroon; font-weight:700;">nucleotides</span> in length',
-    'the <span style="color: #248f24; font-weight:700;">primers</span> are at least 50 <span style="color: maroon; font-weight:700;">nucleotides</span> in length, if NOT longer',
+    'the <span style="color: #1f791f; font-weight:700;">primers</span> are shorter than 10 nucleotides in length',
+    'the <span style="color: #1f791f; font-weight:700;">primers</span> are at least 50 nucleotides in length, if NOT longer',
   ],
   [
-    'the <span style="color: #248f24; font-weight:700;">primers</span> are <span style="color: #b33000; font-weight:700;">complementary</span> to highly variable regions of the genome',
+    'the <span style="color: #1f791f; font-weight:700;">primers</span> are complementary to highly variable regions of the genome',
   ],
   [
-    'each <span style="color: #248f24; font-weight:700;">primer</span> has a unique <span style="color: #995c00; font-weight:700;">melting temperature (T<sub>m</sub>)</span>, one is high and one is low',
+    'each <span style="color: #1f791f; font-weight:700;">primer</span> has a unique <span style="color: #975b00; font-weight:700;">melting temperature (T<sub>m</sub>)</span>, one is high and one is low',
   ],
   [
-    'the <span style="color: #248f24; font-weight:700;">primers</span> are rich in A/T bases at the 3&prime; end to ensure good binding',
+    'the <span style="color: #1f791f; font-weight:700;">primers</span> are rich in A/T bases at the 3&prime; end to ensure good binding',
   ],
   [
-    'the <span style="color: #248f24; font-weight:700;">primers</span> are mostly <span style="color: #b33000; font-weight:700;">complementary</span> to each other',
-    'the <span style="color: #248f24; font-weight:700;">primers</span> can readily bind to form <span style="color: #248f24; font-weight:700;">primer</span>-dimers',
+    'the <span style="color: #1f791f; font-weight:700;">primers</span> are mostly complementary to each other',
+    'the <span style="color: #1f791f; font-weight:700;">primers</span> can readily bind to form <span style="color: #1f791f; font-weight:700;">primer</span>-dimers',
   ],
   [
-    'the ends of each <span style="color: #248f24; font-weight:700;">primer</span> are self-<span style="color: #b33000; font-weight:700;">complementary</span> to form strong secondary structure',
+    'the ends of each <span style="color: #1f791f; font-weight:700;">primer</span> are self-complementary to form strong secondary structure',
   ],
   [
     'the percentage of G/C bases are less than 30%',
     'the percentage of G/C bases are more than 70%',
   ],
   [
-    'the <span style="color: #248f24; font-weight:700;">primers</span> have a <span style="color: #995c00; font-weight:700;">melting temperature (T<sub>m</sub>)</span> less than 42&deg;C',
-    'the <span style="color: #248f24; font-weight:700;">primers</span> have a <span style="color: #995c00; font-weight:700;">melting temperature (T<sub>m</sub>)</span> more than 68&deg;C',
+    'the <span style="color: #1f791f; font-weight:700;">primers</span> have a <span style="color: #975b00; font-weight:700;">melting temperature (T<sub>m</sub>)</span> less than 42&deg;C',
+    'the <span style="color: #1f791f; font-weight:700;">primers</span> have a <span style="color: #975b00; font-weight:700;">melting temperature (T<sub>m</sub>)</span> more than 68&deg;C',
   ],
   [
-    'both <span style="color: #248f24; font-weight:700;">primers</span> must always contain all four possible <span style="color: maroon; font-weight:700;">nucleotides</span>',
+    'both <span style="color: #1f791f; font-weight:700;">primers</span> must always contain all four possible nucleotides',
   ],
 );
 
@@ -92,7 +92,7 @@ $showPartialCorrectAnswers = 1;
 # GLOBAL SETTINGS
 #==========================================================
 
-$topic = 'PCR <span style="color: #248f24; font-weight:700;">primers</span> that are efficient and avoid mispriming';
+$topic = 'PCR <span style="color: #1f791f; font-weight:700;">primers</span> that are efficient and avoid mispriming';
 my $local_random = PGrandom->new();
 $local_random->srand($problemSeed);
 my @mode_choices = ("TRUE", "FALSE");

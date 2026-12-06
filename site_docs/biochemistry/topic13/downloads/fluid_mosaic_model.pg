@@ -6,7 +6,7 @@
 ## DBsubject('Cell Biology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-10-15')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -29,40 +29,40 @@ $showPartialCorrectAnswers = 1;
 
 @true_groups = (
   [
-    'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> is a <span style="color: #6c6c00; font-weight:700;">liquid</span>-like <span style="color: #b74300; font-weight:700;">structure</span>',
+    'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> is a <span style="color: #6c6c00; font-weight:700;">liquid</span>-like structure',
     'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> displays a <span style="color: #6c6c00; font-weight:700;">liquid</span>-like character.',
     'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> is a <span style="color: #3b7600; font-weight:700;">flexible</span> barrier',
   ],
   [
-    'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> is composed of a variety of <span style="color: #a719db; font-weight:700;">lipids</span> and <span style="color: #076dad; font-weight:700;">proteins</span>.',
+    'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> is composed of a variety of lipids and proteins.',
   ],
   [
-    'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> separates the interior of the <span style="color: #007a00; font-weight:700;">cell</span> from the <span style="color: #c80085; font-weight:700;">external&nbsp;environment</span>',
+    'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> separates the interior of the cell from the <span style="color: #c80085; font-weight:700;">external&nbsp;environment</span>',
   ],
 );
 @false_groups = (
   [
-    'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> is a solid, <span style="color: #935d00; font-weight:700;">rigid</span> <span style="color: #b74300; font-weight:700;">structure</span>.',
+    'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> is a solid, <span style="color: #935d00; font-weight:700;">rigid</span> structure.',
     'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> is a <span style="color: #935d00; font-weight:700;">rigid</span> barrier that separates the cytosol from the <span style="color: #c80085; font-weight:700;">external&nbsp;environment</span>',
-    'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> is a <span style="color: #935d00; font-weight:700;">rigid</span> <span style="color: #b74300; font-weight:700;">structure</span>.',
+    'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> is a <span style="color: #935d00; font-weight:700;">rigid</span> structure.',
   ],
   [
-    'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> is composed of only <span style="color: #a719db; font-weight:700;">lipids</span>.',
+    'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> is composed of only lipids.',
   ],
   [
-    'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> is composed of only <span style="color: #076dad; font-weight:700;">proteins</span>.',
+    'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> is composed of only proteins.',
   ],
   [
-    'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> provides mechanical support to the <span style="color: #007a00; font-weight:700;">cell</span>',
+    'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> provides mechanical support to the cell',
   ],
   [
     'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> facilitates transport of molecules across the membrane',
   ],
   [
-    'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> recognizes and binds to other <span style="color: #007a00; font-weight:700;">cells</span> or substances',
+    'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> recognizes and binds to other cells or substances',
   ],
   [
-    'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> provides energy to the <span style="color: #007a00; font-weight:700;">cell</span>',
+    'The <span style="color: #d40000; font-weight:700;">plasma&nbsp;membrane</span> provides energy to the cell',
   ],
 );
 

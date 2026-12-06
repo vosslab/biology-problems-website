@@ -6,7 +6,7 @@
 ## DBsubject('Biochemistry')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-10-15')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -29,11 +29,11 @@ $showPartialCorrectAnswers = 1;
 
 @true_groups = (
   [
-    'enzymes cannot <span style="color: #000099; font-weight:700;">change</span> the standard <span style="color: #006600; font-weight:700;">free energy</span> (&Delta;G&deg;&prime;) of a chemical reaction',
-    'enzymes cannot <span style="color: #000099; font-weight:700;">change</span> the Gibbs <span style="color: #006600; font-weight:700;">free energy</span> (&Delta;G) of a chemical reaction',
+    'enzymes cannot change the standard <span style="color: #006600; font-weight:700;">free energy</span> (&Delta;G&deg;&prime;) of a chemical reaction',
+    'enzymes cannot change the Gibbs <span style="color: #006600; font-weight:700;">free energy</span> (&Delta;G) of a chemical reaction',
   ],
   [
-    'enzymes cannot <span style="color: #000099; font-weight:700;">change</span> the equilibrium of the chemical reaction',
+    'enzymes cannot change the equilibrium of the chemical reaction',
   ],
   [
     'enzymes <span style="color: #990000; font-weight:700;">reduce</span> the <span style="color: #660000; font-weight:700;">activation energy</span> of a chemical reaction',
@@ -58,18 +58,18 @@ $showPartialCorrectAnswers = 1;
     'enzymes only convert substrate to product and NOT the reverse',
   ],
   [
-    'enzymes <span style="color: #000099; font-weight:700;">alter</span> the Gibbs <span style="color: #006600; font-weight:700;">free energy</span> (&Delta;G) of a chemical reaction',
-    'enzymes <span style="color: #000099; font-weight:700;">alter</span> the standard <span style="color: #006600; font-weight:700;">free energy</span> (&Delta;G&deg;&prime;) of a chemical reaction',
+    'enzymes alter the Gibbs <span style="color: #006600; font-weight:700;">free energy</span> (&Delta;G) of a chemical reaction',
+    'enzymes alter the standard <span style="color: #006600; font-weight:700;">free energy</span> (&Delta;G&deg;&prime;) of a chemical reaction',
     'enzymes make endergonic reactions proceed spontaneously',
   ],
   [
-    'enzymes <span style="color: #000099; font-weight:700;">alter</span> the equilibrium of the chemical reaction',
+    'enzymes alter the equilibrium of the chemical reaction',
   ],
   [
     'enzymes <span style="color: #007a00; font-weight:700;">increase</span> the <span style="color: #660000; font-weight:700;">activation energy</span> of a chemical reaction',
     'enzymes <span style="color: #007a00; font-weight:700;">raise</span> the <span style="color: #660000; font-weight:700;">activation energy</span> of a chemical reaction',
     'enzymes eliminate the <span style="color: #660000; font-weight:700;">activation energy</span> of a chemical reaction.',
-    'enzymes cannot <span style="color: #000099; font-weight:700;">change</span> the <span style="color: #660000; font-weight:700;">activation energy</span> of the chemical reaction',
+    'enzymes cannot change the <span style="color: #660000; font-weight:700;">activation energy</span> of the chemical reaction',
     'enzymes provide the needed <span style="color: #660000; font-weight:700;">activation energy</span> for a chemical reaction',
   ],
   [

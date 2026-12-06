@@ -37,18 +37,16 @@ Students trace glucose through glycolysis to pyruvate, calculate net ATP and NAD
 
 ## 16.2 Glycolysis Intermediate Ordering {#glycolysis-intermediate-ordering}
 
-<div id="SEQUENCEMC-glycolysis-11_items-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-SEQUENCEMC-glycolysis-11_items-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-SEQUENCEMC-glycolysis-11_items-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-SEQUENCEMC-glycolysis-11_items.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-SEQUENCEMC-glycolysis-11_items-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-SEQUENCEMC-glycolysis-11_items.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-SEQUENCEMC-glycolysis-11_items-questions.txt" data-format="human_readable" data-filename="human_readable-SEQUENCEMC-glycolysis-11_items.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<div id="ORDER-glycolysis-11_items-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-ORDER-glycolysis-11_items-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-ORDER-glycolysis-11_items-questions.txt" data-format="human_readable" data-filename="human_readable-ORDER-glycolysis-11_items.html" aria-label="Generate Human-Readable">Human-Readable</button>
 <span class="qpm-package-status" role="status" aria-live="polite"></span>
 <progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
 </div>
 
-<div class="qpm-selftest" data-bbq="bbq-SEQUENCEMC-glycolysis-11_items-questions.txt">
+<div class="qpm-selftest" data-bbq="bbq-ORDER-glycolysis-11_items-questions.txt">
 <div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-mcorder" title="Selection of the Correct Sorting Sequence Multiple Choice">Sequence MC</abbr></span>
+<span class="question-type-badges"><abbr class="question-type question-type-ord" title="Ordering">ORD</abbr></span>
 <span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Analyze" title="Separate material into parts and identify their relationships and overall structure.">Analyze <span class="bloom-level">&#10115;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Conceptual" title="Knowledge of categories, principles, theories, models, and how they relate.">Conceptual <span class="bloom-level">&#10113;</span></span></span>
 </div>
   <div class="selftest-reroll-content"></div>
@@ -61,16 +59,18 @@ Students trace glucose through glycolysis to pyruvate, calculate net ATP and NAD
 
 ## 16.3 Glycolysis Intermediate Ordering {#glycolysis-intermediate-ordering_1}
 
-<div id="ORDER-glycolysis-11_items-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-ORDER-glycolysis-11_items-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-ORDER-glycolysis-11_items-questions.txt" data-format="human_readable" data-filename="human_readable-ORDER-glycolysis-11_items.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<div id="SEQUENCEMC-glycolysis-11_items-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-SEQUENCEMC-glycolysis-11_items-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-SEQUENCEMC-glycolysis-11_items-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-SEQUENCEMC-glycolysis-11_items.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-SEQUENCEMC-glycolysis-11_items-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-SEQUENCEMC-glycolysis-11_items.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-SEQUENCEMC-glycolysis-11_items-questions.txt" data-format="human_readable" data-filename="human_readable-SEQUENCEMC-glycolysis-11_items.html" aria-label="Generate Human-Readable">Human-Readable</button>
 <span class="qpm-package-status" role="status" aria-live="polite"></span>
 <progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
 </div>
 
-<div class="qpm-selftest" data-bbq="bbq-ORDER-glycolysis-11_items-questions.txt">
+<div class="qpm-selftest" data-bbq="bbq-SEQUENCEMC-glycolysis-11_items-questions.txt">
 <div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-ord" title="Ordering">ORD</abbr></span>
+<span class="question-type-badges"><abbr class="question-type question-type-mcorder" title="Selection of the Correct Sorting Sequence Multiple Choice">Sequence MC</abbr></span>
 <span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Analyze" title="Separate material into parts and identify their relationships and overall structure.">Analyze <span class="bloom-level">&#10115;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Conceptual" title="Knowledge of categories, principles, theories, models, and how they relate.">Conceptual <span class="bloom-level">&#10113;</span></span></span>
 </div>
   <div class="selftest-reroll-content"></div>

@@ -204,9 +204,32 @@ Students determine how multiple genes interact to produce phenotypes, including 
 
 </section>
 
+<section class="problem-set" markdown="1" aria-labelledby="horse-coat-genotypes-from-offspring-patterns">
+
+## 5.9 Horse Coat Genotypes from Offspring Patterns {#horse-coat-genotypes-from-offspring-patterns}
+
+<div id="horse_coat_pattern_inference-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-horse_coat_pattern_inference-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-horse_coat_pattern_inference-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-horse_coat_pattern_inference.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-horse_coat_pattern_inference-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-horse_coat_pattern_inference.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-horse_coat_pattern_inference-questions.txt" data-format="human_readable" data-filename="human_readable-horse_coat_pattern_inference.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-horse_coat_pattern_inference-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
 <section class="problem-set" markdown="1" aria-labelledby="lethal-allele-cross-ratios-and-survival-fractions">
 
-## 5.9 Lethal Allele Cross Ratios and Survival Fractions {#lethal-allele-cross-ratios-and-survival-fractions}
+## 5.10 Lethal Allele Cross Ratios and Survival Fractions {#lethal-allele-cross-ratios-and-survival-fractions}
 
 <div id="lethal_allele_survival-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-lethal_allele_survival-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -230,7 +253,7 @@ Students determine how multiple genes interact to produce phenotypes, including 
 
 <section class="problem-set" markdown="1" aria-labelledby="degrees-of-dominance-from-monohybrid-cross-results">
 
-## 5.10 Degrees of Dominance from Monohybrid Cross Results {#degrees-of-dominance-from-monohybrid-cross-results}
+## 5.11 Degrees of Dominance from Monohybrid Cross Results {#degrees-of-dominance-from-monohybrid-cross-results}
 
 <div id="monohybrid_degrees_of_dominance-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-monohybrid_degrees_of_dominance-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -252,9 +275,55 @@ Students determine how multiple genes interact to produce phenotypes, including 
 
 </section>
 
+<section class="problem-set" markdown="1" aria-labelledby="two-gene-phenotype-probabilities-with-incomplete-dominance-and-codominance">
+
+## 5.12 Two-Gene Phenotype Probabilities with Incomplete Dominance and Codominance {#two-gene-phenotype-probabilities-with-incomplete-dominance-and-codominance}
+
+<div id="two_gene_dominance_probability-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-two_gene_dominance_probability-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-two_gene_dominance_probability-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-two_gene_dominance_probability.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-two_gene_dominance_probability-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-two_gene_dominance_probability.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-two_gene_dominance_probability-questions.txt" data-format="human_readable" data-filename="human_readable-two_gene_dominance_probability.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-two_gene_dominance_probability-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
+<section class="problem-set" markdown="1" aria-labelledby="offspring-phenotype-probabilities-after-selection-for-brightness-bonus">
+
+## 5.13 Offspring Phenotype Probabilities After Selection for Brightness (Bonus) {#offspring-phenotype-probabilities-after-selection-for-brightness-bonus}
+
+<div id="two_gene_selected_offspring_bonus-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-two_gene_selected_offspring_bonus-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-two_gene_selected_offspring_bonus-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-two_gene_selected_offspring_bonus.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-two_gene_selected_offspring_bonus-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-two_gene_selected_offspring_bonus.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-two_gene_selected_offspring_bonus-questions.txt" data-format="human_readable" data-filename="human_readable-two_gene_selected_offspring_bonus.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-two_gene_selected_offspring_bonus-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
 <section class="problem-set" markdown="1" aria-labelledby="pedigrees-from-autosomal-inheritance-patterns-easy">
 
-## 5.11 Pedigrees from Autosomal Inheritance Patterns (Easy) {#pedigrees-from-autosomal-inheritance-patterns-easy}
+## 5.14 Pedigrees from Autosomal Inheritance Patterns (Easy) {#pedigrees-from-autosomal-inheritance-patterns-easy}
 
 <div id="write_pattern_to_pedigree-easy-autosomal-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-write_pattern_to_pedigree-easy-autosomal-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -278,7 +347,7 @@ Students determine how multiple genes interact to produce phenotypes, including 
 
 <section class="problem-set" markdown="1" aria-labelledby="autosomal-inheritance-patterns-from-pedigrees-easy">
 
-## 5.12 Autosomal Inheritance Patterns from Pedigrees (Easy) {#autosomal-inheritance-patterns-from-pedigrees-easy}
+## 5.15 Autosomal Inheritance Patterns from Pedigrees (Easy) {#autosomal-inheritance-patterns-from-pedigrees-easy}
 
 <div id="write_pedigree_pattern_matching-easy-autosomal-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-write_pedigree_pattern_matching-easy-autosomal-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -302,7 +371,7 @@ Students determine how multiple genes interact to produce phenotypes, including 
 
 <section class="problem-set" markdown="1" aria-labelledby="autosomal-inheritance-patterns-from-pedigrees-bonus">
 
-## 5.13 Autosomal Inheritance Patterns from Pedigrees (Bonus) {#autosomal-inheritance-patterns-from-pedigrees-bonus}
+## 5.16 Autosomal Inheritance Patterns from Pedigrees (Bonus) {#autosomal-inheritance-patterns-from-pedigrees-bonus}
 
 <div id="write_pedigree_to_pattern-bonus-autosomal-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-write_pedigree_to_pattern-bonus-autosomal-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -326,7 +395,7 @@ Students determine how multiple genes interact to produce phenotypes, including 
 
 <section class="problem-set" markdown="1" aria-labelledby="autosomal-inheritance-patterns-from-pedigrees-easy_1">
 
-## 5.14 Autosomal Inheritance Patterns from Pedigrees (Easy) {#autosomal-inheritance-patterns-from-pedigrees-easy_1}
+## 5.17 Autosomal Inheritance Patterns from Pedigrees (Easy) {#autosomal-inheritance-patterns-from-pedigrees-easy_1}
 
 <div id="write_pedigree_to_pattern-easy-autosomal-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-write_pedigree_to_pattern-easy-autosomal-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -350,7 +419,7 @@ Students determine how multiple genes interact to produce phenotypes, including 
 
 <section class="problem-set" markdown="1" aria-labelledby="autosomal-inheritance-patterns-from-pedigrees-medium">
 
-## 5.15 Autosomal Inheritance Patterns from Pedigrees (Medium) {#autosomal-inheritance-patterns-from-pedigrees-medium}
+## 5.18 Autosomal Inheritance Patterns from Pedigrees (Medium) {#autosomal-inheritance-patterns-from-pedigrees-medium}
 
 <div id="write_pedigree_to_pattern-medium-autosomal-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-write_pedigree_to_pattern-medium-autosomal-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -374,7 +443,7 @@ Students determine how multiple genes interact to produce phenotypes, including 
 
 <section class="problem-set" markdown="1" aria-labelledby="autosomal-inheritance-patterns-from-pedigrees-rigorous">
 
-## 5.16 Autosomal Inheritance Patterns from Pedigrees (Rigorous) {#autosomal-inheritance-patterns-from-pedigrees-rigorous}
+## 5.19 Autosomal Inheritance Patterns from Pedigrees (Rigorous) {#autosomal-inheritance-patterns-from-pedigrees-rigorous}
 
 <div id="write_pedigree_to_pattern-rigorous-autosomal-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-write_pedigree_to_pattern-rigorous-autosomal-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>

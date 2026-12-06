@@ -2207,6 +2207,13 @@
     },
     {
       "pagePath": "genetics/topic05/index.md",
+      "questionId": "bbq-horse_coat_pattern_inference-questions.txt",
+      "subjectKey": "genetics",
+      "topicKey": "topic05",
+      "topicTitle": "Gene Interactions"
+    },
+    {
+      "pagePath": "genetics/topic05/index.md",
       "questionId": "bbq-lethal_allele_survival-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic05",
@@ -2215,6 +2222,20 @@
     {
       "pagePath": "genetics/topic05/index.md",
       "questionId": "bbq-monohybrid_degrees_of_dominance-questions.txt",
+      "subjectKey": "genetics",
+      "topicKey": "topic05",
+      "topicTitle": "Gene Interactions"
+    },
+    {
+      "pagePath": "genetics/topic05/index.md",
+      "questionId": "bbq-two_gene_dominance_probability-questions.txt",
+      "subjectKey": "genetics",
+      "topicKey": "topic05",
+      "topicTitle": "Gene Interactions"
+    },
+    {
+      "pagePath": "genetics/topic05/index.md",
+      "questionId": "bbq-two_gene_selected_offspring_bonus-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic05",
       "topicTitle": "Gene Interactions"
@@ -2647,6 +2668,13 @@
       "topicTitle": "Gene Mapping"
     },
     {
+      "pagePath": "genetics/topic08/index.md",
+      "questionId": "bbq-tetrad_unordered_4_gene-distances_plus-questions.txt",
+      "subjectKey": "genetics",
+      "topicKey": "topic08",
+      "topicTitle": "Gene Mapping"
+    },
+    {
       "pagePath": "genetics/topic09/index.md",
       "questionId": "bbq-MATCH-chromosome_alterations-questions.txt",
       "subjectKey": "genetics",
@@ -2725,21 +2753,28 @@
     },
     {
       "pagePath": "genetics/topic09/index.md",
-      "questionId": "bbq-deletion_mutant_random-04_genes-MC-questions.txt",
+      "questionId": "bbq-cytogenetic_notation-sub-band_notation-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic09",
       "topicTitle": "Chromosomal Disorders"
     },
     {
       "pagePath": "genetics/topic09/index.md",
-      "questionId": "bbq-deletion_mutant_random-08_genes-complementation-MC-questions.txt",
+      "questionId": "bbq-deletion_mutant_random-04_genes-complementation-MC-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic09",
       "topicTitle": "Chromosomal Disorders"
     },
     {
       "pagePath": "genetics/topic09/index.md",
-      "questionId": "bbq-deletion_mutant_random-12_genes-FIB-questions.txt",
+      "questionId": "bbq-deletion_mutant_random-06_genes-complementation-MC-questions.txt",
+      "subjectKey": "genetics",
+      "topicKey": "topic09",
+      "topicTitle": "Chromosomal Disorders"
+    },
+    {
+      "pagePath": "genetics/topic09/index.md",
+      "questionId": "bbq-deletion_mutant_random-12_genes-complementation-FIB-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic09",
       "topicTitle": "Chromosomal Disorders"

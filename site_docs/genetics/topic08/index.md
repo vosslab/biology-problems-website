@@ -538,4 +538,27 @@ Students determine gene order on chromosomes using recombination data from test 
 
 </section>
 
+<section class="problem-set" markdown="1" aria-labelledby="gene-order-and-map-distances-from-unordered-tetrads-bonus-4-genes">
+
+## 8.23 Gene Order and Map Distances from Unordered Tetrads (Bonus, 4 Genes) {#gene-order-and-map-distances-from-unordered-tetrads-bonus-4-genes}
+
+<div id="tetrad_unordered_4_gene-distances_plus-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-tetrad_unordered_4_gene-distances_plus-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-tetrad_unordered_4_gene-distances_plus-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-tetrad_unordered_4_gene-distances_plus.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-tetrad_unordered_4_gene-distances_plus-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-tetrad_unordered_4_gene-distances_plus.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-tetrad_unordered_4_gene-distances_plus-questions.txt" data-format="human_readable" data-filename="human_readable-tetrad_unordered_4_gene-distances_plus.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-tetrad_unordered_4_gene-distances_plus-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-multi-fib" title="Multiple Fill in the Blanks">Multi-FiB</abbr></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
 </div>

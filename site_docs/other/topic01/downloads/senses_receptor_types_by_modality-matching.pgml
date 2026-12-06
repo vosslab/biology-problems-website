@@ -5,7 +5,7 @@
 ## DBsubject('Cell Biology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-10-15')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -134,12 +134,12 @@ push(@answers, (map { $_->[1] } @q_and_a));
 # HTML-safe answer labels
 # -------------------------------
 %answer_html = (
-  'Vision' => 'Vision',
-  'Smell (olfaction)' => 'Smell (olfaction)',
-  'Taste (gustation)' => 'Taste (gustation)',
-  'Hearing (audition)' => 'Hearing (audition)',
-  'Balance (vestibular)' => 'Balance (vestibular)',
-  'Touch (pressure, vibration)' => 'Touch (pressure, vibration)',
+  'Vision' => '<span style="color: #d40000; font-weight:700;">Vision</span>',
+  'Smell (olfaction)' => '<span style="color: #935d00; font-weight:700;">Smell (olfaction)</span>',
+  'Taste (gustation)' => '<span style="color: #00775f; font-weight:700;">Taste (gustation)</span>',
+  'Hearing (audition)' => '<span style="color: #003fff; font-weight:700;">Hearing (audition)</span>',
+  'Balance (vestibular)' => '<span style="color: #a719db; font-weight:700;">Balance (vestibular)</span>',
+  'Touch (pressure, vibration)' => '<span style="color: #cc0066; font-weight:700;">Touch (pressure, vibration)</span>',
 );
 
 @answers_sorted_html = map { $answer_html{$_} || $_ } @answers_sorted;
@@ -173,6 +173,7 @@ my @answer_letters_with_blank = ('', @answer_letters);
 # -------------------------------
 HEADER_TEXT(<<END_STYLE);
 <style>
+.pgml-bold { font-weight: 700; }
 .two-column {
     display: flex;
 	flex-wrap: wrap;

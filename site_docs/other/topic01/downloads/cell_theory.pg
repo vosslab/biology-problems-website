@@ -6,7 +6,7 @@
 ## DBsubject('Cell Biology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-10-15')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -29,82 +29,82 @@ $showPartialCorrectAnswers = 1;
 
 @true_groups = (
   [
-    'All <span style="color: orangered; font-weight:700;">living things</span> are composed of <span style="color: mediumblue; font-weight:700;">cells</span>.',
-    'All <span style="color: orangered; font-weight:700;">living organisms</span> are composed of one or more <span style="color: mediumblue; font-weight:700;">cells</span>.',
-    'All known <span style="color: orangered; font-weight:700;">living things</span> are made up of one or more <span style="color: mediumblue; font-weight:700;">cells</span>.',
-    'All <span style="color: orangered; font-weight:700;">living things</span> are made up of one or more <span style="color: mediumblue; font-weight:700;">cells</span>.',
-    '<span style="color: mediumblue; font-weight:700;">Cells</span> are the basic building blocks of all <span style="color: orangered; font-weight:700;">living things</span>.',
+    'All living things are composed of cells.',
+    'All living organisms are composed of one or more cells.',
+    'All known living things are made up of one or more cells.',
+    'All living things are made up of one or more cells.',
+    'Cells are the basic building blocks of all living things.',
   ],
   [
-    '<span style="color: mediumblue; font-weight:700;">Cells</span> share similar chemical composition.',
-    'All <span style="color: mediumblue; font-weight:700;">cells</span> are basically the same in chemical composition.',
+    'Cells share similar chemical composition.',
+    'All cells are basically the same in chemical composition.',
   ],
   [
-    'All <span style="color: mediumblue; font-weight:700;">cells</span> arise from pre-existing <span style="color: mediumblue; font-weight:700;">cells</span>.',
-    '<span style="color: mediumblue; font-weight:700;">Cells</span> arise from pre-existing <span style="color: mediumblue; font-weight:700;">cells</span>.',
-    'All living <span style="color: mediumblue; font-weight:700;">cells</span> arise from pre-existing <span style="color: mediumblue; font-weight:700;">cells</span> by division.',
-    'All <span style="color: mediumblue; font-weight:700;">cells</span> are produced from other <span style="color: mediumblue; font-weight:700;">cells</span>.',
-    '<span style="color: mediumblue; font-weight:700;">Cells</span> come from previously existing <span style="color: mediumblue; font-weight:700;">cells</span>.',
-    'All <span style="color: mediumblue; font-weight:700;">cells</span> come from other living <span style="color: mediumblue; font-weight:700;">cells</span>.',
-    'All <span style="color: mediumblue; font-weight:700;">cells</span> arise from other <span style="color: mediumblue; font-weight:700;">cells</span>.',
+    'All cells arise from pre-existing cells.',
+    'Cells arise from pre-existing cells.',
+    'All living cells arise from pre-existing cells by division.',
+    'All cells are produced from other cells.',
+    'Cells come from previously existing cells.',
+    'All cells come from other living cells.',
+    'All cells arise from other cells.',
   ],
   [
-    'The <span style="color: mediumblue; font-weight:700;">cell</span> is the basic unit of structure and organization in organisms.',
-    '<span style="color: mediumblue; font-weight:700;">Cells</span> are the basic unit of structure and function in all <span style="color: orangered; font-weight:700;">living things</span>.',
-    'The basic units of structure and function are <span style="color: mediumblue; font-weight:700;">cells</span>.',
-    '<span style="color: mediumblue; font-weight:700;">Cells</span> are the basic structural and functional units of <span style="color: orangered; font-weight:700;">life</span>.',
-    'The <span style="color: mediumblue; font-weight:700;">cell</span> is the smallest living thing that performs all the functions of <span style="color: orangered; font-weight:700;">life</span>.',
-    'The basic unit of <span style="color: orangered; font-weight:700;">life</span> is a cell.',
+    'The cell is the basic unit of structure and organization in organisms.',
+    'Cells are the basic unit of structure and function in all living things.',
+    'The basic units of structure and function are cells.',
+    'Cells are the basic structural and functional units of life.',
+    'The cell is the smallest living thing that performs all the functions of life.',
+    'The basic unit of life is a cell.',
   ],
   [
-    'Energy flow (metabolism and biochemistry) occurs within <span style="color: mediumblue; font-weight:700;">cells</span>.',
-    'All <span style="color: orangered; font-weight:700;">life</span> functions occur within <span style="color: mediumblue; font-weight:700;">cells</span>.',
+    'Energy flow (metabolism and biochemistry) occurs within cells.',
+    'All life functions occur within cells.',
   ],
   [
-    'Heredity information (DNA) is passed on from <span style="color: mediumblue; font-weight:700;">cell</span> to cell.',
-    'All <span style="color: mediumblue; font-weight:700;">cells</span> contain genetic information or DNA.',
+    'Heredity information (DNA) is passed on from cell to cell.',
+    'All cells contain genetic information or DNA.',
   ],
 );
 @false_groups = (
   [
-    '<span style="color: mediumblue; font-weight:700;">Cells</span> are of similar shapes and sizes.',
+    'Cells are of similar shapes and sizes.',
   ],
   [
-    '<span style="color: mediumblue; font-weight:700;">Cells</span> are too small to see without a microscope.',
+    'Cells are too small to see without a microscope.',
   ],
   [
-    'Not all organisms are composed of <span style="color: mediumblue; font-weight:700;">cells</span>, but most organisms are.',
+    'Not all organisms are composed of cells, but most organisms are.',
   ],
   [
-    'All <span style="color: mediumblue; font-weight:700;">cells</span> contain membrane-bound organelles.',
-    'All <span style="color: mediumblue; font-weight:700;">cells</span> have a nucleus which divides.',
-    'All <span style="color: mediumblue; font-weight:700;">cells</span> contain a nucleus.',
+    'All cells contain membrane-bound organelles.',
+    'All cells have a nucleus which divides.',
+    'All cells contain a nucleus.',
   ],
   [
-    'Eukaryotic <span style="color: mediumblue; font-weight:700;">cells</span> are complex.',
+    'Eukaryotic cells are complex.',
     'Humans are multicellular.',
-    'Bacteria are prokaryotic <span style="color: mediumblue; font-weight:700;">cells</span>.',
+    'Bacteria are prokaryotic cells.',
   ],
   [
-    '<span style="color: mediumblue; font-weight:700;">Cells</span> form through spontaneous generation.',
+    'Cells form through spontaneous generation.',
     'Living things can "generate" from non-living matter.',
   ],
   [
-    'The <span style="color: mediumblue; font-weight:700;">organ</span> is the basic unit of structure and organization in organisms.',
-    '<span style="color: mediumblue; font-weight:700;">Organs</span> are the basic unit of structure and function in all <span style="color: orangered; font-weight:700;">living things</span>.',
-    'The basic units of structure and function are <span style="color: mediumblue; font-weight:700;">organs</span>.',
-    '<span style="color: mediumblue; font-weight:700;">Organs</span> are the basic structural and functional units of <span style="color: orangered; font-weight:700;">life</span>.',
-    'The <span style="color: mediumblue; font-weight:700;">organ</span> is the smallest living thing that performs all the functions of <span style="color: orangered; font-weight:700;">life</span>.',
+    'The organ is the basic unit of structure and organization in organisms.',
+    'Organs are the basic unit of structure and function in all living things.',
+    'The basic units of structure and function are organs.',
+    'Organs are the basic structural and functional units of life.',
+    'The organ is the smallest living thing that performs all the functions of life.',
   ],
   [
-    '<span style="color: mediumblue; font-weight:700;">Cells</span> are made primarily of water.',
-    'All <span style="color: orangered; font-weight:700;">living things</span> are only composed of <span style="color: mediumblue; font-weight:700;">cells</span> and nothing else.',
-    'All living <span style="color: mediumblue; font-weight:700;">cells</span> require water for survival.',
-    'All living <span style="color: mediumblue; font-weight:700;">cells</span> require glucose for survival.',
-    'All living <span style="color: mediumblue; font-weight:700;">cells</span> require oxygen in order to survive.',
+    'Cells are made primarily of water.',
+    'All living things are only composed of cells and nothing else.',
+    'All living cells require water for survival.',
+    'All living cells require glucose for survival.',
+    'All living cells require oxygen in order to survive.',
   ],
   [
-    'All living <span style="color: mediumblue; font-weight:700;">cells</span> must have a <span style="color: mediumblue; font-weight:700;">cell</span> wall.',
+    'All living cells must have a cell wall.',
   ],
 );
 

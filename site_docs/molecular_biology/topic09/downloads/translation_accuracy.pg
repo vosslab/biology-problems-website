@@ -6,7 +6,7 @@
 ## DBsubject('Molecular Biology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-10-15')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -48,27 +48,27 @@ $showPartialCorrectAnswers = 1;
     'attachment of the amine on the previous <span style="color: darkblue; font-weight:700;">amino acid</span> with the carboxyl of the next <span style="color: darkblue; font-weight:700;">amino acid</span>.',
   ],
   [
-    'binding of the <span style="color: darkred; font-weight:700;">tRNA anticodon</span> to small subunit of the <span style="color: orangered; font-weight:700;">ribosome</span>.',
-    'binding of small subunit of the <span style="color: orangered; font-weight:700;">ribosome</span> to mRNA.',
-    q{binding of small subunit of the <span style="color: orangered; font-weight:700;">ribosome</span> to the mRNA's Shine-Delgarno sequence.},
+    'binding of the <span style="color: darkred; font-weight:700;">tRNA anticodon</span> to small subunit of the <span style="color: #c23500; font-weight:700;">ribosome</span>.',
+    'binding of small subunit of the <span style="color: #c23500; font-weight:700;">ribosome</span> to mRNA.',
+    q{binding of small subunit of the <span style="color: #c23500; font-weight:700;">ribosome</span> to the mRNA's Shine-Delgarno sequence.},
   ],
   [
-    'binding of the new <span style="color: #663300; font-weight:700;">tRNA molecule</span> to the A-site of the <span style="color: orangered; font-weight:700;">ribosome</span>.',
+    'binding of the new <span style="color: #663300; font-weight:700;">tRNA molecule</span> to the A-site of the <span style="color: #c23500; font-weight:700;">ribosome</span>.',
   ],
   [
-    'removal of the <span style="color: #663300; font-weight:700;">tRNA molecule</span> from the E-site of the <span style="color: orangered; font-weight:700;">ribosome</span>.',
+    'removal of the <span style="color: #663300; font-weight:700;">tRNA molecule</span> from the E-site of the <span style="color: #c23500; font-weight:700;">ribosome</span>.',
   ],
   [
-    'binding of large subunit of the <span style="color: orangered; font-weight:700;">ribosome</span> to the amino acyl-tRNA.',
-    q{binding of large subunit of the <span style="color: orangered; font-weight:700;">ribosome</span> to the tRNA's CCA tail.},
+    'binding of large subunit of the <span style="color: #c23500; font-weight:700;">ribosome</span> to the amino acyl-tRNA.',
+    q{binding of large subunit of the <span style="color: #c23500; font-weight:700;">ribosome</span> to the tRNA's CCA tail.},
   ],
   [
-    'translocation of the <span style="color: #663300; font-weight:700;">tRNA molecule</span> from the A-site to the E-site of the <span style="color: orangered; font-weight:700;">ribosome</span>.',
-    'translocation of the <span style="color: #663300; font-weight:700;">tRNA molecule</span> from the A-site to the P-site of the <span style="color: orangered; font-weight:700;">ribosome</span>.',
-    'translocation of the <span style="color: #663300; font-weight:700;">tRNA molecule</span> from the E-site to the A-site of the <span style="color: orangered; font-weight:700;">ribosome</span>.',
-    'translocation of the <span style="color: #663300; font-weight:700;">tRNA molecule</span> from the E-site to the P-site of the <span style="color: orangered; font-weight:700;">ribosome</span>.',
-    'translocation of the <span style="color: #663300; font-weight:700;">tRNA molecule</span> from the P-site to the A-site of the <span style="color: orangered; font-weight:700;">ribosome</span>.',
-    'translocation of the <span style="color: #663300; font-weight:700;">tRNA molecule</span> from the P-site to the E-site of the <span style="color: orangered; font-weight:700;">ribosome</span>.',
+    'translocation of the <span style="color: #663300; font-weight:700;">tRNA molecule</span> from the A-site to the E-site of the <span style="color: #c23500; font-weight:700;">ribosome</span>.',
+    'translocation of the <span style="color: #663300; font-weight:700;">tRNA molecule</span> from the A-site to the P-site of the <span style="color: #c23500; font-weight:700;">ribosome</span>.',
+    'translocation of the <span style="color: #663300; font-weight:700;">tRNA molecule</span> from the E-site to the A-site of the <span style="color: #c23500; font-weight:700;">ribosome</span>.',
+    'translocation of the <span style="color: #663300; font-weight:700;">tRNA molecule</span> from the E-site to the P-site of the <span style="color: #c23500; font-weight:700;">ribosome</span>.',
+    'translocation of the <span style="color: #663300; font-weight:700;">tRNA molecule</span> from the P-site to the A-site of the <span style="color: #c23500; font-weight:700;">ribosome</span>.',
+    'translocation of the <span style="color: #663300; font-weight:700;">tRNA molecule</span> from the P-site to the E-site of the <span style="color: #c23500; font-weight:700;">ribosome</span>.',
   ],
 );
 

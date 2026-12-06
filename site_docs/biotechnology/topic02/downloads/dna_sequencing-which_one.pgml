@@ -5,7 +5,7 @@
 ## DBsubject('Biotechnology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-11-18')
+## Date('2026-12-06')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -36,7 +36,7 @@ $showPartialCorrectAnswers = 0;
       '<span style="color: #d40000; font-weight:700;">Classical Sanger sequencing</span>',
       '<span style="color: #b74300; font-weight:700;">Terminal-dye Sanger sequencing</span>',
       '<span style="color: #6c6c00; font-weight:700;">Roche 454 pyrosequencing</span>',
-      '<span style="color: #007a00; font-weight:700;">ABI solid sequencing</span>',
+      '<span style="color: #003fff; font-weight:700;">Ion Torrent semiconductor sequencing</span>',
     ],
     'correct' => '<span style="color: #d40000; font-weight:700;">Classical Sanger sequencing</span>',
   },
@@ -47,7 +47,7 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">Terminal-dye Sanger sequencing</span>',
       '<span style="color: #007a00; font-weight:700;">ABI solid sequencing</span>',
-      '<span style="color: #a719db; font-weight:700;">PacBio single molecule real time (SMRT) sequencing</span>',
+      '<span style="color: #007576; font-weight:700;">Illumina sequencing by synthesis</span>',
       '<span style="color: #cc0066; font-weight:700;">Oxford Nanopore sequencing</span>',
     ],
     'correct' => '<span style="color: #b74300; font-weight:700;">Terminal-dye Sanger sequencing</span>',
@@ -57,10 +57,10 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'DNA sequencing techniques',
     'singular_item' => 'description',
     'choices' => [
-      '<span style="color: #b74300; font-weight:700;">Terminal-dye Sanger sequencing</span>',
+      '<span style="color: #d40000; font-weight:700;">Classical Sanger sequencing</span>',
       '<span style="color: #6c6c00; font-weight:700;">Roche 454 pyrosequencing</span>',
       '<span style="color: #003fff; font-weight:700;">Ion Torrent semiconductor sequencing</span>',
-      '<span style="color: #cc0066; font-weight:700;">Oxford Nanopore sequencing</span>',
+      '<span style="color: #a719db; font-weight:700;">PacBio single molecule real time (SMRT) sequencing</span>',
     ],
     'correct' => '<span style="color: #6c6c00; font-weight:700;">Roche 454 pyrosequencing</span>',
   },
@@ -69,10 +69,10 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'DNA sequencing techniques',
     'singular_item' => 'description',
     'choices' => [
-      '<span style="color: #b74300; font-weight:700;">Terminal-dye Sanger sequencing</span>',
+      '<span style="color: #6c6c00; font-weight:700;">Roche 454 pyrosequencing</span>',
       '<span style="color: #007a00; font-weight:700;">ABI solid sequencing</span>',
-      '<span style="color: #007576; font-weight:700;">Illumina sequencing by synthesis</span>',
-      '<span style="color: #cc0066; font-weight:700;">Oxford Nanopore sequencing</span>',
+      '<span style="color: #003fff; font-weight:700;">Ion Torrent semiconductor sequencing</span>',
+      '<span style="color: #a719db; font-weight:700;">PacBio single molecule real time (SMRT) sequencing</span>',
     ],
     'correct' => '<span style="color: #007a00; font-weight:700;">ABI solid sequencing</span>',
   },
@@ -81,9 +81,9 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'DNA sequencing techniques',
     'singular_item' => 'description',
     'choices' => [
-      '<span style="color: #6c6c00; font-weight:700;">Roche 454 pyrosequencing</span>',
+      '<span style="color: #d40000; font-weight:700;">Classical Sanger sequencing</span>',
+      '<span style="color: #007a00; font-weight:700;">ABI solid sequencing</span>',
       '<span style="color: #007576; font-weight:700;">Illumina sequencing by synthesis</span>',
-      '<span style="color: #a719db; font-weight:700;">PacBio single molecule real time (SMRT) sequencing</span>',
       '<span style="color: #cc0066; font-weight:700;">Oxford Nanopore sequencing</span>',
     ],
     'correct' => '<span style="color: #007576; font-weight:700;">Illumina sequencing by synthesis</span>',
@@ -93,10 +93,10 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'DNA sequencing techniques',
     'singular_item' => 'description',
     'choices' => [
-      '<span style="color: #b74300; font-weight:700;">Terminal-dye Sanger sequencing</span>',
       '<span style="color: #6c6c00; font-weight:700;">Roche 454 pyrosequencing</span>',
+      '<span style="color: #007a00; font-weight:700;">ABI solid sequencing</span>',
       '<span style="color: #003fff; font-weight:700;">Ion Torrent semiconductor sequencing</span>',
-      '<span style="color: #cc0066; font-weight:700;">Oxford Nanopore sequencing</span>',
+      '<span style="color: #a719db; font-weight:700;">PacBio single molecule real time (SMRT) sequencing</span>',
     ],
     'correct' => '<span style="color: #003fff; font-weight:700;">Ion Torrent semiconductor sequencing</span>',
   },
@@ -105,10 +105,10 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'DNA sequencing techniques',
     'singular_item' => 'description',
     'choices' => [
+      '<span style="color: #d40000; font-weight:700;">Classical Sanger sequencing</span>',
       '<span style="color: #b74300; font-weight:700;">Terminal-dye Sanger sequencing</span>',
-      '<span style="color: #007a00; font-weight:700;">ABI solid sequencing</span>',
+      '<span style="color: #003fff; font-weight:700;">Ion Torrent semiconductor sequencing</span>',
       '<span style="color: #a719db; font-weight:700;">PacBio single molecule real time (SMRT) sequencing</span>',
-      '<span style="color: #cc0066; font-weight:700;">Oxford Nanopore sequencing</span>',
     ],
     'correct' => '<span style="color: #a719db; font-weight:700;">PacBio single molecule real time (SMRT) sequencing</span>',
   },
@@ -117,9 +117,9 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'DNA sequencing techniques',
     'singular_item' => 'description',
     'choices' => [
+      '<span style="color: #b74300; font-weight:700;">Terminal-dye Sanger sequencing</span>',
       '<span style="color: #6c6c00; font-weight:700;">Roche 454 pyrosequencing</span>',
-      '<span style="color: #007a00; font-weight:700;">ABI solid sequencing</span>',
-      '<span style="color: #003fff; font-weight:700;">Ion Torrent semiconductor sequencing</span>',
+      '<span style="color: #a719db; font-weight:700;">PacBio single molecule real time (SMRT) sequencing</span>',
       '<span style="color: #cc0066; font-weight:700;">Oxford Nanopore sequencing</span>',
     ],
     'correct' => '<span style="color: #cc0066; font-weight:700;">Oxford Nanopore sequencing</span>',
