@@ -2836,6 +2836,13 @@
       "topicTitle": "Chromosomal Disorders"
     },
     {
+      "pagePath": "genetics/topic09/index.md",
+      "questionId": "bbq-unequal_crossover_duplication_meiosis-questions.txt",
+      "subjectKey": "genetics",
+      "topicKey": "topic09",
+      "topicTitle": "Chromosomal Disorders"
+    },
+    {
       "pagePath": "genetics/topic10/index.md",
       "questionId": "bbq-MATCH-population_genetics_terms-questions.txt",
       "subjectKey": "genetics",

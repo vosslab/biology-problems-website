@@ -3559,6 +3559,17 @@
     },
     {
       "added": null,
+      "created": "2026-12-07",
+      "family": "23c4bf4804ba28c558087952b54586c5252bc8be:problems/inheritance-problems/chromosome_visuals/unequal_crossover_duplication_meiosis.py",
+      "id": "genetics/topic09/bbq-unequal_crossover_duplication_meiosis-questions.txt",
+      "name": "Chromatid Products of Unequal Crossing Over in Tandem Repeats",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "updated": "2026-12-07",
+      "url": "genetics/topic09/#unequal_crossover_duplication_meiosis-button-container"
+    },
+    {
+      "added": null,
       "created": "2022-12-13",
       "family": "c2e5c4ce59376fd7925588f3a9b9c8ff2c933726:matching_sets/population_genetics_terms.yml",
       "id": "genetics/topic10/bbq-MATCH-population_genetics_terms-questions.txt",
@@ -6210,7 +6221,7 @@
     {
       "icon": "\ud83e\udeb0",
       "key": "genetics",
-      "sets": 161,
+      "sets": 162,
       "title": "Genetics",
       "topics": 11,
       "url": "genetics/"
@@ -6257,7 +6268,7 @@
     }
   ],
   "totals": {
-    "sets": 531,
+    "sets": 532,
     "subjects": 7,
     "topics": 57
   },
