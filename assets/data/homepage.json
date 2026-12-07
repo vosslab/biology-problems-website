@@ -142,7 +142,7 @@
       "name": "Chromosomal Translocation Outcomes (Chromosome Diagrams)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#letter_translocation_problem_visual-button-container"
+      "url": "genetics/topic09/#letter_translocation_visual-button-container"
     },
     {
       "date": "2026-10-26",
@@ -3089,7 +3089,7 @@
       "name": "Gene Order and Pairwise Map Distances from Fruit Fly Three-Point Test Crosses",
       "subject": "Genetics",
       "topic": "Gene Mapping",
-      "updated": "2026-01-11",
+      "updated": null,
       "url": "genetics/topic08/#flies-3_point_test_cross-distances_plus-button-container"
     },
     {
@@ -3177,7 +3177,7 @@
       "name": "Fruit Fly Four-Point Test Cross Gene Order and Six Pairwise Distances",
       "subject": "Genetics",
       "topic": "Gene Mapping",
-      "updated": "2026-10-27",
+      "updated": null,
       "url": "genetics/topic08/#flies-4_point_test-cross_gene_map-distances_plus-button-container"
     },
     {
@@ -3276,7 +3276,7 @@
       "name": "Gene Order and Map Distances from Unordered Tetrads (Bonus, 4 Genes)",
       "subject": "Genetics",
       "topic": "Gene Mapping",
-      "updated": "2026-10-31",
+      "updated": null,
       "url": "genetics/topic08/#tetrad_unordered_4_gene-distances_plus-button-container"
     },
     {
@@ -3413,69 +3413,69 @@
     },
     {
       "added": null,
-      "created": "2021-10-20",
-      "family": "6ab4a2f585bc363844f0aa4a1af953c18666ca0c:deletionMutants.py",
+      "created": "2026-12-06",
+      "family": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
       "id": "genetics/topic09/bbq-deletion_mutant_random-04_genes-complementation-MC-questions.txt",
       "name": "Gene Order from Deletion Mutants (Easy, 4 Genes, Random Labels, Deletion Table)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-01",
+      "updated": "2026-12-06",
       "url": "genetics/topic09/#deletion_mutant_random-04_genes-complementation-MC-button-container"
     },
     {
       "added": null,
-      "created": "2021-10-20",
-      "family": "6ab4a2f585bc363844f0aa4a1af953c18666ca0c:deletionMutants.py",
+      "created": "2026-12-06",
+      "family": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
       "id": "genetics/topic09/bbq-deletion_mutant_random-06_genes-complementation-MC-questions.txt",
       "name": "Gene Order from Deletion Mutants (Rigorous, 6 Genes, Random Labels, Deletion Table)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-01",
+      "updated": "2026-12-06",
       "url": "genetics/topic09/#deletion_mutant_random-06_genes-complementation-MC-button-container"
     },
     {
       "added": null,
-      "created": "2021-10-20",
-      "family": "6ab4a2f585bc363844f0aa4a1af953c18666ca0c:deletionMutants.py",
+      "created": "2026-12-06",
+      "family": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
       "id": "genetics/topic09/bbq-deletion_mutant_random-12_genes-complementation-FIB-questions.txt",
       "name": "Gene Order from Deletion Mutants (Bonus, 12 Genes, Random Labels, Deletion Table)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-01",
+      "updated": "2026-12-06",
       "url": "genetics/topic09/#deletion_mutant_random-12_genes-complementation-FIB-button-container"
     },
     {
       "added": null,
-      "created": "2021-10-20",
-      "family": "6ab4a2f585bc363844f0aa4a1af953c18666ca0c:deletionMutants.py",
+      "created": "2026-12-06",
+      "family": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
       "id": "genetics/topic09/bbq-deletion_mutant_words-05-06_genes-complementation-FIB-questions.txt",
       "name": "Gene Order from Deletion Mutants (Medium, 5-6 Genes, Word Labels, Deletion Table)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-01",
+      "updated": "2026-12-06",
       "url": "genetics/topic09/#deletion_mutant_words-05-06_genes-complementation-FIB-button-container"
     },
     {
       "added": null,
       "created": "2021-11-02",
       "family": "5a4e22f914f58a8ae11b47aedb08258108da0989:inheritance-problems/letter_translocation_problem_color.py",
-      "id": "genetics/topic09/bbq-letter_translocation_problem_color-questions.txt",
+      "id": "genetics/topic09/bbq-letter_translocation_color-questions.txt",
       "name": "Chromosomal Translocation Outcomes (Text)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
       "updated": "2026-12-06",
-      "url": "genetics/topic09/#letter_translocation_problem_color-button-container"
+      "url": "genetics/topic09/#letter_translocation_color-button-container"
     },
     {
       "added": "2026-11-01",
       "created": "2026-10-31",
       "family": "1c1408627f873914e8d5a42abd736c2860e1b3aa:problems/inheritance-problems/translocation/letter_translocation_problem_visual.py",
-      "id": "genetics/topic09/bbq-letter_translocation_problem_visual-questions.txt",
+      "id": "genetics/topic09/bbq-letter_translocation_visual-questions.txt",
       "name": "Chromosomal Translocation Outcomes (Chromosome Diagrams)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-10-31",
-      "url": "genetics/topic09/#letter_translocation_problem_visual-button-container"
+      "updated": "2026-12-06",
+      "url": "genetics/topic09/#letter_translocation_visual-button-container"
     },
     {
       "added": null,
@@ -3503,23 +3503,23 @@
       "added": null,
       "created": "2021-10-20",
       "family": "f02ddfe4fad3affb9d2982ab25a97341080a5777:robertsonian.py",
-      "id": "genetics/topic09/bbq-robertsonian-questions.txt",
+      "id": "genetics/topic09/bbq-robertsonian_gametes-questions.txt",
       "name": "Gametes from Robertsonian Translocation",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-10-31",
-      "url": "genetics/topic09/#robertsonian-button-container"
+      "updated": "2026-12-06",
+      "url": "genetics/topic09/#robertsonian_gametes-button-container"
     },
     {
       "added": null,
       "created": "2021-10-20",
       "family": "f02ddfe4fad3affb9d2982ab25a97341080a5777:translocation_meiosis.py",
-      "id": "genetics/topic09/bbq-translocation_meiosis_table-questions.txt",
+      "id": "genetics/topic09/bbq-translocation_meiosis_gametes-questions.txt",
       "name": "Gametes from Balanced Translocation Segregation",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-10-31",
-      "url": "genetics/topic09/#translocation_meiosis_table-button-container"
+      "updated": "2026-12-06",
+      "url": "genetics/topic09/#translocation_meiosis_gametes-button-container"
     },
     {
       "added": null,
@@ -4607,7 +4607,7 @@
       "name": "Descriptive Statistics Using Google Sheets",
       "subject": "Biostatistics",
       "topic": "Descriptive Statistics",
-      "updated": "2025-12-26",
+      "updated": null,
       "url": "biostatistics/topic02/#descriptive_stats_google_sheet-button-container"
     },
     {
@@ -6452,6 +6452,20 @@
     },
     {
       "date": "2026-12-06",
+      "name": "Gametes from Robertsonian Translocation",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#robertsonian_gametes-button-container"
+    },
+    {
+      "date": "2026-12-06",
+      "name": "Gametes from Balanced Translocation Segregation",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#translocation_meiosis_gametes-button-container"
+    },
+    {
+      "date": "2026-12-06",
       "name": "FRET Color Assignments from Donor-Acceptor Permutations",
       "subject": "Other",
       "topic": "Biophysics",
@@ -6525,7 +6539,14 @@
       "name": "Chromosomal Translocation Outcomes (Text)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#letter_translocation_problem_color-button-container"
+      "url": "genetics/topic09/#letter_translocation_color-button-container"
+    },
+    {
+      "date": "2026-12-06",
+      "name": "Chromosomal Translocation Outcomes (Chromosome Diagrams)",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#letter_translocation_visual-button-container"
     },
     {
       "date": "2026-12-06",
@@ -6582,13 +6603,6 @@
       "subject": "Biochemistry",
       "topic": "Enzyme Allostery",
       "url": "biochemistry/topic09/#metabolic_pathway_allosteric-button-container"
-    },
-    {
-      "date": "2026-12-01",
-      "name": "Gene Order from Deletion Mutants (Rigorous, 6 Genes, Random Labels, Deletion Table)",
-      "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#deletion_mutant_random-06_genes-complementation-MC-button-container"
     },
     {
       "date": "2026-11-17",
@@ -7163,20 +7177,6 @@
       "subject": "Genetics",
       "topic": "Gene Mapping",
       "url": "genetics/topic08/#flies-2_point_test_cross-which_genotypes-MA-RECOMBINANT-button-container"
-    },
-    {
-      "date": "2026-10-31",
-      "name": "Gametes from Robertsonian Translocation",
-      "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#robertsonian-button-container"
-    },
-    {
-      "date": "2026-10-31",
-      "name": "Gametes from Balanced Translocation Segregation",
-      "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#translocation_meiosis_table-button-container"
     },
     {
       "date": "2026-10-31",
@@ -7877,13 +7877,6 @@
       "subject": "Biochemistry",
       "topic": "Protein Purification",
       "url": "biochemistry/topic05/#isoelectric_two_proteins-button-container"
-    },
-    {
-      "date": "2025-12-26",
-      "name": "Descriptive Statistics Using Google Sheets",
-      "subject": "Biostatistics",
-      "topic": "Descriptive Statistics",
-      "url": "biostatistics/topic02/#descriptive_stats_google_sheet-button-container"
     },
     {
       "date": "2025-12-26",
