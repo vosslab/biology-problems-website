@@ -10,9 +10,24 @@ Students predict offspring ratios using Punnett squares, apply Mendel's principl
 
 </div>
 
+<nav class="topic-contents" aria-label="Contents">
+<ol>
+<li><a href="#chapter-section-mendelian-concepts"><span>4.1</span> Mendelian Principles and Terminology</a></li>
+<li><a href="#chapter-section-monohybrid-crosses"><span>4.2</span> Monohybrid Crosses and Punnett Squares</a></li>
+<li><a href="#chapter-section-multigene-crosses"><span>4.3</span> Gamete, Genotype, and Phenotype Counts</a></li>
+</ol>
+</nav>
+
+<section class="topic-section" markdown="1">
+
+## 4.1 Mendelian Principles and Terminology {#chapter-section-mendelian-concepts tabindex=-1}
+
+<details class="topic-section-banks" markdown="1" open>
+<summary aria-label="4.1 Mendelian Principles and Terminology, 8 problem sets">8 problem sets</summary>
+
 <section class="problem-set" markdown="1" aria-labelledby="genetics-terms-from-definitions">
 
-## 4.1 Genetics Terms from Definitions {#genetics-terms-from-definitions}
+### 4.1.1 Genetics Terms from Definitions {#genetics-terms-from-definitions}
 
 <div id="MATCH-genetics_terminology-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-MATCH-genetics_terminology-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -37,7 +52,7 @@ Students predict offspring ratios using Punnett squares, apply Mendel's principl
 
 <section class="problem-set" markdown="1" aria-labelledby="mendelian-cross-terms-from-descriptions">
 
-## 4.2 Mendelian Cross Terms from Descriptions {#mendelian-cross-terms-from-descriptions}
+### 4.1.2 Mendelian Cross Terms from Descriptions {#mendelian-cross-terms-from-descriptions}
 
 <div id="MATCH-mendel_cross_terminology-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-MATCH-mendel_cross_terminology-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -62,7 +77,7 @@ Students predict offspring ratios using Punnett squares, apply Mendel's principl
 
 <section class="problem-set" markdown="1" aria-labelledby="mendels-four-principles-of-genetics-from-descriptions">
 
-## 4.3 Mendel&#x27;s Four Principles of Genetics from Descriptions {#mendels-four-principles-of-genetics-from-descriptions}
+### 4.1.3 Mendel&#x27;s Four Principles of Genetics from Descriptions {#mendels-four-principles-of-genetics-from-descriptions}
 
 <div id="MATCH-mendel_four_principles-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-MATCH-mendel_four_principles-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -87,7 +102,7 @@ Students predict offspring ratios using Punnett squares, apply Mendel's principl
 
 <section class="problem-set" markdown="1" aria-labelledby="mendelian-genetics-terms-from-definitions">
 
-## 4.4 Mendelian Genetics Terms from Definitions {#mendelian-genetics-terms-from-definitions}
+### 4.1.4 Mendelian Genetics Terms from Definitions {#mendelian-genetics-terms-from-definitions}
 
 <div id="MATCH-mendelian_genetics_terms-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-MATCH-mendelian_genetics_terms-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -110,34 +125,9 @@ Students predict offspring ratios using Punnett squares, apply Mendel's principl
 
 </section>
 
-<section class="problem-set" markdown="1" aria-labelledby="monohybrid-cross-parental-genotypes-from-progeny-outcomes">
-
-## 4.5 Monohybrid Cross Parental Genotypes from Progeny Outcomes {#monohybrid-cross-parental-genotypes-from-progeny-outcomes}
-
-<div id="MATCH-monohybrid_cross_genotype-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-MATCH-monohybrid_cross_genotype-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-MATCH-monohybrid_cross_genotype-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-MATCH-monohybrid_cross_genotype.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-MATCH-monohybrid_cross_genotype-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-MATCH-monohybrid_cross_genotype.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-MATCH-monohybrid_cross_genotype-questions.txt" data-format="human_readable" data-filename="human_readable-MATCH-monohybrid_cross_genotype.html" aria-label="Generate Human-Readable">Human-Readable</button>
-<a class="md-button custom-button webwork_pgml" href="downloads/monohybrid_cross_genotype-matching.pgml" download aria-label="Download WeBWorK PGML">WeBWorK PGML</a>
-<span class="qpm-package-status" role="status" aria-live="polite"></span>
-<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
-</div>
-
-<div class="qpm-selftest" data-bbq="bbq-MATCH-monohybrid_cross_genotype-questions.txt">
-<div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-matching" title="Matching">Matching</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Conceptual" title="Knowledge of categories, principles, theories, models, and how they relate.">Conceptual <span class="bloom-level">&#10113;</span></span></span>
-</div>
-  <div class="selftest-reroll-content"></div>
-</div>
-
-
-</section>
-
 <section class="problem-set" markdown="1" aria-labelledby="genetics-terms-from-definitions_1">
 
-## 4.6 Genetics Terms from Definitions {#genetics-terms-from-definitions_1}
+### 4.1.5 Genetics Terms from Definitions {#genetics-terms-from-definitions_1}
 
 <div id="WOMC-genetics_terminology-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-WOMC-genetics_terminology-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -162,7 +152,7 @@ Students predict offspring ratios using Punnett squares, apply Mendel's principl
 
 <section class="problem-set" markdown="1" aria-labelledby="mendelian-cross-terms-from-descriptions_1">
 
-## 4.7 Mendelian Cross Terms from Descriptions {#mendelian-cross-terms-from-descriptions_1}
+### 4.1.6 Mendelian Cross Terms from Descriptions {#mendelian-cross-terms-from-descriptions_1}
 
 <div id="WOMC-mendel_cross_terminology-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-WOMC-mendel_cross_terminology-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -187,7 +177,7 @@ Students predict offspring ratios using Punnett squares, apply Mendel's principl
 
 <section class="problem-set" markdown="1" aria-labelledby="mendels-four-principles-of-genetics-from-descriptions_1">
 
-## 4.8 Mendel&#x27;s Four Principles of Genetics from Descriptions {#mendels-four-principles-of-genetics-from-descriptions_1}
+### 4.1.7 Mendel&#x27;s Four Principles of Genetics from Descriptions {#mendels-four-principles-of-genetics-from-descriptions_1}
 
 <div id="WOMC-mendel_four_principles-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-WOMC-mendel_four_principles-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -212,7 +202,7 @@ Students predict offspring ratios using Punnett squares, apply Mendel's principl
 
 <section class="problem-set" markdown="1" aria-labelledby="mendelian-genetics-terms-from-definitions_1">
 
-## 4.9 Mendelian Genetics Terms from Definitions {#mendelian-genetics-terms-from-definitions_1}
+### 4.1.8 Mendelian Genetics Terms from Definitions {#mendelian-genetics-terms-from-definitions_1}
 
 <div id="WOMC-mendelian_genetics_terms-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-WOMC-mendelian_genetics_terms-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -235,9 +225,45 @@ Students predict offspring ratios using Punnett squares, apply Mendel's principl
 
 </section>
 
+</details>
+
+</section>
+
+<section class="topic-section" markdown="1">
+
+## 4.2 Monohybrid Crosses and Punnett Squares {#chapter-section-monohybrid-crosses tabindex=-1}
+
+<details class="topic-section-banks" markdown="1" open>
+<summary aria-label="4.2 Monohybrid Crosses and Punnett Squares, 5 problem sets">5 problem sets</summary>
+
+<section class="problem-set" markdown="1" aria-labelledby="monohybrid-cross-parental-genotypes-from-progeny-outcomes">
+
+### 4.2.1 Monohybrid Cross Parental Genotypes from Progeny Outcomes {#monohybrid-cross-parental-genotypes-from-progeny-outcomes}
+
+<div id="MATCH-monohybrid_cross_genotype-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-MATCH-monohybrid_cross_genotype-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-MATCH-monohybrid_cross_genotype-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-MATCH-monohybrid_cross_genotype.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-MATCH-monohybrid_cross_genotype-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-MATCH-monohybrid_cross_genotype.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-MATCH-monohybrid_cross_genotype-questions.txt" data-format="human_readable" data-filename="human_readable-MATCH-monohybrid_cross_genotype.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<a class="md-button custom-button webwork_pgml" href="downloads/monohybrid_cross_genotype-matching.pgml" download aria-label="Download WeBWorK PGML">WeBWorK PGML</a>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-MATCH-monohybrid_cross_genotype-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-matching" title="Matching">Matching</abbr></span>
+<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Conceptual" title="Knowledge of categories, principles, theories, models, and how they relate.">Conceptual <span class="bloom-level">&#10113;</span></span></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
 <section class="problem-set" markdown="1" aria-labelledby="monohybrid-cross-parental-genotypes-from-progeny-outcomes_1">
 
-## 4.10 Monohybrid Cross Parental Genotypes from Progeny Outcomes {#monohybrid-cross-parental-genotypes-from-progeny-outcomes_1}
+### 4.2.2 Monohybrid Cross Parental Genotypes from Progeny Outcomes {#monohybrid-cross-parental-genotypes-from-progeny-outcomes_1}
 
 <div id="WOMC-monohybrid_cross_genotype-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-WOMC-monohybrid_cross_genotype-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -262,7 +288,7 @@ Students predict offspring ratios using Punnett squares, apply Mendel's principl
 
 <section class="problem-set" markdown="1" aria-labelledby="parental-genotype-crosses-from-monohybrid-offspring-ratios">
 
-## 4.11 Parental Genotype Crosses from Monohybrid Offspring Ratios {#parental-genotype-crosses-from-monohybrid-offspring-ratios}
+### 4.2.3 Parental Genotype Crosses from Monohybrid Offspring Ratios {#parental-genotype-crosses-from-monohybrid-offspring-ratios}
 
 <div id="monohybrid_genotype_statements-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-monohybrid_genotype_statements-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -286,7 +312,7 @@ Students predict offspring ratios using Punnett squares, apply Mendel's principl
 
 <section class="problem-set" markdown="1" aria-labelledby="unknown-parent-genotype-from-monohybrid-offspring-counts">
 
-## 4.12 Unknown Parent Genotype from Monohybrid Offspring Counts {#unknown-parent-genotype-from-monohybrid-offspring-counts}
+### 4.2.4 Unknown Parent Genotype from Monohybrid Offspring Counts {#unknown-parent-genotype-from-monohybrid-offspring-counts}
 
 <div id="monohybrid_litter_inference-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-monohybrid_litter_inference-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -310,7 +336,7 @@ Students predict offspring ratios using Punnett squares, apply Mendel's principl
 
 <section class="problem-set" markdown="1" aria-labelledby="punnett-squares-from-monohybrid-cross-descriptions">
 
-## 4.13 Punnett Squares from Monohybrid Cross Descriptions {#punnett-squares-from-monohybrid-cross-descriptions}
+### 4.2.5 Punnett Squares from Monohybrid Cross Descriptions {#punnett-squares-from-monohybrid-cross-descriptions}
 
 <div id="punnett_choice-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-punnett_choice-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -332,9 +358,20 @@ Students predict offspring ratios using Punnett squares, apply Mendel's principl
 
 </section>
 
+</details>
+
+</section>
+
+<section class="topic-section" markdown="1">
+
+## 4.3 Gamete, Genotype, and Phenotype Counts {#chapter-section-multigene-crosses tabindex=-1}
+
+<details class="topic-section-banks" markdown="1" open>
+<summary aria-label="4.3 Gamete, Genotype, and Phenotype Counts, 3 problem sets">3 problem sets</summary>
+
 <section class="problem-set" markdown="1" aria-labelledby="unique-offspring-genotype-counts-from-parental-genotypes-4-genes-with-hint">
 
-## 4.14 Unique Offspring Genotype Counts from Parental Genotypes (4 Genes, With Hint) {#unique-offspring-genotype-counts-from-parental-genotypes-4-genes-with-hint}
+### 4.3.1 Unique Offspring Genotype Counts from Parental Genotypes (4 Genes, With Hint) {#unique-offspring-genotype-counts-from-parental-genotypes-4-genes-with-hint}
 
 <div id="unique_cross_genotypes-genotypes-with_hint-4_genes-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-unique_cross_genotypes-genotypes-with_hint-4_genes-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -358,7 +395,7 @@ Students predict offspring ratios using Punnett squares, apply Mendel's principl
 
 <section class="problem-set" markdown="1" aria-labelledby="offspring-phenotype-counts-from-genetic-crosses-4-genes-with-hint">
 
-## 4.15 Offspring Phenotype Counts from Genetic Crosses (4 Genes, With Hint) {#offspring-phenotype-counts-from-genetic-crosses-4-genes-with-hint}
+### 4.3.2 Offspring Phenotype Counts from Genetic Crosses (4 Genes, With Hint) {#offspring-phenotype-counts-from-genetic-crosses-4-genes-with-hint}
 
 <div id="unique_cross_phenotypes-phenotypes-with_hint-4_genes-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-unique_cross_phenotypes-phenotypes-with_hint-4_genes-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -382,7 +419,7 @@ Students predict offspring ratios using Punnett squares, apply Mendel's principl
 
 <section class="problem-set" markdown="1" aria-labelledby="unique-gamete-counts-from-a-parental-genotype-4-genes-with-hint">
 
-## 4.16 Unique Gamete Counts from a Parental Genotype (4 Genes, With Hint) {#unique-gamete-counts-from-a-parental-genotype-4-genes-with-hint}
+### 4.3.3 Unique Gamete Counts from a Parental Genotype (4 Genes, With Hint) {#unique-gamete-counts-from-a-parental-genotype-4-genes-with-hint}
 
 <div id="unique_gametes-gametes-with_hint-4_genes-parent_1-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-unique_gametes-gametes-with_hint-4_genes-parent_1-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -401,6 +438,10 @@ Students predict offspring ratios using Punnett squares, apply Mendel's principl
   <div class="selftest-reroll-content"></div>
 </div>
 
+
+</section>
+
+</details>
 
 </section>
 

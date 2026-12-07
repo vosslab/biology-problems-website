@@ -10,9 +10,26 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 </div>
 
+<nav class="topic-contents" aria-label="Contents">
+<ol>
+<li><a href="#chapter-section-chromosome-structure"><span>9.1</span> Chromosome Structure and Alterations</a></li>
+<li><a href="#chapter-section-cytogenetic-notation"><span>9.2</span> Cytogenetic Notation</a></li>
+<li><a href="#chapter-section-deletion-mapping"><span>9.3</span> Deletion Mapping</a></li>
+<li><a href="#chapter-section-translocations"><span>9.4</span> Chromosomal Translocations</a></li>
+<li><a href="#chapter-section-polyploidy"><span>9.5</span> Polyploidy</a></li>
+</ol>
+</nav>
+
+<section class="topic-section" markdown="1">
+
+## 9.1 Chromosome Structure and Alterations {#chapter-section-chromosome-structure tabindex=-1}
+
+<details class="topic-section-banks" markdown="1" open>
+<summary aria-label="9.1 Chromosome Structure and Alterations, 7 problem sets">7 problem sets</summary>
+
 <section class="problem-set" markdown="1" aria-labelledby="chromosome-structure-alterations-from-descriptions">
 
-## 9.1 Chromosome Structure Alterations from Descriptions {#chromosome-structure-alterations-from-descriptions}
+### 9.1.1 Chromosome Structure Alterations from Descriptions {#chromosome-structure-alterations-from-descriptions}
 
 <div id="MATCH-chromosome_alterations-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-MATCH-chromosome_alterations-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -37,7 +54,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="problem-set" markdown="1" aria-labelledby="chromosome-shapes-from-descriptions">
 
-## 9.2 Chromosome Shapes from Descriptions {#chromosome-shapes-from-descriptions}
+### 9.1.2 Chromosome Shapes from Descriptions {#chromosome-shapes-from-descriptions}
 
 <div id="MATCH-chromosome_shapes-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-MATCH-chromosome_shapes-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -62,7 +79,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="problem-set" markdown="1" aria-labelledby="chromosome-structure-alterations-from-descriptions_1">
 
-## 9.3 Chromosome Structure Alterations from Descriptions {#chromosome-structure-alterations-from-descriptions_1}
+### 9.1.3 Chromosome Structure Alterations from Descriptions {#chromosome-structure-alterations-from-descriptions_1}
 
 <div id="WOMC-chromosome_alterations-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-WOMC-chromosome_alterations-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -87,7 +104,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="problem-set" markdown="1" aria-labelledby="chromosome-shapes-from-descriptions_1">
 
-## 9.4 Chromosome Shapes from Descriptions {#chromosome-shapes-from-descriptions_1}
+### 9.1.4 Chromosome Shapes from Descriptions {#chromosome-shapes-from-descriptions_1}
 
 <div id="WOMC-chromosome_shapes-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-WOMC-chromosome_shapes-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -112,7 +129,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="problem-set" markdown="1" aria-labelledby="chromosome-alterations-from-diagrams">
 
-## 9.5 Chromosome Alterations from Diagrams {#chromosome-alterations-from-diagrams}
+### 9.1.5 Chromosome Alterations from Diagrams {#chromosome-alterations-from-diagrams}
 
 <div id="chromosome_alterations_visual-matching-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-chromosome_alterations_visual-matching-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -136,7 +153,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="problem-set" markdown="1" aria-labelledby="chromosome-alteration-diagrams-from-names">
 
-## 9.6 Chromosome Alteration Diagrams from Names {#chromosome-alteration-diagrams-from-names}
+### 9.1.6 Chromosome Alteration Diagrams from Names {#chromosome-alteration-diagrams-from-names}
 
 <div id="chromosome_alterations_visual-which_one-flipped-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-chromosome_alterations_visual-which_one-flipped-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -160,7 +177,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="problem-set" markdown="1" aria-labelledby="chromosome-alterations-from-diagrams_1">
 
-## 9.7 Chromosome Alterations from Diagrams {#chromosome-alterations-from-diagrams_1}
+### 9.1.7 Chromosome Alterations from Diagrams {#chromosome-alterations-from-diagrams_1}
 
 <div id="chromosome_alterations_visual-which_one-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-chromosome_alterations_visual-which_one-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -182,9 +199,20 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 </section>
 
+</details>
+
+</section>
+
+<section class="topic-section" markdown="1">
+
+## 9.2 Cytogenetic Notation {#chapter-section-cytogenetic-notation tabindex=-1}
+
+<details class="topic-section-banks" markdown="1" open>
+<summary aria-label="9.2 Cytogenetic Notation, 5 problem sets">5 problem sets</summary>
+
 <section class="problem-set" markdown="1" aria-labelledby="aneuploidy-from-cytogenetic-notation">
 
-## 9.8 Aneuploidy from Cytogenetic Notation {#aneuploidy-from-cytogenetic-notation}
+### 9.2.1 Aneuploidy from Cytogenetic Notation {#aneuploidy-from-cytogenetic-notation}
 
 <div id="cytogenetic_notation-aneuploidy-5_choices-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-cytogenetic_notation-aneuploidy-5_choices-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -208,7 +236,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="problem-set" markdown="1" aria-labelledby="proximal-and-distal-chromosome-bands">
 
-## 9.9 Proximal and Distal Chromosome Bands {#proximal-and-distal-chromosome-bands}
+### 9.2.2 Proximal and Distal Chromosome Bands {#proximal-and-distal-chromosome-bands}
 
 <div id="cytogenetic_notation-band_order-5_choices-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-cytogenetic_notation-band_order-5_choices-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -232,7 +260,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="problem-set" markdown="1" aria-labelledby="cytogenetic-notation-from-disorder-descriptions">
 
-## 9.10 Cytogenetic Notation from Disorder Descriptions {#cytogenetic-notation-from-disorder-descriptions}
+### 9.2.3 Cytogenetic Notation from Disorder Descriptions {#cytogenetic-notation-from-disorder-descriptions}
 
 <div id="cytogenetic_notation-disorders-5_choices-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-cytogenetic_notation-disorders-5_choices-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -256,7 +284,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="problem-set" markdown="1" aria-labelledby="chromosome-rearrangements-from-cytogenetic-notation">
 
-## 9.11 Chromosome Rearrangements from Cytogenetic Notation {#chromosome-rearrangements-from-cytogenetic-notation}
+### 9.2.4 Chromosome Rearrangements from Cytogenetic Notation {#chromosome-rearrangements-from-cytogenetic-notation}
 
 <div id="cytogenetic_notation-rearrangements-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-cytogenetic_notation-rearrangements-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -280,7 +308,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="problem-set" markdown="1" aria-labelledby="regions-bands-and-subdivisions-from-cytoband-labels">
 
-## 9.12 Regions, Bands, and Subdivisions from Cytoband Labels {#regions-bands-and-subdivisions-from-cytoband-labels}
+### 9.2.5 Regions, Bands, and Subdivisions from Cytoband Labels {#regions-bands-and-subdivisions-from-cytoband-labels}
 
 <div id="cytogenetic_notation-sub-band_notation-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-cytogenetic_notation-sub-band_notation-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -301,9 +329,20 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 </section>
 
+</details>
+
+</section>
+
+<section class="topic-section" markdown="1">
+
+## 9.3 Deletion Mapping {#chapter-section-deletion-mapping tabindex=-1}
+
+<details class="topic-section-banks" markdown="1" open>
+<summary aria-label="9.3 Deletion Mapping, 4 problem sets">4 problem sets</summary>
+
 <section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-mutants-easy-4-genes-random-labels-deletion-table">
 
-## 9.13 Gene Order from Deletion Mutants (Easy, 4 Genes, Random Labels, Deletion Table) {#gene-order-from-deletion-mutants-easy-4-genes-random-labels-deletion-table}
+### 9.3.1 Gene Order from Deletion Mutants (Easy, 4 Genes, Random Labels, Deletion Table) {#gene-order-from-deletion-mutants-easy-4-genes-random-labels-deletion-table}
 
 <div id="deletion_mutant_random-04_genes-complementation-MC-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-deletion_mutant_random-04_genes-complementation-MC-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -327,7 +366,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-mutants-rigorous-6-genes-random-labels-deletion-table">
 
-## 9.14 Gene Order from Deletion Mutants (Rigorous, 6 Genes, Random Labels, Deletion Table) {#gene-order-from-deletion-mutants-rigorous-6-genes-random-labels-deletion-table}
+### 9.3.2 Gene Order from Deletion Mutants (Rigorous, 6 Genes, Random Labels, Deletion Table) {#gene-order-from-deletion-mutants-rigorous-6-genes-random-labels-deletion-table}
 
 <div id="deletion_mutant_random-06_genes-complementation-MC-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-deletion_mutant_random-06_genes-complementation-MC-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -351,7 +390,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-mutants-bonus-12-genes-random-labels-deletion-table">
 
-## 9.15 Gene Order from Deletion Mutants (Bonus, 12 Genes, Random Labels, Deletion Table) {#gene-order-from-deletion-mutants-bonus-12-genes-random-labels-deletion-table}
+### 9.3.3 Gene Order from Deletion Mutants (Bonus, 12 Genes, Random Labels, Deletion Table) {#gene-order-from-deletion-mutants-bonus-12-genes-random-labels-deletion-table}
 
 <div id="deletion_mutant_random-12_genes-complementation-FIB-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-deletion_mutant_random-12_genes-complementation-FIB-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -375,7 +414,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-mutants-medium-5-6-genes-word-labels-deletion-table">
 
-## 9.16 Gene Order from Deletion Mutants (Medium, 5-6 Genes, Word Labels, Deletion Table) {#gene-order-from-deletion-mutants-medium-5-6-genes-word-labels-deletion-table}
+### 9.3.4 Gene Order from Deletion Mutants (Medium, 5-6 Genes, Word Labels, Deletion Table) {#gene-order-from-deletion-mutants-medium-5-6-genes-word-labels-deletion-table}
 
 <div id="deletion_mutant_words-05-06_genes-complementation-FIB-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-deletion_mutant_words-05-06_genes-complementation-FIB-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -397,9 +436,20 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 </section>
 
+</details>
+
+</section>
+
+<section class="topic-section" markdown="1">
+
+## 9.4 Chromosomal Translocations {#chapter-section-translocations tabindex=-1}
+
+<details class="topic-section-banks" markdown="1" open>
+<summary aria-label="9.4 Chromosomal Translocations, 4 problem sets">4 problem sets</summary>
+
 <section class="problem-set" markdown="1" aria-labelledby="chromosomal-translocation-outcomes-text">
 
-## 9.17 Chromosomal Translocation Outcomes (Text) {#chromosomal-translocation-outcomes-text}
+### 9.4.1 Chromosomal Translocation Outcomes (Text) {#chromosomal-translocation-outcomes-text}
 
 <div id="letter_translocation_problem_color-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-letter_translocation_problem_color-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -423,7 +473,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="problem-set" markdown="1" aria-labelledby="chromosomal-translocation-outcomes-chromosome-diagrams">
 
-## 9.18 Chromosomal Translocation Outcomes (Chromosome Diagrams) {#chromosomal-translocation-outcomes-chromosome-diagrams}
+### 9.4.2 Chromosomal Translocation Outcomes (Chromosome Diagrams) {#chromosomal-translocation-outcomes-chromosome-diagrams}
 
 <div id="letter_translocation_problem_visual-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-letter_translocation_problem_visual-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -445,57 +495,9 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 </section>
 
-<section class="problem-set" markdown="1" aria-labelledby="gamete-chromosome-numbers-in-polyploids">
-
-## 9.19 Gamete Chromosome Numbers in Polyploids {#gamete-chromosome-numbers-in-polyploids}
-
-<div id="polyploid-gametes-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-polyploid-gametes-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-polyploid-gametes-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-polyploid-gametes.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-polyploid-gametes-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-polyploid-gametes.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-polyploid-gametes-questions.txt" data-format="human_readable" data-filename="human_readable-polyploid-gametes.html" aria-label="Generate Human-Readable">Human-Readable</button>
-<span class="qpm-package-status" role="status" aria-live="polite"></span>
-<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
-</div>
-
-<div class="qpm-selftest" data-bbq="bbq-polyploid-gametes-questions.txt">
-<div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Procedural" title="Knowledge of subject-specific skills, algorithms, techniques, methods, and when to use them.">Procedural <span class="bloom-level">&#10114;</span></span></span>
-</div>
-  <div class="selftest-reroll-content"></div>
-</div>
-
-
-</section>
-
-<section class="problem-set" markdown="1" aria-labelledby="monoploid-and-haploid-numbers-from-chromosome-counts">
-
-## 9.20 Monoploid and Haploid Numbers from Chromosome Counts {#monoploid-and-haploid-numbers-from-chromosome-counts}
-
-<div id="polyploid-monoploid_v_haploid-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-polyploid-monoploid_v_haploid-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-polyploid-monoploid_v_haploid-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-polyploid-monoploid_v_haploid.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-polyploid-monoploid_v_haploid-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-polyploid-monoploid_v_haploid.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-polyploid-monoploid_v_haploid-questions.txt" data-format="human_readable" data-filename="human_readable-polyploid-monoploid_v_haploid.html" aria-label="Generate Human-Readable">Human-Readable</button>
-<span class="qpm-package-status" role="status" aria-live="polite"></span>
-<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
-</div>
-
-<div class="qpm-selftest" data-bbq="bbq-polyploid-monoploid_v_haploid-questions.txt">
-<div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Procedural" title="Knowledge of subject-specific skills, algorithms, techniques, methods, and when to use them.">Procedural <span class="bloom-level">&#10114;</span></span></span>
-</div>
-  <div class="selftest-reroll-content"></div>
-</div>
-
-
-</section>
-
 <section class="problem-set" markdown="1" aria-labelledby="gametes-from-robertsonian-translocation">
 
-## 9.21 Gametes from Robertsonian Translocation {#gametes-from-robertsonian-translocation}
+### 9.4.3 Gametes from Robertsonian Translocation {#gametes-from-robertsonian-translocation}
 
 <div id="robertsonian-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-robertsonian-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -519,7 +521,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="problem-set" markdown="1" aria-labelledby="gametes-from-balanced-translocation-segregation">
 
-## 9.22 Gametes from Balanced Translocation Segregation {#gametes-from-balanced-translocation-segregation}
+### 9.4.4 Gametes from Balanced Translocation Segregation {#gametes-from-balanced-translocation-segregation}
 
 <div id="translocation_meiosis_table-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-translocation_meiosis_table-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -538,6 +540,69 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
   <div class="selftest-reroll-content"></div>
 </div>
 
+
+</section>
+
+</details>
+
+</section>
+
+<section class="topic-section" markdown="1">
+
+## 9.5 Polyploidy {#chapter-section-polyploidy tabindex=-1}
+
+<details class="topic-section-banks" markdown="1" open>
+<summary aria-label="9.5 Polyploidy, 2 problem sets">2 problem sets</summary>
+
+<section class="problem-set" markdown="1" aria-labelledby="gamete-chromosome-numbers-in-polyploids">
+
+### 9.5.1 Gamete Chromosome Numbers in Polyploids {#gamete-chromosome-numbers-in-polyploids}
+
+<div id="polyploid-gametes-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-polyploid-gametes-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-polyploid-gametes-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-polyploid-gametes.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-polyploid-gametes-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-polyploid-gametes.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-polyploid-gametes-questions.txt" data-format="human_readable" data-filename="human_readable-polyploid-gametes.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-polyploid-gametes-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
+<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Procedural" title="Knowledge of subject-specific skills, algorithms, techniques, methods, and when to use them.">Procedural <span class="bloom-level">&#10114;</span></span></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
+<section class="problem-set" markdown="1" aria-labelledby="monoploid-and-haploid-numbers-from-chromosome-counts">
+
+### 9.5.2 Monoploid and Haploid Numbers from Chromosome Counts {#monoploid-and-haploid-numbers-from-chromosome-counts}
+
+<div id="polyploid-monoploid_v_haploid-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-polyploid-monoploid_v_haploid-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-polyploid-monoploid_v_haploid-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-polyploid-monoploid_v_haploid.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-polyploid-monoploid_v_haploid-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-polyploid-monoploid_v_haploid.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-polyploid-monoploid_v_haploid-questions.txt" data-format="human_readable" data-filename="human_readable-polyploid-monoploid_v_haploid.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-polyploid-monoploid_v_haploid-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
+<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Procedural" title="Knowledge of subject-specific skills, algorithms, techniques, methods, and when to use them.">Procedural <span class="bloom-level">&#10114;</span></span></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
+</details>
 
 </section>
 

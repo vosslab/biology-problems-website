@@ -4,12 +4,23 @@
 
 ### Additions and New Features
 
+- Group the Chromosomal Disorders topic into five sections with jump links and
+  expandable problem sets. Use optional task CSV assignments and topic metadata
+  to organize other topics. Preserve saved links to individual banks and downloads.
+- Use a compact numbered contents list and give each set a chapter.section.set
+  number on sectioned topic pages.
+- Extend numbered sections to every topic with more than 13 problem sets and
+  to Hypothesis Testing and Population Genetics, which already had distinct
+  groups in their task CSVs.
+- Add numbered sections to 11 more topics in biochemistry, biotechnology,
+  genetics, laboratory methods, and molecular biology.
 - Register five genetics banks covering horse coat patterns, two-gene phenotype
   probabilities, selected-offspring crosses, four-gene unordered tetrads, and
   cytogenetic sub-band notation.
 
 ### Fixes and Maintenance
 
+- Remove the horse coat inheritance bank and its site references pending revision.
 - Use the current deletion-table generators for all four genetics tiers. Use the
   Easy and Rigorous presets for four and six genes, and keep 12 genes for Bonus.
   Match the output filenames to the title and Bloom metadata.

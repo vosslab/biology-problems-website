@@ -1,64 +1,64 @@
-subject,topic,script,flags,input,notes
-biotechnology,biotech_basics,YMATCH,,{bp_match}/biotechnology/biotech_vs_improved.yml,
-biotechnology,biotech_basics,YMATCH,,{bp_match}/biotechnology/model_organism_generation_times.yml,
-biotechnology,biotech_basics,YMATCH,,{bp_match}/biotechnology/model_organism_principles.yml,
-biotechnology,biotech_basics,YMATCH,,{bp_match}/biotechnology/model_organisms-genus_species.yml,
-biotechnology,biotech_basics,YMATCH,,{bp_match}/biotechnology/biotechnology_periods_and_milestones.yml,
-biotechnology,biotech_basics,YMCS,,{bp_mcs}/biotechnology/fermentation.yml,
-biotechnology,biotech_basics,YMCS,,{bp_mcs}/molecular_biology/mRNA_processing.yml,
-biotechnology,biotech_basics,YORDER,,{bp_order}/biotechnology/model_organism_complexity.yml,
-biotechnology,biotech_basics,{bp_root}/molecular_biology-problems/beadle_tatum-metabolic_pathway.py,--num-metabolites 4,,
-biotechnology,biotech_basics,{bp_root}/molecular_biology-problems/mutant_screen.py,--num-metabolites 4 --mc,,
-biotechnology,biotech_basics,{bp_root}/molecular_biology-problems/rna_transcribe.py,--sequence-length 6 --num-choices 4 --mc --prime,,
-biotechnology,biotech_basics,{bp_root}/molecular_biology-problems/translate_genetic_code.py,--peptide-length 5 --mc --num-choices 5,,
-,,,,,
-biotechnology,nucleic_acid_biotech,YMATCH,,{bp_match}/laboratory/cell_disruption.yml,
-biotechnology,nucleic_acid_biotech,YMATCH,,{bp_match}/biotechnology/dna_sequencing.yml,
-biotechnology,nucleic_acid_biotech,YMATCH,,{bp_match}/biotechnology/latin_phrases.yml,
-biotechnology,nucleic_acid_biotech,{bp_root}/molecular_biology-problems/complementary_sequences.py,--num-choices 4 --seqlen 6 --mc --prime,,
-biotechnology,nucleic_acid_biotech,{bp_root}/molecular_biology-problems/consensus_sequence_MC.py,--length 6 --num-sequences 6,,
-biotechnology,nucleic_acid_biotech,{bp_root}/molecular_biology-problems/dna_gel-closest_farthest_MC.py,,,
-biotechnology,nucleic_acid_biotech,{bp_root}/molecular_biology-problems/dna_gel-estimate_size-MC_or_NUM.py,--mc --num-choices 6,,
-biotechnology,nucleic_acid_biotech,{bp_root}/molecular_biology-problems/pcr_design.py,--primer-len 6 --sequence-len 9,,
-,,,,,
-biotechnology,protein_biotech,YMATCH,,{bp_match}/laboratory/protein_v_dna_gels.yml,
-biotechnology,protein_biotech,YMATCH,,{bp_match}/biotechnology/proteomics_v_metabolomics.yml,
-biotechnology,protein_biotech,YMCS,,{bp_mcs}/biotechnology/protein_stability.yml,
-biotechnology,protein_biotech,{bp_root}/biochemistry-problems/electrophoresis/isoelectric_one_protein.py,,,
-biotechnology,protein_biotech,{bp_root}/biochemistry-problems/electrophoresis/kaleidoscope_ladder/kaleidoscope_ladder_unknown_band.py,--mc --num-choices 6,,
-biotechnology,protein_biotech,{bp_root}/biochemistry-problems/electrophoresis/protein_gel_migration.py,--mc --num-choices 6,,
-,,,,,
-biotechnology,environmental_biotech,YMATCH,,{bp_match}/biotechnology/culture_enrichment.yml,
-biotechnology,environmental_biotech,YMATCH,,{bp_match}/biotechnology/plant_transgenes.yml,
-biotechnology,environmental_biotech,YMCS,,{bp_mcs}/biotechnology/xna_and_xdna.yml,
-biotechnology,environmental_biotech,YMCS,,{bp_mcs}/biotechnology/nobel_prizes.yml,
-biotechnology,environmental_biotech,YORDER,,{bp_order}/biotechnology/microbial_16s_survey.yml,
-biotechnology,environmental_biotech,YMATCH,,{bp_match}/biotechnology/remediation_sites.yml,
-biotechnology,environmental_biotech,YMATCH,,{bp_match}/biotechnology/biofuels.yml,
-biotechnology,environmental_biotech,YMCS,,{bp_mcs}/biotechnology/bloodless_glucose.yml,
-biotechnology,environmental_biotech,YMCS,,{bp_mcs}/biotechnology/plant_gene_methods.yml,
-,,,,,
-biotechnology,medicinal_biotech,YMATCH,,{bp_match}/biotechnology/gene_therapy_v_edit.yml,
-biotechnology,medicinal_biotech,YMATCH,,{bp_match}/cell_biology/stem_cell_potency.yml,
-biotechnology,medicinal_biotech,YMATCH,,{bp_match}/biotechnology/gene_delivery_vectors.yml,
-biotechnology,medicinal_biotech,YMATCH,,{bp_match}/biotechnology/rna_medicines.yml,
-biotechnology,medicinal_biotech,YMATCH,,{bp_match}/biotechnology/genome_editing_tools.yml,
-biotechnology,medicinal_biotech,YMATCH,,{bp_match}/biotechnology/gene_therapy_delivery_routes.yml,
-biotechnology,medicinal_biotech,YMATCH,,{bp_match}/biotechnology/stem_cell_sources.yml,
-biotechnology,medicinal_biotech,YMATCH,,{bp_match}/biotechnology/cancer_treatment_mechanisms.yml,
-biotechnology,medicinal_biotech,YORDER,,{bp_order}/biotechnology/animal_cloning.yml,
-biotechnology,medicinal_biotech,YMCS,,{bp_mcs}/biotechnology/mutagens_and_carcinogens.yml,
-,,,,,
-biotechnology,biotech_regulation,YMCS,,{bp_mcs}/biotechnology/inventions_v_discoveries.yml,
-biotechnology,biotech_regulation,YMATCH,,{bp_match}/biotechnology/intellectual_property.yml,
-biotechnology,biotech_regulation,YMATCH,,{bp_match}/biotechnology/transgenic_crop_regulators.yml,
-biotechnology,biotech_regulation,YMATCH,,{bp_match}/biotechnology/clinical_trial_phases.yml,
-biotechnology,biotech_regulation,YMATCH,,{bp_match}/biotechnology/food_and_drug_law_milestones.yml,
-biotechnology,biotech_regulation,YMCS,,{bp_mcs}/biotechnology/recombinant_dna_biosafety.yml,
-biotechnology,biotech_regulation,YMCS,,{bp_mcs}/biotechnology/supplement_label_claims.yml,
-biotechnology,biotech_regulation,{bp_root}/biotechnology-problems/generic_drug_exposure_ranges.py,,,
-biotechnology,biotech_regulation,YMCS,,{bp_mcs}/biotechnology/pfas_forever_chemicals.yml,
-biotechnology,biotech_regulation,{bp_root}/biotechnology-problems/pfas_filter_fate.py,,,
-biotechnology,biotech_regulation,YMATCH,,{bp_match}/biotechnology/research_agreement_terms.yml,
-,,,,,
-biotechnology,bioethics,YMATCH,,{bp_match}/biotechnology/theranos_people.yml,
+subject,topic,script,flags,input,notes,section
+biotechnology,biotech_basics,YMATCH,,{bp_match}/biotechnology/biotech_vs_improved.yml,,history-and-industry
+biotechnology,biotech_basics,YMATCH,,{bp_match}/biotechnology/model_organism_generation_times.yml,,model-organisms
+biotechnology,biotech_basics,YMATCH,,{bp_match}/biotechnology/model_organism_principles.yml,,model-organisms
+biotechnology,biotech_basics,YMATCH,,{bp_match}/biotechnology/model_organisms-genus_species.yml,,model-organisms
+biotechnology,biotech_basics,YMATCH,,{bp_match}/biotechnology/biotechnology_periods_and_milestones.yml,,history-and-industry
+biotechnology,biotech_basics,YMCS,,{bp_mcs}/biotechnology/fermentation.yml,,history-and-industry
+biotechnology,biotech_basics,YMCS,,{bp_mcs}/molecular_biology/mRNA_processing.yml,,central-dogma
+biotechnology,biotech_basics,YORDER,,{bp_order}/biotechnology/model_organism_complexity.yml,,model-organisms
+biotechnology,biotech_basics,{bp_root}/molecular_biology-problems/beadle_tatum-metabolic_pathway.py,--num-metabolites 4,,,metabolic-pathways
+biotechnology,biotech_basics,{bp_root}/molecular_biology-problems/mutant_screen.py,--num-metabolites 4 --mc,,,metabolic-pathways
+biotechnology,biotech_basics,{bp_root}/molecular_biology-problems/rna_transcribe.py,--sequence-length 6 --num-choices 4 --mc --prime,,,central-dogma
+biotechnology,biotech_basics,{bp_root}/molecular_biology-problems/translate_genetic_code.py,--peptide-length 5 --mc --num-choices 5,,,central-dogma
+,,,,,,
+biotechnology,nucleic_acid_biotech,YMATCH,,{bp_match}/laboratory/cell_disruption.yml,,
+biotechnology,nucleic_acid_biotech,YMATCH,,{bp_match}/biotechnology/dna_sequencing.yml,,
+biotechnology,nucleic_acid_biotech,YMATCH,,{bp_match}/biotechnology/latin_phrases.yml,,
+biotechnology,nucleic_acid_biotech,{bp_root}/molecular_biology-problems/complementary_sequences.py,--num-choices 4 --seqlen 6 --mc --prime,,,
+biotechnology,nucleic_acid_biotech,{bp_root}/molecular_biology-problems/consensus_sequence_MC.py,--length 6 --num-sequences 6,,,
+biotechnology,nucleic_acid_biotech,{bp_root}/molecular_biology-problems/dna_gel-closest_farthest_MC.py,,,,
+biotechnology,nucleic_acid_biotech,{bp_root}/molecular_biology-problems/dna_gel-estimate_size-MC_or_NUM.py,--mc --num-choices 6,,,
+biotechnology,nucleic_acid_biotech,{bp_root}/molecular_biology-problems/pcr_design.py,--primer-len 6 --sequence-len 9,,,
+,,,,,,
+biotechnology,protein_biotech,YMATCH,,{bp_match}/laboratory/protein_v_dna_gels.yml,,gel-electrophoresis
+biotechnology,protein_biotech,YMATCH,,{bp_match}/biotechnology/proteomics_v_metabolomics.yml,,proteomics-and-metabolomics
+biotechnology,protein_biotech,YMCS,,{bp_mcs}/biotechnology/protein_stability.yml,,protein-stability-and-charge
+biotechnology,protein_biotech,{bp_root}/biochemistry-problems/electrophoresis/isoelectric_one_protein.py,,,,protein-stability-and-charge
+biotechnology,protein_biotech,{bp_root}/biochemistry-problems/electrophoresis/kaleidoscope_ladder/kaleidoscope_ladder_unknown_band.py,--mc --num-choices 6,,,gel-electrophoresis
+biotechnology,protein_biotech,{bp_root}/biochemistry-problems/electrophoresis/protein_gel_migration.py,--mc --num-choices 6,,,gel-electrophoresis
+,,,,,,
+biotechnology,environmental_biotech,YMATCH,,{bp_match}/biotechnology/culture_enrichment.yml,,environmental-microbiology
+biotechnology,environmental_biotech,YMATCH,,{bp_match}/biotechnology/plant_transgenes.yml,,plant-and-synthetic-biology
+biotechnology,environmental_biotech,YMCS,,{bp_mcs}/biotechnology/xna_and_xdna.yml,,plant-and-synthetic-biology
+biotechnology,environmental_biotech,YMCS,,{bp_mcs}/biotechnology/nobel_prizes.yml,,research-milestones
+biotechnology,environmental_biotech,YORDER,,{bp_order}/biotechnology/microbial_16s_survey.yml,,environmental-microbiology
+biotechnology,environmental_biotech,YMATCH,,{bp_match}/biotechnology/remediation_sites.yml,,biofuels-and-remediation
+biotechnology,environmental_biotech,YMATCH,,{bp_match}/biotechnology/biofuels.yml,,biofuels-and-remediation
+biotechnology,environmental_biotech,YMCS,,{bp_mcs}/biotechnology/bloodless_glucose.yml,,research-milestones
+biotechnology,environmental_biotech,YMCS,,{bp_mcs}/biotechnology/plant_gene_methods.yml,,plant-and-synthetic-biology
+,,,,,,
+biotechnology,medicinal_biotech,YMATCH,,{bp_match}/biotechnology/gene_therapy_v_edit.yml,,genetic-medicines
+biotechnology,medicinal_biotech,YMATCH,,{bp_match}/cell_biology/stem_cell_potency.yml,,stem-cells-and-cloning
+biotechnology,medicinal_biotech,YMATCH,,{bp_match}/biotechnology/gene_delivery_vectors.yml,,gene-delivery
+biotechnology,medicinal_biotech,YMATCH,,{bp_match}/biotechnology/rna_medicines.yml,,genetic-medicines
+biotechnology,medicinal_biotech,YMATCH,,{bp_match}/biotechnology/genome_editing_tools.yml,,genetic-medicines
+biotechnology,medicinal_biotech,YMATCH,,{bp_match}/biotechnology/gene_therapy_delivery_routes.yml,,gene-delivery
+biotechnology,medicinal_biotech,YMATCH,,{bp_match}/biotechnology/stem_cell_sources.yml,,stem-cells-and-cloning
+biotechnology,medicinal_biotech,YMATCH,,{bp_match}/biotechnology/cancer_treatment_mechanisms.yml,,cancer
+biotechnology,medicinal_biotech,YORDER,,{bp_order}/biotechnology/animal_cloning.yml,,stem-cells-and-cloning
+biotechnology,medicinal_biotech,YMCS,,{bp_mcs}/biotechnology/mutagens_and_carcinogens.yml,,cancer
+,,,,,,
+biotechnology,biotech_regulation,YMCS,,{bp_mcs}/biotechnology/inventions_v_discoveries.yml,,research-and-ip
+biotechnology,biotech_regulation,YMATCH,,{bp_match}/biotechnology/intellectual_property.yml,,research-and-ip
+biotechnology,biotech_regulation,YMATCH,,{bp_match}/biotechnology/transgenic_crop_regulators.yml,,biosafety
+biotechnology,biotech_regulation,YMATCH,,{bp_match}/biotechnology/clinical_trial_phases.yml,,medical-regulation
+biotechnology,biotech_regulation,YMATCH,,{bp_match}/biotechnology/food_and_drug_law_milestones.yml,,medical-regulation
+biotechnology,biotech_regulation,YMCS,,{bp_mcs}/biotechnology/recombinant_dna_biosafety.yml,,biosafety
+biotechnology,biotech_regulation,YMCS,,{bp_mcs}/biotechnology/supplement_label_claims.yml,,medical-regulation
+biotechnology,biotech_regulation,{bp_root}/biotechnology-problems/generic_drug_exposure_ranges.py,,,,medical-regulation
+biotechnology,biotech_regulation,YMCS,,{bp_mcs}/biotechnology/pfas_forever_chemicals.yml,,pfas
+biotechnology,biotech_regulation,{bp_root}/biotechnology-problems/pfas_filter_fate.py,,,,pfas
+biotechnology,biotech_regulation,YMATCH,,{bp_match}/biotechnology/research_agreement_terms.yml,,research-and-ip
+,,,,,,
+biotechnology,bioethics,YMATCH,,{bp_match}/biotechnology/theranos_people.yml,,

@@ -8,6 +8,7 @@ No argparse here; the public parser lives in build_site.py.
 
 # Standard Library
 import html
+import io
 import os
 import re
 import glob
@@ -34,6 +35,7 @@ from bioproblems_site.topic_metadata import (
 import bioproblems_site.download_buttons as download_buttons
 import bioproblems_site.problem_set_title
 import bioproblems_site.problem_set_display as problem_set_display
+import bioproblems_site.topic_sections as topic_sections
 
 #==============
 
@@ -343,6 +345,19 @@ def problem_set_heading_ids(title: str, problem_titles: list[str]) -> list[str]:
 
 
 #==============
+def _write_section_links(
+	index_md: io.TextIOWrapper, topic_number: int, groups: list[tuple[str, str, list[str]]],
+) -> None:
+	index_md.write('<nav class="topic-contents" aria-label="Contents">\n<ol>\n')
+	for section_number, (key, title, _banks) in enumerate(groups, start=1):
+		index_md.write(
+			f'<li><a href="#chapter-section-{key}"><span>{topic_number}.{section_number}</span> '
+			f'{html.escape(title)}</a></li>\n'
+		)
+	index_md.write('</ol>\n</nav>\n\n')
+
+
+#==============
 def update_index_md(
 	topic_folder: str,
 	bbq_files: list,
@@ -352,6 +367,7 @@ def update_index_md(
 	verbose: bool,
 	stats: dict,
 	client: object = None,
+	groups: list[tuple[str, str, list[str]]] | None = None,
 ) -> None:
 	"""Update or create the topic index page and its configured artifacts.
 
@@ -364,6 +380,7 @@ def update_index_md(
 		verbose: Whether to print per-file progress.
 		stats: Mutable generation statistics.
 		client: Optional title-generation client.
+		groups: Optional editorial groups in display order.
 	"""
 	# Normalize the folder path to handle trailing slashes
 	normalized_path = os.path.normpath(topic_folder)
@@ -390,6 +407,11 @@ def update_index_md(
 	problem_titles = [get_problem_set_title(client, bbq_file) for bbq_file in bbq_files]
 	display_titles = [problem_set_display.render_title(value) for value in problem_titles]
 	heading_ids = problem_set_heading_ids(title, display_titles)
+	bank_headings = dict(zip(bbq_files, zip(problem_titles, display_titles, heading_ids)))
+	if groups is None:
+		groups = [("", "", bbq_files)]
+	has_disclosures = len(groups) > 1
+	heading_level = "###" if groups[0][0] else "##"
 	print(f"writing to {git_paths.display_path(index_md_path)}")
 	with open(index_md_path, "w", encoding="utf-8") as index_md:
 		index_md.write('<div class="topic-page" markdown="1">\n\n')
@@ -423,53 +445,75 @@ def update_index_md(
 			index_md.write(f"{reference_line}\n\n")
 
 		index_md.write('</div>\n\n')
-		for position, (bbq_file, problem_set_title, display_title, heading_id) in enumerate(
-			zip(bbq_files, problem_titles, display_titles, heading_ids), start=1,
-		):
-			file_counter["count"] += 1
-			file_progress = ""
-			if total_files:
-				file_progress = f"[{file_counter['count']}/{total_files}] "
-			print('-' * 50)
-			print(color_text(
-				f"  {file_progress}BBQ file {git_paths.display_path(bbq_file)}",
-				COLOR_CYAN,
-			))
+		if has_disclosures:
+			_write_section_links(index_md, topic_number, groups)
+		for section_number, (key, section_title, banks) in enumerate(groups, start=1):
+			section_number_label = f"{topic_number}.{section_number}"
+			number_prefix = section_number_label if key else str(topic_number)
+			if key:
+				section_id = f"chapter-section-{key}"
+				index_md.write('<section class="topic-section" markdown="1">\n\n')
+				index_md.write(
+					f"## {section_number_label} {html.escape(section_title)} {{#{section_id} tabindex=-1}}\n\n"
+				)
+			if has_disclosures:
+				count = len(banks)
+				noun = "problem set" if count == 1 else "problem sets"
+				label = html.escape(f"{section_number_label} {section_title}, {count} {noun}", quote=True)
+				index_md.write(
+					'<details class="topic-section-banks" markdown="1" open>\n'
+					f'<summary aria-label="{label}">{count} {noun}</summary>\n\n'
+				)
+			for position, bbq_file in enumerate(banks, start=1):
+				problem_set_title, display_title, heading_id = bank_headings[bbq_file]
+				file_counter["count"] += 1
+				file_progress = ""
+				if total_files:
+					file_progress = f"[{file_counter['count']}/{total_files}] "
+				print('-' * 50)
+				print(color_text(
+					f"  {file_progress}BBQ file {git_paths.display_path(bbq_file)}",
+					COLOR_CYAN,
+				))
 
-			print(color_text(f"  Problem set title: {problem_set_title}", COLOR_CYAN))
+				print(color_text(f"  Problem set title: {problem_set_title}", COLOR_CYAN))
 
-			# Keep headings addressable by their old fragment while showing chapter order.
-			index_md.write(
-				f'<section class="problem-set" markdown="1" '
-				f'aria-labelledby="{html.escape(heading_id, quote=True)}">\n\n'
-			)
-			index_md.write(
-				f"## {topic_number}.{position} {display_title} {{#{heading_id}}}\n\n"
-			)
-			question_type_badge = problem_set_display.render_badges(
-				problem_set_title, source_path=bbq_file,
-			)
-			download_button_row = generate_download_button_row(
-				bbq_file,
-				download_formats,
-				verbose,
-				stats,
-			)
-			# Separate raw HTML blocks so Markdown keeps every bank in the topic wrapper.
-			index_md.write(download_button_row + "\n\n")
-			bank_name = os.path.basename(bbq_file)
-			bank_url = html.escape(bank_name, quote=True)
-			index_md.write(f'<div class="qpm-selftest" data-bbq="{bank_url}">\n')
-			index_md.write('<div class="selftest-question-header selftest-question-placeholder">\n')
-			index_md.write(question_type_badge + "\n")
-			record = classifications.get(bank_name)
-			if record:
-				cognitive, knowledge = bloom.pair(record)
-				index_md.write(bloom_display.classification(cognitive, knowledge) + "\n")
-			index_md.write('</div>\n')
-			index_md.write('  <div class="selftest-reroll-content"></div>\n')
-			index_md.write("</div>\n\n\n")
-			index_md.write('</section>\n\n')
+				# Keep headings addressable by their old fragment while showing chapter order.
+				index_md.write(
+					f'<section class="problem-set" markdown="1" '
+					f'aria-labelledby="{html.escape(heading_id, quote=True)}">\n\n'
+				)
+				index_md.write(
+					f"{heading_level} {number_prefix}.{position} {display_title} {{#{heading_id}}}\n\n"
+				)
+				question_type_badge = problem_set_display.render_badges(
+					problem_set_title, source_path=bbq_file,
+				)
+				download_button_row = generate_download_button_row(
+					bbq_file,
+					download_formats,
+					verbose,
+					stats,
+				)
+				# Separate raw HTML blocks so Markdown keeps every bank in the topic wrapper.
+				index_md.write(download_button_row + "\n\n")
+				bank_name = os.path.basename(bbq_file)
+				bank_url = html.escape(bank_name, quote=True)
+				index_md.write(f'<div class="qpm-selftest" data-bbq="{bank_url}">\n')
+				index_md.write('<div class="selftest-question-header selftest-question-placeholder">\n')
+				index_md.write(question_type_badge + "\n")
+				record = classifications.get(bank_name)
+				if record:
+					cognitive, knowledge = bloom.pair(record)
+					index_md.write(bloom_display.classification(cognitive, knowledge) + "\n")
+				index_md.write('</div>\n')
+				index_md.write('  <div class="selftest-reroll-content"></div>\n')
+				index_md.write("</div>\n\n\n")
+				index_md.write('</section>\n\n')
+			if has_disclosures:
+				index_md.write('</details>\n\n')
+			if key:
+				index_md.write('</section>\n\n')
 		index_md.write('</div>\n')
 
 
@@ -532,7 +576,7 @@ def render_all(
 ) -> None:
 	"""Traverse topic folders and (re)generate their index.md files.
 
-	Metadata is sourced from topics_metadata.yml exclusively.
+	Chapter metadata and section order come from topics_metadata.yml.
 
 	Args:
 		options: RenderOptions object (or None for defaults).
@@ -585,6 +629,7 @@ def render_all(
 				f"{file_progress}",
 				COLOR_MAGENTA,
 			))
+		groups = topic_sections.group_banks(topic_folder, bbq_files)
 		update_index_md(
 			topic_folder,
 			bbq_files,
@@ -594,6 +639,7 @@ def render_all(
 			options.verbose,
 			stats,
 			client=options.llm_client,
+			groups=groups,
 		)
 	if options.verbose:
 		print("\n\nSummary:")

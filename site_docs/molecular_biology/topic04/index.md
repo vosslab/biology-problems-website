@@ -8,105 +8,24 @@ Restriction enzymes, gel electrophoresis, and PCR.
 
 </div>
 
-<section class="problem-set" markdown="1" aria-labelledby="amplicon-copy-number-after-pcr-rounds">
+<nav class="topic-contents" aria-label="Contents">
+<ol>
+<li><a href="#chapter-section-restriction-enzymes-and-sequences"><span>4.1</span> Restriction Enzymes and DNA Sequences</a></li>
+<li><a href="#chapter-section-agarose-gel-analysis"><span>4.2</span> Agarose Gel Analysis</a></li>
+<li><a href="#chapter-section-pcr-and-primer-selection"><span>4.3</span> PCR and Primer Selection</a></li>
+</ol>
+</nav>
 
-## 4.1 Amplicon Copy Number After PCR Rounds {#amplicon-copy-number-after-pcr-rounds}
+<section class="topic-section" markdown="1">
 
-<div id="amplicon_copies-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-amplicon_copies-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-amplicon_copies-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-amplicon_copies.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-amplicon_copies-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-amplicon_copies.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-amplicon_copies-questions.txt" data-format="human_readable" data-filename="human_readable-amplicon_copies.html" aria-label="Generate Human-Readable">Human-Readable</button>
-<span class="qpm-package-status" role="status" aria-live="polite"></span>
-<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
-</div>
+## 4.1 Restriction Enzymes and DNA Sequences {#chapter-section-restriction-enzymes-and-sequences tabindex=-1}
 
-<div class="qpm-selftest" data-bbq="bbq-amplicon_copies-questions.txt">
-<div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Procedural" title="Knowledge of subject-specific skills, algorithms, techniques, methods, and when to use them.">Procedural <span class="bloom-level">&#10114;</span></span></span>
-</div>
-  <div class="selftest-reroll-content"></div>
-</div>
-
-
-</section>
-
-<section class="problem-set" markdown="1" aria-labelledby="dna-fragment-migration-in-agarose-gel-electrophoresis-closestfarthest">
-
-## 4.2 DNA Fragment Migration in Agarose Gel Electrophoresis (Closest/Farthest) {#dna-fragment-migration-in-agarose-gel-electrophoresis-closestfarthest}
-
-<div id="dna_gel-closest_farthest_MC-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-dna_gel-closest_farthest_MC-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-dna_gel-closest_farthest_MC-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-dna_gel-closest_farthest_MC.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-dna_gel-closest_farthest_MC-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-dna_gel-closest_farthest_MC.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-dna_gel-closest_farthest_MC-questions.txt" data-format="human_readable" data-filename="human_readable-dna_gel-closest_farthest_MC.html" aria-label="Generate Human-Readable">Human-Readable</button>
-<span class="qpm-package-status" role="status" aria-live="polite"></span>
-<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
-</div>
-
-<div class="qpm-selftest" data-bbq="bbq-dna_gel-closest_farthest_MC-questions.txt">
-<div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Understand" title="Construct meaning by interpreting, classifying, summarizing, comparing, or explaining.">Understand <span class="bloom-level">&#10113;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Conceptual" title="Knowledge of categories, principles, theories, models, and how they relate.">Conceptual <span class="bloom-level">&#10113;</span></span></span>
-</div>
-  <div class="selftest-reroll-content"></div>
-</div>
-
-
-</section>
-
-<section class="problem-set" markdown="1" aria-labelledby="dna-fragment-size-from-agarose-gel-migration-data">
-
-## 4.3 DNA Fragment Size from Agarose Gel Migration Data {#dna-fragment-size-from-agarose-gel-migration-data}
-
-<div id="dna_gel-estimate_size-MC_or_NUM-num-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-dna_gel-estimate_size-MC_or_NUM-num-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-dna_gel-estimate_size-MC_or_NUM-num-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-dna_gel-estimate_size-MC_or_NUM-num.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-dna_gel-estimate_size-MC_or_NUM-num-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-dna_gel-estimate_size-MC_or_NUM-num.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-dna_gel-estimate_size-MC_or_NUM-num-questions.txt" data-format="human_readable" data-filename="human_readable-dna_gel-estimate_size-MC_or_NUM-num.html" aria-label="Generate Human-Readable">Human-Readable</button>
-<span class="qpm-package-status" role="status" aria-live="polite"></span>
-<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
-</div>
-
-<div class="qpm-selftest" data-bbq="bbq-dna_gel-estimate_size-MC_or_NUM-num-questions.txt">
-<div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-num" title="Numeric">NUM</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Procedural" title="Knowledge of subject-specific skills, algorithms, techniques, methods, and when to use them.">Procedural <span class="bloom-level">&#10114;</span></span></span>
-</div>
-  <div class="selftest-reroll-content"></div>
-</div>
-
-
-</section>
-
-<section class="problem-set" markdown="1" aria-labelledby="inverse-pcr-primer-selection-15-nt">
-
-## 4.4 Inverse PCR Primer Selection (15 nt) {#inverse-pcr-primer-selection-15-nt}
-
-<div id="inverse_pcr_design-len_15-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-inverse_pcr_design-len_15-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-inverse_pcr_design-len_15-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-inverse_pcr_design-len_15.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-inverse_pcr_design-len_15-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-inverse_pcr_design-len_15.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-inverse_pcr_design-len_15-questions.txt" data-format="human_readable" data-filename="human_readable-inverse_pcr_design-len_15.html" aria-label="Generate Human-Readable">Human-Readable</button>
-<span class="qpm-package-status" role="status" aria-live="polite"></span>
-<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
-</div>
-
-<div class="qpm-selftest" data-bbq="bbq-inverse_pcr_design-len_15-questions.txt">
-<div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Procedural" title="Knowledge of subject-specific skills, algorithms, techniques, methods, and when to use them.">Procedural <span class="bloom-level">&#10114;</span></span></span>
-</div>
-  <div class="selftest-reroll-content"></div>
-</div>
-
-
-</section>
+<details class="topic-section-banks" markdown="1" open>
+<summary aria-label="4.1 Restriction Enzymes and DNA Sequences, 4 problem sets">4 problem sets</summary>
 
 <section class="problem-set" markdown="1" aria-labelledby="restriction-fragment-sizes-from-linear-dna-maps-12-kb-3-sites-isolated-fragment">
 
-## 4.5 Restriction Fragment Sizes from Linear DNA Maps (12 kb, 3 Sites, Isolated Fragment) {#restriction-fragment-sizes-from-linear-dna-maps-12-kb-3-sites-isolated-fragment}
+### 4.1.1 Restriction Fragment Sizes from Linear DNA Maps (12 kb, 3 Sites, Isolated Fragment) {#restriction-fragment-sizes-from-linear-dna-maps-12-kb-3-sites-isolated-fragment}
 
 <div id="linear_digest-len_12-sites_3-fragment-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-linear_digest-len_12-sites_3-fragment-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -128,33 +47,9 @@ Restriction enzymes, gel electrophoresis, and PCR.
 
 </section>
 
-<section class="problem-set" markdown="1" aria-labelledby="nested-pcr-primer-pair-selection-24-nt">
-
-## 4.6 Nested PCR Primer Pair Selection (24 nt) {#nested-pcr-primer-pair-selection-24-nt}
-
-<div id="nested_pcr_design-len_24-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-nested_pcr_design-len_24-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-nested_pcr_design-len_24-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-nested_pcr_design-len_24.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-nested_pcr_design-len_24-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-nested_pcr_design-len_24.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-nested_pcr_design-len_24-questions.txt" data-format="human_readable" data-filename="human_readable-nested_pcr_design-len_24.html" aria-label="Generate Human-Readable">Human-Readable</button>
-<span class="qpm-package-status" role="status" aria-live="polite"></span>
-<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
-</div>
-
-<div class="qpm-selftest" data-bbq="bbq-nested_pcr_design-len_24-questions.txt">
-<div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Procedural" title="Knowledge of subject-specific skills, algorithms, techniques, methods, and when to use them.">Procedural <span class="bloom-level">&#10114;</span></span></span>
-</div>
-  <div class="selftest-reroll-content"></div>
-</div>
-
-
-</section>
-
 <section class="problem-set" markdown="1" aria-labelledby="restriction-enzyme-overhang-sequences">
 
-## 4.7 Restriction Enzyme Overhang Sequences {#restriction-enzyme-overhang-sequences}
+### 4.1.2 Restriction Enzyme Overhang Sequences {#restriction-enzyme-overhang-sequences}
 
 <div id="overhang_sequence-mc-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-overhang_sequence-mc-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -178,7 +73,7 @@ Restriction enzymes, gel electrophoresis, and PCR.
 
 <section class="problem-set" markdown="1" aria-labelledby="restriction-enzyme-cut-types-5-3-or-blunt">
 
-## 4.8 Restriction Enzyme Cut Types (5&#x27;, 3&#x27;, or Blunt) {#restriction-enzyme-cut-types-5-3-or-blunt}
+### 4.1.3 Restriction Enzyme Cut Types (5&#x27;, 3&#x27;, or Blunt) {#restriction-enzyme-cut-types-5-3-or-blunt}
 
 <div id="overhang_type-5_3_blunt-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-overhang_type-5_3_blunt-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -202,7 +97,7 @@ Restriction enzymes, gel electrophoresis, and PCR.
 
 <section class="problem-set" markdown="1" aria-labelledby="palindromic-dna-sequence-completion">
 
-## 4.9 Palindromic DNA Sequence Completion {#palindromic-dna-sequence-completion}
+### 4.1.4 Palindromic DNA Sequence Completion {#palindromic-dna-sequence-completion}
 
 <div id="palindrome_sequence_match-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-palindrome_sequence_match-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -224,9 +119,151 @@ Restriction enzymes, gel electrophoresis, and PCR.
 
 </section>
 
+</details>
+
+</section>
+
+<section class="topic-section" markdown="1">
+
+## 4.2 Agarose Gel Analysis {#chapter-section-agarose-gel-analysis tabindex=-1}
+
+<details class="topic-section-banks" markdown="1" open>
+<summary aria-label="4.2 Agarose Gel Analysis, 2 problem sets">2 problem sets</summary>
+
+<section class="problem-set" markdown="1" aria-labelledby="dna-fragment-migration-in-agarose-gel-electrophoresis-closestfarthest">
+
+### 4.2.1 DNA Fragment Migration in Agarose Gel Electrophoresis (Closest/Farthest) {#dna-fragment-migration-in-agarose-gel-electrophoresis-closestfarthest}
+
+<div id="dna_gel-closest_farthest_MC-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-dna_gel-closest_farthest_MC-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-dna_gel-closest_farthest_MC-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-dna_gel-closest_farthest_MC.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-dna_gel-closest_farthest_MC-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-dna_gel-closest_farthest_MC.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-dna_gel-closest_farthest_MC-questions.txt" data-format="human_readable" data-filename="human_readable-dna_gel-closest_farthest_MC.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-dna_gel-closest_farthest_MC-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
+<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Understand" title="Construct meaning by interpreting, classifying, summarizing, comparing, or explaining.">Understand <span class="bloom-level">&#10113;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Conceptual" title="Knowledge of categories, principles, theories, models, and how they relate.">Conceptual <span class="bloom-level">&#10113;</span></span></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
+<section class="problem-set" markdown="1" aria-labelledby="dna-fragment-size-from-agarose-gel-migration-data">
+
+### 4.2.2 DNA Fragment Size from Agarose Gel Migration Data {#dna-fragment-size-from-agarose-gel-migration-data}
+
+<div id="dna_gel-estimate_size-MC_or_NUM-num-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-dna_gel-estimate_size-MC_or_NUM-num-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-dna_gel-estimate_size-MC_or_NUM-num-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-dna_gel-estimate_size-MC_or_NUM-num.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-dna_gel-estimate_size-MC_or_NUM-num-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-dna_gel-estimate_size-MC_or_NUM-num.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-dna_gel-estimate_size-MC_or_NUM-num-questions.txt" data-format="human_readable" data-filename="human_readable-dna_gel-estimate_size-MC_or_NUM-num.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-dna_gel-estimate_size-MC_or_NUM-num-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-num" title="Numeric">NUM</abbr></span>
+<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Procedural" title="Knowledge of subject-specific skills, algorithms, techniques, methods, and when to use them.">Procedural <span class="bloom-level">&#10114;</span></span></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
+</details>
+
+</section>
+
+<section class="topic-section" markdown="1">
+
+## 4.3 PCR and Primer Selection {#chapter-section-pcr-and-primer-selection tabindex=-1}
+
+<details class="topic-section-banks" markdown="1" open>
+<summary aria-label="4.3 PCR and Primer Selection, 4 problem sets">4 problem sets</summary>
+
+<section class="problem-set" markdown="1" aria-labelledby="amplicon-copy-number-after-pcr-rounds">
+
+### 4.3.1 Amplicon Copy Number After PCR Rounds {#amplicon-copy-number-after-pcr-rounds}
+
+<div id="amplicon_copies-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-amplicon_copies-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-amplicon_copies-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-amplicon_copies.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-amplicon_copies-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-amplicon_copies.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-amplicon_copies-questions.txt" data-format="human_readable" data-filename="human_readable-amplicon_copies.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-amplicon_copies-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
+<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Procedural" title="Knowledge of subject-specific skills, algorithms, techniques, methods, and when to use them.">Procedural <span class="bloom-level">&#10114;</span></span></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
+<section class="problem-set" markdown="1" aria-labelledby="inverse-pcr-primer-selection-15-nt">
+
+### 4.3.2 Inverse PCR Primer Selection (15 nt) {#inverse-pcr-primer-selection-15-nt}
+
+<div id="inverse_pcr_design-len_15-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-inverse_pcr_design-len_15-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-inverse_pcr_design-len_15-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-inverse_pcr_design-len_15.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-inverse_pcr_design-len_15-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-inverse_pcr_design-len_15.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-inverse_pcr_design-len_15-questions.txt" data-format="human_readable" data-filename="human_readable-inverse_pcr_design-len_15.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-inverse_pcr_design-len_15-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
+<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Procedural" title="Knowledge of subject-specific skills, algorithms, techniques, methods, and when to use them.">Procedural <span class="bloom-level">&#10114;</span></span></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
+<section class="problem-set" markdown="1" aria-labelledby="nested-pcr-primer-pair-selection-24-nt">
+
+### 4.3.3 Nested PCR Primer Pair Selection (24 nt) {#nested-pcr-primer-pair-selection-24-nt}
+
+<div id="nested_pcr_design-len_24-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-nested_pcr_design-len_24-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-nested_pcr_design-len_24-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-nested_pcr_design-len_24.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-nested_pcr_design-len_24-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-nested_pcr_design-len_24.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-nested_pcr_design-len_24-questions.txt" data-format="human_readable" data-filename="human_readable-nested_pcr_design-len_24.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-nested_pcr_design-len_24-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
+<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Procedural" title="Knowledge of subject-specific skills, algorithms, techniques, methods, and when to use them.">Procedural <span class="bloom-level">&#10114;</span></span></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
 <section class="problem-set" markdown="1" aria-labelledby="pcr-primer-pair-selection-from-double-stranded-dna-36-bp-template-9-nt-primers">
 
-## 4.10 PCR Primer Pair Selection from Double-Stranded DNA (36 bp Template, 9-nt Primers) {#pcr-primer-pair-selection-from-double-stranded-dna-36-bp-template-9-nt-primers}
+### 4.3.4 PCR Primer Pair Selection from Double-Stranded DNA (36 bp Template, 9-nt Primers) {#pcr-primer-pair-selection-from-double-stranded-dna-36-bp-template-9-nt-primers}
 
 <div id="pcr_design-36_bp-9_primer-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-pcr_design-36_bp-9_primer-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -245,6 +282,10 @@ Restriction enzymes, gel electrophoresis, and PCR.
   <div class="selftest-reroll-content"></div>
 </div>
 
+
+</section>
+
+</details>
 
 </section>
 

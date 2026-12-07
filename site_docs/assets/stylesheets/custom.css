@@ -427,7 +427,9 @@ body[data-md-color-scheme="slate"] .streak-at-risk {
   background: var(--md-default-bg-color);
 }
 
-.topic-page > .problem-set:nth-of-type(even) {
+.topic-page > .problem-set:nth-of-type(even),
+.topic-section > .problem-set:nth-of-type(even),
+.topic-section-banks > .problem-set:nth-of-type(even) {
   --problem-set-border-color: #388e55;
 }
 
@@ -442,8 +444,77 @@ body[data-md-color-scheme="slate"] .streak-at-risk {
   border-radius: 0.6rem;
 }
 
-.topic-page .problem-set > h2 {
+.topic-page .problem-set > :is(h2, h3) {
   margin: 0 0 0.35rem;
+}
+
+.topic-page .topic-contents {
+  margin-block: 0.75rem 1rem;
+}
+
+.md-typeset .topic-page .topic-contents :is(ol, li) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.md-typeset .topic-contents a {
+  display: inline-flex;
+  align-items: baseline;
+  column-gap: 0.45em;
+  min-block-size: 24px;
+  color: var(--md-default-fg-color);
+  text-decoration: underline;
+  text-underline-offset: 0.14em;
+}
+
+.topic-contents a > span {
+  font-variant-numeric: tabular-nums;
+}
+
+.topic-page .topic-section {
+  margin-block: 0.85rem;
+}
+
+.topic-page .topic-section > h2 {
+  margin: 0 0 0.15rem;
+}
+
+.topic-page .topic-section-banks {
+  margin: 0;
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.topic-page .topic-section-banks > summary {
+  display: list-item;
+  margin: 0;
+  padding: 0.25rem 0;
+  list-style: revert;
+  list-style-position: inside;
+  border: 0;
+  background: transparent;
+  color: var(--md-default-fg-color);
+  font-size: 0.72rem;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.topic-page .topic-section-banks[open] > summary {
+  margin-bottom: 0.5rem;
+}
+
+.topic-page .topic-section-banks > summary::before,
+.topic-page .topic-section-banks > summary::after {
+  content: none;
+}
+
+.topic-page :is(.topic-section > h2, .problem-set > h3, .topic-section .button-container) {
+  scroll-margin-top: 4rem;
 }
 
 @media screen and (max-width: 600px) {

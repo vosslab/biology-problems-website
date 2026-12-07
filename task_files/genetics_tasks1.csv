@@ -1,93 +1,93 @@
-subject,topic,script,flags,input,notes
-genetics,genetic_disorders,YMATCH,,{bp_match}/inheritance/genetic_disorders.yml,
-genetics,genetic_disorders,{bp_root}/molecular_biology-problems/beadle_tatum-metabolic_pathway.py,,,
-,,,,,
-genetics,dna_structure,YMCS,,{bp_mcs}/biochemistry/dna_structure-biol_351.yml,
-genetics,dna_structure,YMCS,,{bp_mcs}/biochemistry/nucleotide_components.yml,
-genetics,dna_structure,YMCS,,{bp_mcs}/biochemistry/rna_v_dna.yml,
-genetics,dna_structure,{bp_root}/molecular_biology-problems/chargaff_dna_percent.py,,,
-genetics,dna_structure,{bp_root}/molecular_biology-problems/complementary_sequences.py,,,
-genetics,dna_structure,{bp_root}/molecular_biology-problems/complementary_sequences.py,--mc --prime,,
-genetics,dna_structure,YMCS,,{bp_mcs}/english_palindromes.yml,
-genetics,dna_structure,{bp_root}/molecular_biology-problems/palindrome_sequence_match.py,,,
-genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/overhang_sequence.py,--mc -c 6,,
-genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/overhang_type.py,--end-type,,
-genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/overhang_type.py,--overhang-type,,
-genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/linear_digest.py,--easy --fragment,,
-genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/linear_digest.py,--medium --fragment,,
-genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/linear_digest.py,--rigorous --fragment,,
-genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/linear_digest.py,--easy --strand,,
-genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/linear_digest.py,--medium --strand,,
-genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/linear_digest.py,--rigorous --strand,,
-genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/circular_digest.py,--easy,,
-genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/circular_digest.py,--medium,,
-genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/circular_digest.py,--rigorous,,
-,,,,,
-genetics,dna_profiling,{bp_root}/dna_profiling-problems/blood_type_agglutination_test.py,--num-choices 4,,
-genetics,dna_profiling,{bp_root}/dna_profiling-problems/hla_genotype.py,-n 2 --bw,,
-genetics,dna_profiling,{bp_root}/dna_profiling-problems/hla_genotype.py,-n 3 --color,,
-genetics,dna_profiling,{bp_root}/dna_profiling-problems/who_father_html.py,--easy,,
-genetics,dna_profiling,{bp_root}/dna_profiling-problems/who_father_html.py,--medium,,
-genetics,dna_profiling,{bp_root}/dna_profiling-problems/who_father_html.py,--hard,,
-genetics,dna_profiling,{bp_root}/dna_profiling-problems/who_killer_html.py,--easy,,
-genetics,dna_profiling,{bp_root}/dna_profiling-problems/who_killer_html.py,--medium,,
-genetics,dna_profiling,{bp_root}/dna_profiling-problems/who_killer_html.py,--hard,,
-,,,,,
-genetics,mendelian,YMATCH,,{bp_match}/inheritance/genetics_terminology.yml,
-genetics,mendelian,YMATCH,,{bp_match}/inheritance/mendel_cross_terminology.yml,
-genetics,mendelian,YMATCH,,{bp_match}/inheritance/mendel_four_principles.yml,
-genetics,mendelian,YMATCH,,{bp_match}/inheritance/mendelian_genetics_terms.yml,
-genetics,mendelian,YMATCH,,{bp_match}/inheritance/monohybrid_cross_genotype.yml,
-genetics,mendelian,{bp_root}/inheritance-problems/monohybrid_genotype_statements.py,,,
-genetics,mendelian,{bp_root}/inheritance-problems/punnett_choice.py,,,
-genetics,mendelian,{bp_root}/inheritance-problems/monohybrid_litter_inference.py,,,
-genetics,mendelian,{bp_root}/inheritance-problems/large_crosses/unique_gametes.py,--hint --num_genes 4,,
-genetics,mendelian,{bp_root}/inheritance-problems/large_crosses/unique_cross_genotypes.py,--hint --num_genes 4 --num-choices 6,,
-genetics,mendelian,{bp_root}/inheritance-problems/large_crosses/unique_cross_phenotypes.py,--hint --num_genes 4 --num-choices 6,,
-,,,,,
-genetics,gene_interactions,{bp_root}/inheritance-problems/lethal_allele_survival.py,,,
-genetics,gene_interactions,{bp_root}/inheritance-problems/blood_type_mother.py,,,
-genetics,gene_interactions,{bp_root}/inheritance-problems/blood_type_offspring.py,,,
-,,,,,
-genetics,gene_interactions,YMATCH,,{bp_match}/inheritance/degrees_of_dominance.yml,
-genetics,gene_interactions,{bp_root}/inheritance-problems/monohybrid_degrees_of_dominance.py,,,
-genetics,gene_interactions,{bp_root}/inheritance-problems/two_gene_dominance_probability.py,,,
-genetics,gene_interactions,{bp_root}/inheritance-problems/two_gene_selected_offspring_bonus.py,,,
-,,,,,
-genetics,gene_interactions,{bp_root}/inheritance-problems/epistasis/dihybrid_cross_epistatic_gene_interactions.py,,,
-genetics,gene_interactions,{bp_root}/inheritance-problems/epistasis/dihybrid_cross_epistatic_gene_metabolics.py,,,
-genetics,gene_interactions,{bp_root}/inheritance-problems/epistasis/epistasis_test_cross.py,--inverse,,
-genetics,gene_interactions,{bp_root}/inheritance-problems/epistasis/epistasis_test_cross.py,--forward,,
-,,,,,
-genetics,gene_interactions,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--easy --random-color --autosomal,,
-genetics,gene_interactions,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--medium --random-color --autosomal,,
-genetics,gene_interactions,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--rigorous --random-color --autosomal,,
-genetics,gene_interactions,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--bonus --random-color --autosomal,,
-genetics,gene_interactions,{bp_root}/inheritance-problems/pedigrees/write_pattern_to_pedigree.py,--easy --random-color --autosomal,,
-genetics,gene_interactions,{bp_root}/inheritance-problems/pedigrees/write_pedigree_pattern_matching.py,--easy --random-color --autosomal,,
-,,,,,
-genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--easy --random-color,,
-genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--medium --random-color,,
-genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--rigorous --random-color,,
-genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--bonus --random-color,,
-genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/pedigrees/write_pattern_to_pedigree.py,--easy --random-color,,
-genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/pedigrees/write_pedigree_pattern_matching.py,--easy --random-color,,
-,,,,,
-genetics,chi_square,{bp_root}/inheritance-problems/binomial/probabiliy_of_progeny.py,,,
-,,,,,
-genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/dominant_and_X-linked_recessive.py,,,
-genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/dominant_and_X-linked_recessive_variations.py ,,,
-genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/poisson_flies.py,,,
-genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/x_linked_reciprocal_cross.py,,,
-genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/x_linked_tortoiseshell.py,,,
-genetics,chromosomal_inheritance,YMATCH,,{bp_match}/inheritance/meiosis_prophase_1.yml,
-genetics,chromosomal_inheritance,YMATCH,,{bp_match}/inheritance/meiosis_terms.yml,
-genetics,chromosomal_inheritance,YMATCH,,{bp_match}/inheritance/sex_determination.yml,
-genetics,chromosomal_inheritance,YMCS,,{bp_mcs}/cell_biology/mitosis_and_meiosis.yml,
-,,,,,
-genetics,chi_square,{bp_root}/chi_square/chi2-calculate_statistic.py,--support,,
-genetics,chi_square,{bp_root}/chi_square/chi2-calculate_statistic.py,--reject,,
-genetics,chi_square,{bp_root}/chi_square/chi2-choose_table.py,,,
-genetics,chi_square,{bp_root}/chi_square/chi2-find_errors.py,,,
-genetics,chi_square,YMATCH,,{bp_match}/biostatistics/chi-square_terms.yml,
-genetics,chi_square,YMCS,,{bp_mcs}/biostatistics/chi-square.yml,
+subject,topic,script,flags,input,notes,section
+genetics,genetic_disorders,YMATCH,,{bp_match}/inheritance/genetic_disorders.yml,,
+genetics,genetic_disorders,{bp_root}/molecular_biology-problems/beadle_tatum-metabolic_pathway.py,,,,
+,,,,,,
+genetics,dna_structure,YMCS,,{bp_mcs}/biochemistry/dna_structure-biol_351.yml,,dna-composition
+genetics,dna_structure,YMCS,,{bp_mcs}/biochemistry/nucleotide_components.yml,,dna-composition
+genetics,dna_structure,YMCS,,{bp_mcs}/biochemistry/rna_v_dna.yml,,dna-composition
+genetics,dna_structure,{bp_root}/molecular_biology-problems/chargaff_dna_percent.py,,,,dna-composition
+genetics,dna_structure,{bp_root}/molecular_biology-problems/complementary_sequences.py,,,,dna-composition
+genetics,dna_structure,{bp_root}/molecular_biology-problems/complementary_sequences.py,--mc --prime,,,dna-composition
+genetics,dna_structure,YMCS,,{bp_mcs}/english_palindromes.yml,,palindromes
+genetics,dna_structure,{bp_root}/molecular_biology-problems/palindrome_sequence_match.py,,,,palindromes
+genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/overhang_sequence.py,--mc -c 6,,,restriction-cuts
+genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/overhang_type.py,--end-type,,,restriction-cuts
+genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/overhang_type.py,--overhang-type,,,restriction-cuts
+genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/linear_digest.py,--easy --fragment,,,restriction-maps
+genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/linear_digest.py,--medium --fragment,,,restriction-maps
+genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/linear_digest.py,--rigorous --fragment,,,restriction-maps
+genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/linear_digest.py,--easy --strand,,,restriction-maps
+genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/linear_digest.py,--medium --strand,,,restriction-maps
+genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/linear_digest.py,--rigorous --strand,,,restriction-maps
+genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/circular_digest.py,--easy,,,restriction-maps
+genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/circular_digest.py,--medium,,,restriction-maps
+genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/circular_digest.py,--rigorous,,,restriction-maps
+,,,,,,
+genetics,dna_profiling,{bp_root}/dna_profiling-problems/blood_type_agglutination_test.py,--num-choices 4,,,blood-group-and-hla-typing
+genetics,dna_profiling,{bp_root}/dna_profiling-problems/hla_genotype.py,-n 2 --bw,,,blood-group-and-hla-typing
+genetics,dna_profiling,{bp_root}/dna_profiling-problems/hla_genotype.py,-n 3 --color,,,blood-group-and-hla-typing
+genetics,dna_profiling,{bp_root}/dna_profiling-problems/who_father_html.py,--easy,,,paternity-testing
+genetics,dna_profiling,{bp_root}/dna_profiling-problems/who_father_html.py,--medium,,,paternity-testing
+genetics,dna_profiling,{bp_root}/dna_profiling-problems/who_father_html.py,--hard,,,paternity-testing
+genetics,dna_profiling,{bp_root}/dna_profiling-problems/who_killer_html.py,--easy,,,forensic-dna-profiles
+genetics,dna_profiling,{bp_root}/dna_profiling-problems/who_killer_html.py,--medium,,,forensic-dna-profiles
+genetics,dna_profiling,{bp_root}/dna_profiling-problems/who_killer_html.py,--hard,,,forensic-dna-profiles
+,,,,,,
+genetics,mendelian,YMATCH,,{bp_match}/inheritance/genetics_terminology.yml,,mendelian-concepts
+genetics,mendelian,YMATCH,,{bp_match}/inheritance/mendel_cross_terminology.yml,,mendelian-concepts
+genetics,mendelian,YMATCH,,{bp_match}/inheritance/mendel_four_principles.yml,,mendelian-concepts
+genetics,mendelian,YMATCH,,{bp_match}/inheritance/mendelian_genetics_terms.yml,,mendelian-concepts
+genetics,mendelian,YMATCH,,{bp_match}/inheritance/monohybrid_cross_genotype.yml,,monohybrid-crosses
+genetics,mendelian,{bp_root}/inheritance-problems/monohybrid_genotype_statements.py,,,,monohybrid-crosses
+genetics,mendelian,{bp_root}/inheritance-problems/punnett_choice.py,,,,monohybrid-crosses
+genetics,mendelian,{bp_root}/inheritance-problems/monohybrid_litter_inference.py,,,,monohybrid-crosses
+genetics,mendelian,{bp_root}/inheritance-problems/large_crosses/unique_gametes.py,--hint --num_genes 4,,,multigene-crosses
+genetics,mendelian,{bp_root}/inheritance-problems/large_crosses/unique_cross_genotypes.py,--hint --num_genes 4 --num-choices 6,,,multigene-crosses
+genetics,mendelian,{bp_root}/inheritance-problems/large_crosses/unique_cross_phenotypes.py,--hint --num_genes 4 --num-choices 6,,,multigene-crosses
+,,,,,,
+genetics,gene_interactions,{bp_root}/inheritance-problems/lethal_allele_survival.py,,,,blood-groups-and-lethality
+genetics,gene_interactions,{bp_root}/inheritance-problems/blood_type_mother.py,,,,blood-groups-and-lethality
+genetics,gene_interactions,{bp_root}/inheritance-problems/blood_type_offspring.py,,,,blood-groups-and-lethality
+,,,,,,
+genetics,gene_interactions,YMATCH,,{bp_match}/inheritance/degrees_of_dominance.yml,,dominance-and-phenotypes
+genetics,gene_interactions,{bp_root}/inheritance-problems/monohybrid_degrees_of_dominance.py,,,,dominance-and-phenotypes
+genetics,gene_interactions,{bp_root}/inheritance-problems/two_gene_dominance_probability.py,,,,dominance-and-phenotypes
+genetics,gene_interactions,{bp_root}/inheritance-problems/two_gene_selected_offspring_bonus.py,,,,dominance-and-phenotypes
+,,,,,,
+genetics,gene_interactions,{bp_root}/inheritance-problems/epistasis/dihybrid_cross_epistatic_gene_interactions.py,,,,epistasis
+genetics,gene_interactions,{bp_root}/inheritance-problems/epistasis/dihybrid_cross_epistatic_gene_metabolics.py,,,,epistasis
+genetics,gene_interactions,{bp_root}/inheritance-problems/epistasis/epistasis_test_cross.py,--inverse,,,epistasis
+genetics,gene_interactions,{bp_root}/inheritance-problems/epistasis/epistasis_test_cross.py,--forward,,,epistasis
+,,,,,,
+genetics,gene_interactions,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--easy --random-color --autosomal,,,autosomal-pedigrees
+genetics,gene_interactions,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--medium --random-color --autosomal,,,autosomal-pedigrees
+genetics,gene_interactions,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--rigorous --random-color --autosomal,,,autosomal-pedigrees
+genetics,gene_interactions,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--bonus --random-color --autosomal,,,autosomal-pedigrees
+genetics,gene_interactions,{bp_root}/inheritance-problems/pedigrees/write_pattern_to_pedigree.py,--easy --random-color --autosomal,,,autosomal-pedigrees
+genetics,gene_interactions,{bp_root}/inheritance-problems/pedigrees/write_pedigree_pattern_matching.py,--easy --random-color --autosomal,,,autosomal-pedigrees
+,,,,,,
+genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--easy --random-color,,,pedigrees
+genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--medium --random-color,,,pedigrees
+genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--rigorous --random-color,,,pedigrees
+genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--bonus --random-color,,,pedigrees
+genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/pedigrees/write_pattern_to_pedigree.py,--easy --random-color,,,pedigrees
+genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/pedigrees/write_pedigree_pattern_matching.py,--easy --random-color,,,pedigrees
+,,,,,,
+genetics,chi_square,{bp_root}/inheritance-problems/binomial/probabiliy_of_progeny.py,,,,offspring-probabilities
+,,,,,,
+genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/dominant_and_X-linked_recessive.py,,,,sex-linked-crosses
+genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/dominant_and_X-linked_recessive_variations.py ,,,,sex-linked-crosses
+genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/poisson_flies.py,,,,sex-linked-crosses
+genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/x_linked_reciprocal_cross.py,,,,sex-linked-crosses
+genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/x_linked_tortoiseshell.py,,,,sex-linked-crosses
+genetics,chromosomal_inheritance,YMATCH,,{bp_match}/inheritance/meiosis_prophase_1.yml,,meiosis-and-sex-determination
+genetics,chromosomal_inheritance,YMATCH,,{bp_match}/inheritance/meiosis_terms.yml,,meiosis-and-sex-determination
+genetics,chromosomal_inheritance,YMATCH,,{bp_match}/inheritance/sex_determination.yml,,meiosis-and-sex-determination
+genetics,chromosomal_inheritance,YMCS,,{bp_mcs}/cell_biology/mitosis_and_meiosis.yml,,meiosis-and-sex-determination
+,,,,,,
+genetics,chi_square,{bp_root}/chi_square/chi2-calculate_statistic.py,--support,,,calculations-and-conclusions
+genetics,chi_square,{bp_root}/chi_square/chi2-calculate_statistic.py,--reject,,,calculations-and-conclusions
+genetics,chi_square,{bp_root}/chi_square/chi2-choose_table.py,,,,calculations-and-conclusions
+genetics,chi_square,{bp_root}/chi_square/chi2-find_errors.py,,,,calculations-and-conclusions
+genetics,chi_square,YMATCH,,{bp_match}/biostatistics/chi-square_terms.yml,,hypotheses-and-terms
+genetics,chi_square,YMCS,,{bp_mcs}/biostatistics/chi-square.yml,,hypotheses-and-terms

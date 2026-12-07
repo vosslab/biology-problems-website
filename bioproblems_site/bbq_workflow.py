@@ -240,6 +240,10 @@ def _load_scoped_task_rows(scope: BuildScope) -> list[list[dict[str, object]]]:
 				f"expected one of {sorted(valid_topics)}"
 			)
 	alias_map = metadata_module.build_topic_alias_map(subjects)
+	topic_sections = {
+		(subject.key, topic.key): dict(topic.sections)
+		for subject in subjects.values() for topic in subject.topics
+	}
 	if scope.tasks_csv:
 		task_files = [scope.tasks_csv]
 	else:
@@ -268,6 +272,12 @@ def _load_scoped_task_rows(scope: BuildScope) -> list[list[dict[str, object]]]:
 			if scope.topic is not None and task["topic"] != scope.topic:
 				continue
 			row_number = task["_csv_row_number"]
+			section = task["section"]
+			if section and section not in topic_sections[task["subject"], task["topic"]]:
+				raise ValueError(
+					f"{git_paths.display_path(task_file)}:{row_number}: "
+					f"unknown section {section!r} for {task['subject']}/{task['topic']}"
+				)
 			if not isinstance(row_number, int):
 				raise TypeError("CSV task row number must be an integer")
 			if current_task_row and row_number != current_row_number:
@@ -281,7 +291,7 @@ def _load_scoped_task_rows(scope: BuildScope) -> list[list[dict[str, object]]]:
 
 
 #============================================
-def _load_scoped_tasks(scope: BuildScope) -> list[dict[str, object]]:
+def load_scoped_tasks(scope: BuildScope) -> list[dict[str, object]]:
 	"""Load selected task dictionaries in CSV row and generator order."""
 	return [task for task_row in _load_scoped_task_rows(scope) for task in task_row]
 
@@ -348,7 +358,7 @@ def _report_row_question_counts(
 #============================================
 def configured_topics(scope: BuildScope) -> set[TopicRef]:
 	"""Return canonical topics configured by the current task-file selection."""
-	topics = {_task_ref(task) for task in _load_scoped_tasks(scope)}
+	topics = {_task_ref(task) for task in load_scoped_tasks(scope)}
 	return topics
 
 

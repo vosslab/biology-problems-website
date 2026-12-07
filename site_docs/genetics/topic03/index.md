@@ -10,9 +10,24 @@ Students use blood typing agglutination tests, HLA genotyping, gel electrophores
 
 </div>
 
+<nav class="topic-contents" aria-label="Contents">
+<ol>
+<li><a href="#chapter-section-blood-group-and-hla-typing"><span>3.1</span> Blood Group and HLA Typing</a></li>
+<li><a href="#chapter-section-paternity-testing"><span>3.2</span> Paternity Testing</a></li>
+<li><a href="#chapter-section-forensic-dna-profiles"><span>3.3</span> Forensic DNA Profiles</a></li>
+</ol>
+</nav>
+
+<section class="topic-section" markdown="1">
+
+## 3.1 Blood Group and HLA Typing {#chapter-section-blood-group-and-hla-typing tabindex=-1}
+
+<details class="topic-section-banks" markdown="1" open>
+<summary aria-label="3.1 Blood Group and HLA Typing, 3 problem sets">3 problem sets</summary>
+
 <section class="problem-set" markdown="1" aria-labelledby="blood-type-agglutination-test-results-abo-and-rh">
 
-## 3.1 Blood Type Agglutination Test Results (ABO and Rh) {#blood-type-agglutination-test-results-abo-and-rh}
+### 3.1.1 Blood Type Agglutination Test Results (ABO and Rh) {#blood-type-agglutination-test-results-abo-and-rh}
 
 <div id="blood_type_agglutination_test-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-blood_type_agglutination_test-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -36,7 +51,7 @@ Students use blood typing agglutination tests, HLA genotyping, gel electrophores
 
 <section class="problem-set" markdown="1" aria-labelledby="offspring-hla-genotypes-2-markers-black-and-white">
 
-## 3.2 Offspring HLA Genotypes (2 Markers, Black-and-White) {#offspring-hla-genotypes-2-markers-black-and-white}
+### 3.1.2 Offspring HLA Genotypes (2 Markers, Black-and-White) {#offspring-hla-genotypes-2-markers-black-and-white}
 
 <div id="hla_genotype-2_markers-black-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-hla_genotype-2_markers-black-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -60,7 +75,7 @@ Students use blood typing agglutination tests, HLA genotyping, gel electrophores
 
 <section class="problem-set" markdown="1" aria-labelledby="offspring-hla-genotypes-3-markers-color">
 
-## 3.3 Offspring HLA Genotypes (3 Markers, Color) {#offspring-hla-genotypes-3-markers-color}
+### 3.1.3 Offspring HLA Genotypes (3 Markers, Color) {#offspring-hla-genotypes-3-markers-color}
 
 <div id="hla_genotype-3_markers-color-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-hla_genotype-3_markers-color-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -82,9 +97,20 @@ Students use blood typing agglutination tests, HLA genotyping, gel electrophores
 
 </section>
 
+</details>
+
+</section>
+
+<section class="topic-section" markdown="1">
+
+## 3.2 Paternity Testing {#chapter-section-paternity-testing tabindex=-1}
+
+<details class="topic-section-banks" markdown="1" open>
+<summary aria-label="3.2 Paternity Testing, 3 problem sets">3 problem sets</summary>
+
 <section class="problem-set" markdown="1" aria-labelledby="rflp-paternity-testing-from-dna-gels-easy-3-males">
 
-## 3.4 RFLP Paternity Testing from DNA Gels (Easy, 3 Males) {#rflp-paternity-testing-from-dna-gels-easy-3-males}
+### 3.2.1 RFLP Paternity Testing from DNA Gels (Easy, 3 Males) {#rflp-paternity-testing-from-dna-gels-easy-3-males}
 
 <div id="who_father_html-EASY-3_males-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-who_father_html-EASY-3_males-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -108,7 +134,7 @@ Students use blood typing agglutination tests, HLA genotyping, gel electrophores
 
 <section class="problem-set" markdown="1" aria-labelledby="rflp-paternity-testing-from-dna-gels-hard-9-males">
 
-## 3.5 RFLP Paternity Testing from DNA Gels (Hard, 9 Males) {#rflp-paternity-testing-from-dna-gels-hard-9-males}
+### 3.2.2 RFLP Paternity Testing from DNA Gels (Hard, 9 Males) {#rflp-paternity-testing-from-dna-gels-hard-9-males}
 
 <div id="who_father_html-HARD-9_males-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-who_father_html-HARD-9_males-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -132,7 +158,7 @@ Students use blood typing agglutination tests, HLA genotyping, gel electrophores
 
 <section class="problem-set" markdown="1" aria-labelledby="rflp-paternity-testing-from-dna-gels-medium-5-males">
 
-## 3.6 RFLP Paternity Testing from DNA Gels (Medium, 5 Males) {#rflp-paternity-testing-from-dna-gels-medium-5-males}
+### 3.2.3 RFLP Paternity Testing from DNA Gels (Medium, 5 Males) {#rflp-paternity-testing-from-dna-gels-medium-5-males}
 
 <div id="who_father_html-MEDIUM-5_males-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-who_father_html-MEDIUM-5_males-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -154,9 +180,20 @@ Students use blood typing agglutination tests, HLA genotyping, gel electrophores
 
 </section>
 
+</details>
+
+</section>
+
+<section class="topic-section" markdown="1">
+
+## 3.3 Forensic DNA Profiles {#chapter-section-forensic-dna-profiles tabindex=-1}
+
+<details class="topic-section-banks" markdown="1" open>
+<summary aria-label="3.3 Forensic DNA Profiles, 3 problem sets">3 problem sets</summary>
+
 <section class="problem-set" markdown="1" aria-labelledby="rflp-suspect-identification-from-dna-profiles-easy-4-suspects">
 
-## 3.7 RFLP Suspect Identification from DNA Profiles (Easy, 4 Suspects) {#rflp-suspect-identification-from-dna-profiles-easy-4-suspects}
+### 3.3.1 RFLP Suspect Identification from DNA Profiles (Easy, 4 Suspects) {#rflp-suspect-identification-from-dna-profiles-easy-4-suspects}
 
 <div id="who_killer_html-EASY-4_suspects-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-who_killer_html-EASY-4_suspects-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -180,7 +217,7 @@ Students use blood typing agglutination tests, HLA genotyping, gel electrophores
 
 <section class="problem-set" markdown="1" aria-labelledby="rflp-suspect-identification-from-dna-profiles-hard-9-suspects">
 
-## 3.8 RFLP Suspect Identification from DNA Profiles (Hard, 9 Suspects) {#rflp-suspect-identification-from-dna-profiles-hard-9-suspects}
+### 3.3.2 RFLP Suspect Identification from DNA Profiles (Hard, 9 Suspects) {#rflp-suspect-identification-from-dna-profiles-hard-9-suspects}
 
 <div id="who_killer_html-HARD-9_suspects-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-who_killer_html-HARD-9_suspects-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -204,7 +241,7 @@ Students use blood typing agglutination tests, HLA genotyping, gel electrophores
 
 <section class="problem-set" markdown="1" aria-labelledby="rflp-suspect-identification-from-dna-profiles-medium-5-suspects">
 
-## 3.9 RFLP Suspect Identification from DNA Profiles (Medium, 5 Suspects) {#rflp-suspect-identification-from-dna-profiles-medium-5-suspects}
+### 3.3.3 RFLP Suspect Identification from DNA Profiles (Medium, 5 Suspects) {#rflp-suspect-identification-from-dna-profiles-medium-5-suspects}
 
 <div id="who_killer_html-MEDIUM-5_suspects-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-who_killer_html-MEDIUM-5_suspects-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -223,6 +260,10 @@ Students use blood typing agglutination tests, HLA genotyping, gel electrophores
   <div class="selftest-reroll-content"></div>
 </div>
 
+
+</section>
+
+</details>
 
 </section>
 

@@ -10,9 +10,25 @@ Students determine gene order on chromosomes using recombination data from test 
 
 </div>
 
+<nav class="topic-contents" aria-label="Contents">
+<ol>
+<li><a href="#chapter-section-two-point-crosses"><span>8.1</span> Two-Point Test Crosses</a></li>
+<li><a href="#chapter-section-three-and-four-point-crosses"><span>8.2</span> Three- and Four-Point Test Crosses</a></li>
+<li><a href="#chapter-section-ordered-tetrads"><span>8.3</span> Ordered Tetrads and Centromere Distance</a></li>
+<li><a href="#chapter-section-unordered-tetrads"><span>8.4</span> Unordered Tetrad Mapping</a></li>
+</ol>
+</nav>
+
+<section class="topic-section" markdown="1">
+
+## 8.1 Two-Point Test Crosses {#chapter-section-two-point-crosses tabindex=-1}
+
+<details class="topic-section-banks" markdown="1" open>
+<summary aria-label="8.1 Two-Point Test Crosses, 5 problem sets">5 problem sets</summary>
+
 <section class="problem-set" markdown="1" aria-labelledby="cistrans-allele-configuration-from-fruit-fly-two-point-test-crosses">
 
-## 8.1 Cis/Trans Allele Configuration from Fruit Fly Two-Point Test Crosses {#cistrans-allele-configuration-from-fruit-fly-two-point-test-crosses}
+### 8.1.1 Cis/Trans Allele Configuration from Fruit Fly Two-Point Test Crosses {#cistrans-allele-configuration-from-fruit-fly-two-point-test-crosses}
 
 <div id="flies-2_point_test_cross-cis-trans-MC-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-flies-2_point_test_cross-cis-trans-MC-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -36,7 +52,7 @@ Students determine gene order on chromosomes using recombination data from test 
 
 <section class="problem-set" markdown="1" aria-labelledby="genetic-distance-from-fruit-fly-two-point-test-crosses-6-choices">
 
-## 8.2 Genetic Distance from Fruit Fly Two-Point Test Crosses (6 Choices) {#genetic-distance-from-fruit-fly-two-point-test-crosses-6-choices}
+### 8.1.2 Genetic Distance from Fruit Fly Two-Point Test Crosses (6 Choices) {#genetic-distance-from-fruit-fly-two-point-test-crosses-6-choices}
 
 <div id="flies-2_point_test_cross-distance-MC-6_choices-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-flies-2_point_test_cross-distance-MC-6_choices-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -60,7 +76,7 @@ Students determine gene order on chromosomes using recombination data from test 
 
 <section class="problem-set" markdown="1" aria-labelledby="genetic-distance-from-fruit-fly-two-point-test-crosses">
 
-## 8.3 Genetic Distance from Fruit Fly Two-Point Test Crosses {#genetic-distance-from-fruit-fly-two-point-test-crosses}
+### 8.1.3 Genetic Distance from Fruit Fly Two-Point Test Crosses {#genetic-distance-from-fruit-fly-two-point-test-crosses}
 
 <div id="flies-2_point_test_cross-distance-NUM-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-flies-2_point_test_cross-distance-NUM-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -84,7 +100,7 @@ Students determine gene order on chromosomes using recombination data from test 
 
 <section class="problem-set" markdown="1" aria-labelledby="parental-genotypes-from-fruit-fly-two-point-test-cross-data">
 
-## 8.4 Parental Genotypes from Fruit Fly Two-Point Test Cross Data {#parental-genotypes-from-fruit-fly-two-point-test-cross-data}
+### 8.1.4 Parental Genotypes from Fruit Fly Two-Point Test Cross Data {#parental-genotypes-from-fruit-fly-two-point-test-cross-data}
 
 <div id="flies-2_point_test_cross-which_genotypes-MA-PARENTAL-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-flies-2_point_test_cross-which_genotypes-MA-PARENTAL-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -108,7 +124,7 @@ Students determine gene order on chromosomes using recombination data from test 
 
 <section class="problem-set" markdown="1" aria-labelledby="recombinant-genotypes-from-fruit-fly-two-point-test-crosses">
 
-## 8.5 Recombinant Genotypes from Fruit Fly Two-Point Test Crosses {#recombinant-genotypes-from-fruit-fly-two-point-test-crosses}
+### 8.1.5 Recombinant Genotypes from Fruit Fly Two-Point Test Crosses {#recombinant-genotypes-from-fruit-fly-two-point-test-crosses}
 
 <div id="flies-2_point_test_cross-which_genotypes-MA-RECOMBINANT-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-flies-2_point_test_cross-which_genotypes-MA-RECOMBINANT-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -130,9 +146,20 @@ Students determine gene order on chromosomes using recombination data from test 
 
 </section>
 
+</details>
+
+</section>
+
+<section class="topic-section" markdown="1">
+
+## 8.2 Three- and Four-Point Test Crosses {#chapter-section-three-and-four-point-crosses tabindex=-1}
+
+<details class="topic-section-banks" markdown="1" open>
+<summary aria-label="8.2 Three- and Four-Point Test Crosses, 9 problem sets">9 problem sets</summary>
+
 <section class="problem-set" markdown="1" aria-labelledby="gene-order-and-pairwise-map-distances-from-fruit-fly-three-point-test-crosses">
 
-## 8.6 Gene Order and Pairwise Map Distances from Fruit Fly Three-Point Test Crosses {#gene-order-and-pairwise-map-distances-from-fruit-fly-three-point-test-crosses}
+### 8.2.1 Gene Order and Pairwise Map Distances from Fruit Fly Three-Point Test Crosses {#gene-order-and-pairwise-map-distances-from-fruit-fly-three-point-test-crosses}
 
 <div id="flies-3_point_test_cross-distances_plus-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-flies-3_point_test_cross-distances_plus-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -156,7 +183,7 @@ Students determine gene order on chromosomes using recombination data from test 
 
 <section class="problem-set" markdown="1" aria-labelledby="crossover-interference-from-fruit-fly-three-point-test-crosses-6-choices">
 
-## 8.7 Crossover Interference from Fruit Fly Three-Point Test Crosses (6 Choices) {#crossover-interference-from-fruit-fly-three-point-test-crosses-6-choices}
+### 8.2.2 Crossover Interference from Fruit Fly Three-Point Test Crosses (6 Choices) {#crossover-interference-from-fruit-fly-three-point-test-crosses-6-choices}
 
 <div id="flies-3_point_test_cross-find_interence-MC-6_choices-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-flies-3_point_test_cross-find_interence-MC-6_choices-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -180,7 +207,7 @@ Students determine gene order on chromosomes using recombination data from test 
 
 <section class="problem-set" markdown="1" aria-labelledby="percent-interference-from-fruit-fly-three-point-test-crosses">
 
-## 8.8 Percent Interference from Fruit Fly Three-Point Test Crosses {#percent-interference-from-fruit-fly-three-point-test-crosses}
+### 8.2.3 Percent Interference from Fruit Fly Three-Point Test Crosses {#percent-interference-from-fruit-fly-three-point-test-crosses}
 
 <div id="flies-3_point_test_cross-find_interence-NUM-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-flies-3_point_test_cross-find_interence-NUM-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -204,7 +231,7 @@ Students determine gene order on chromosomes using recombination data from test 
 
 <section class="problem-set" markdown="1" aria-labelledby="genetic-distance-between-two-genes-from-drosophila-three-point-test-crosses">
 
-## 8.9 Genetic Distance Between Two Genes from Drosophila Three-Point Test Crosses {#genetic-distance-between-two-genes-from-drosophila-three-point-test-crosses}
+### 8.2.4 Genetic Distance Between Two Genes from Drosophila Three-Point Test Crosses {#genetic-distance-between-two-genes-from-drosophila-three-point-test-crosses}
 
 <div id="flies-3_point_test_cross-one_gene_distance-MC-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-flies-3_point_test_cross-one_gene_distance-MC-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -228,7 +255,7 @@ Students determine gene order on chromosomes using recombination data from test 
 
 <section class="problem-set" markdown="1" aria-labelledby="gene-pair-distance-from-fruit-fly-three-point-test-crosses">
 
-## 8.10 Gene Pair Distance from Fruit Fly Three-Point Test Crosses {#gene-pair-distance-from-fruit-fly-three-point-test-crosses}
+### 8.2.5 Gene Pair Distance from Fruit Fly Three-Point Test Crosses {#gene-pair-distance-from-fruit-fly-three-point-test-crosses}
 
 <div id="flies-3_point_test_cross-one_gene_distance-NUM-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-flies-3_point_test_cross-one_gene_distance-NUM-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -252,7 +279,7 @@ Students determine gene order on chromosomes using recombination data from test 
 
 <section class="problem-set" markdown="1" aria-labelledby="double-crossover-genotypes-from-three-point-test-cross-progeny-counts-in-fruit-flies">
 
-## 8.11 Double Crossover Genotypes from Three-Point Test Cross Progeny Counts in Fruit Flies {#double-crossover-genotypes-from-three-point-test-cross-progeny-counts-in-fruit-flies}
+### 8.2.6 Double Crossover Genotypes from Three-Point Test Cross Progeny Counts in Fruit Flies {#double-crossover-genotypes-from-three-point-test-cross-progeny-counts-in-fruit-flies}
 
 <div id="flies-3_point_test_cross-which_genotypes-DOUBLE-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-flies-3_point_test_cross-which_genotypes-DOUBLE-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -276,7 +303,7 @@ Students determine gene order on chromosomes using recombination data from test 
 
 <section class="problem-set" markdown="1" aria-labelledby="recombinant-genotypes-in-drosophila-three-point-test-crosses">
 
-## 8.12 Recombinant Genotypes in Drosophila Three-Point Test Crosses {#recombinant-genotypes-in-drosophila-three-point-test-crosses}
+### 8.2.7 Recombinant Genotypes in Drosophila Three-Point Test Crosses {#recombinant-genotypes-in-drosophila-three-point-test-crosses}
 
 <div id="flies-3_point_test_cross-which_genotypes-GENES-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-flies-3_point_test_cross-which_genotypes-GENES-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -300,7 +327,7 @@ Students determine gene order on chromosomes using recombination data from test 
 
 <section class="problem-set" markdown="1" aria-labelledby="parental-genotypes-from-fruit-fly-three-point-test-cross-data">
 
-## 8.13 Parental Genotypes from Fruit Fly Three-Point Test Cross Data {#parental-genotypes-from-fruit-fly-three-point-test-cross-data}
+### 8.2.8 Parental Genotypes from Fruit Fly Three-Point Test Cross Data {#parental-genotypes-from-fruit-fly-three-point-test-cross-data}
 
 <div id="flies-3_point_test_cross-which_genotypes-PARENTAL-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-flies-3_point_test_cross-which_genotypes-PARENTAL-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -324,7 +351,7 @@ Students determine gene order on chromosomes using recombination data from test 
 
 <section class="problem-set" markdown="1" aria-labelledby="fruit-fly-four-point-test-cross-gene-order-and-six-pairwise-distances">
 
-## 8.14 Fruit Fly Four-Point Test Cross Gene Order and Six Pairwise Distances {#fruit-fly-four-point-test-cross-gene-order-and-six-pairwise-distances}
+### 8.2.9 Fruit Fly Four-Point Test Cross Gene Order and Six Pairwise Distances {#fruit-fly-four-point-test-cross-gene-order-and-six-pairwise-distances}
 
 <div id="flies-4_point_test-cross_gene_map-distances_plus-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-flies-4_point_test-cross_gene_map-distances_plus-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -346,9 +373,20 @@ Students determine gene order on chromosomes using recombination data from test 
 
 </section>
 
+</details>
+
+</section>
+
+<section class="topic-section" markdown="1">
+
+## 8.3 Ordered Tetrads and Centromere Distance {#chapter-section-ordered-tetrads tabindex=-1}
+
+<details class="topic-section-banks" markdown="1" open>
+<summary aria-label="8.3 Ordered Tetrads and Centromere Distance, 2 problem sets">2 problem sets</summary>
+
 <section class="problem-set" markdown="1" aria-labelledby="gene-to-centromere-distance-from-ordered-tetrads">
 
-## 8.15 Gene-to-Centromere Distance from Ordered Tetrads {#gene-to-centromere-distance-from-ordered-tetrads}
+### 8.3.1 Gene-to-Centromere Distance from Ordered Tetrads {#gene-to-centromere-distance-from-ordered-tetrads}
 
 <div id="tetrad_ordered-centromere_distance-MC-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-tetrad_ordered-centromere_distance-MC-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -372,7 +410,7 @@ Students determine gene order on chromosomes using recombination data from test 
 
 <section class="problem-set" markdown="1" aria-labelledby="gene-centromere-distance-from-ordered-tetrads">
 
-## 8.16 Gene-Centromere Distance from Ordered Tetrads {#gene-centromere-distance-from-ordered-tetrads}
+### 8.3.2 Gene-Centromere Distance from Ordered Tetrads {#gene-centromere-distance-from-ordered-tetrads}
 
 <div id="tetrad_ordered-centromere_distance-NUM-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-tetrad_ordered-centromere_distance-NUM-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -394,9 +432,20 @@ Students determine gene order on chromosomes using recombination data from test 
 
 </section>
 
+</details>
+
+</section>
+
+<section class="topic-section" markdown="1">
+
+## 8.4 Unordered Tetrad Mapping {#chapter-section-unordered-tetrads tabindex=-1}
+
+<details class="topic-section-banks" markdown="1" open>
+<summary aria-label="8.4 Unordered Tetrad Mapping, 7 problem sets">7 problem sets</summary>
+
 <section class="problem-set" markdown="1" aria-labelledby="gene-map-distance-from-unordered-tetrads-2-genes-6-choices">
 
-## 8.17 Gene Map Distance from Unordered Tetrads (2 Genes, 6 Choices) {#gene-map-distance-from-unordered-tetrads-2-genes-6-choices}
+### 8.4.1 Gene Map Distance from Unordered Tetrads (2 Genes, 6 Choices) {#gene-map-distance-from-unordered-tetrads-2-genes-6-choices}
 
 <div id="tetrad_unordered_2_gene-find_distance-MC-6_choices-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-tetrad_unordered_2_gene-find_distance-MC-6_choices-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -420,7 +469,7 @@ Students determine gene order on chromosomes using recombination data from test 
 
 <section class="problem-set" markdown="1" aria-labelledby="genetic-map-distance-from-unordered-tetrads-2-genes">
 
-## 8.18 Genetic Map Distance from Unordered Tetrads (2 Genes) {#genetic-map-distance-from-unordered-tetrads-2-genes}
+### 8.4.2 Genetic Map Distance from Unordered Tetrads (2 Genes) {#genetic-map-distance-from-unordered-tetrads-2-genes}
 
 <div id="tetrad_unordered_2_gene-find_distance-NUM-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-tetrad_unordered_2_gene-find_distance-NUM-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -444,7 +493,7 @@ Students determine gene order on chromosomes using recombination data from test 
 
 <section class="problem-set" markdown="1" aria-labelledby="two-gene-linkage-from-unordered-tetrad-data">
 
-## 8.19 Two-Gene Linkage from Unordered Tetrad Data {#two-gene-linkage-from-unordered-tetrad-data}
+### 8.4.3 Two-Gene Linkage from Unordered Tetrad Data {#two-gene-linkage-from-unordered-tetrad-data}
 
 <div id="tetrad_unordered_2_gene-test_linkage-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-tetrad_unordered_2_gene-test_linkage-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -468,7 +517,7 @@ Students determine gene order on chromosomes using recombination data from test 
 
 <section class="problem-set" markdown="1" aria-labelledby="gene-order-and-map-distances-from-unordered-tetrads-3-genes">
 
-## 8.20 Gene Order and Map Distances from Unordered Tetrads (3 Genes) {#gene-order-and-map-distances-from-unordered-tetrads-3-genes}
+### 8.4.4 Gene Order and Map Distances from Unordered Tetrads (3 Genes) {#gene-order-and-map-distances-from-unordered-tetrads-3-genes}
 
 <div id="tetrad_unordered_3_gene-distances_plus-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-tetrad_unordered_3_gene-distances_plus-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -492,7 +541,7 @@ Students determine gene order on chromosomes using recombination data from test 
 
 <section class="problem-set" markdown="1" aria-labelledby="gene-pair-map-distance-from-three-gene-unordered-tetrads-5-choices">
 
-## 8.21 Gene-Pair Map Distance from Three-Gene Unordered Tetrads (5 Choices) {#gene-pair-map-distance-from-three-gene-unordered-tetrads-5-choices}
+### 8.4.5 Gene-Pair Map Distance from Three-Gene Unordered Tetrads (5 Choices) {#gene-pair-map-distance-from-three-gene-unordered-tetrads-5-choices}
 
 <div id="tetrad_unordered_3_gene-find_one_distance-MC-5_choices-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-tetrad_unordered_3_gene-find_one_distance-MC-5_choices-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -516,7 +565,7 @@ Students determine gene order on chromosomes using recombination data from test 
 
 <section class="problem-set" markdown="1" aria-labelledby="gene-pair-map-distance-from-three-gene-unordered-tetrads">
 
-## 8.22 Gene-Pair Map Distance from Three-Gene Unordered Tetrads {#gene-pair-map-distance-from-three-gene-unordered-tetrads}
+### 8.4.6 Gene-Pair Map Distance from Three-Gene Unordered Tetrads {#gene-pair-map-distance-from-three-gene-unordered-tetrads}
 
 <div id="tetrad_unordered_3_gene-find_one_distance-NUM-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-tetrad_unordered_3_gene-find_one_distance-NUM-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -540,7 +589,7 @@ Students determine gene order on chromosomes using recombination data from test 
 
 <section class="problem-set" markdown="1" aria-labelledby="gene-order-and-map-distances-from-unordered-tetrads-bonus-4-genes">
 
-## 8.23 Gene Order and Map Distances from Unordered Tetrads (Bonus, 4 Genes) {#gene-order-and-map-distances-from-unordered-tetrads-bonus-4-genes}
+### 8.4.7 Gene Order and Map Distances from Unordered Tetrads (Bonus, 4 Genes) {#gene-order-and-map-distances-from-unordered-tetrads-bonus-4-genes}
 
 <div id="tetrad_unordered_4_gene-distances_plus-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-tetrad_unordered_4_gene-distances_plus-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -558,6 +607,10 @@ Students determine gene order on chromosomes using recombination data from test 
   <div class="selftest-reroll-content"></div>
 </div>
 
+
+</section>
+
+</details>
 
 </section>
 

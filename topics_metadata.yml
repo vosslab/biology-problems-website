@@ -12,6 +12,11 @@ biochemistry:
     Questions ask students to identify molecular structures, classify biomolecules, calculate enzyme kinetics, and analyze chemical reactions like pH, pKa, and thermodynamics.
   topics:
     topic01:
+      sections:
+        - id: bonds-and-functional-groups
+          title: Bonds, Functional Groups, and Hydrophobicity
+        - id: macromolecule-identification
+          title: Macromolecule Identification
       alias: biomolecules
       title: Life Molecules
       description: Students categorize biomolecules into major classes (proteins, carbohydrates, lipids, nucleic acids) and distinguish hydrophobic from hydrophilic molecules.
@@ -20,6 +25,13 @@ biochemistry:
         unit: 1
         chapter: 1
     topic02:
+      sections:
+        - id: protonation
+          title: Chemical Groups and Protonation
+        - id: ph-and-buffers
+          title: pH and Buffering Range
+        - id: buffer-equation
+          title: Henderson-Hasselbalch Calculations
       alias: water_ph
       title: Water and pH
       description: Students calculate pH from pKa using the Henderson-Hasselbalch equation, predict protonation states of simple acids and bases, and analyze buffer systems.
@@ -28,6 +40,13 @@ biochemistry:
         unit: 1
         chapter: 2
     topic03:
+      sections:
+        - id: amino-acid-structures
+          title: Amino Acid Structures and Properties
+        - id: charge-and-protonation
+          title: Charge and Protonation
+        - id: peptide-sequences
+          title: Peptide Sequences from Structures
       alias: amino_acids
       title: Amino Acids
       description: Students identify amino acids by their side chains, classify R-groups by polarity and charge, predict amino acid protonation states at given pH values, and analyze peptide bond formation.
@@ -44,6 +63,13 @@ biochemistry:
         unit: 1
         chapter: 4
     topic05:
+      sections:
+        - id: cell-disruption-and-chromatography
+          title: Cell Disruption and Column Chromatography
+        - id: gel-electrophoresis
+          title: Gel Electrophoresis and Protein Size
+        - id: isoelectric-focusing
+          title: Protein Charge and Isoelectric Focusing
       alias: protein_purification
       title: Protein Purification
       description: Students choose purification methods for proteins based on size, charge, and binding affinity, and interpret results from gel filtration, ion exchange, SDS-PAGE, and isoelectric focusing.
@@ -52,6 +78,13 @@ biochemistry:
         unit: 1
         chapter: 5
     topic06:
+      sections:
+        - id: energy-and-laws
+          title: Energy and the Laws of Thermodynamics
+        - id: free-energy
+          title: Gibbs Free Energy and Equilibrium
+        - id: kinetics-and-catalysis
+          title: Reaction Kinetics and Enzyme Catalysis
       alias: thermodynamics
       title: Thermodynamics
       description: Students calculate delta G and Keq, determine whether reactions are spontaneous, and interpret free energy diagrams for enzyme-catalyzed reactions.
@@ -68,6 +101,11 @@ biochemistry:
         unit: 2
         chapter: 2
     topic08:
+      sections:
+        - id: catalysis-and-chymotrypsin
+          title: Catalytic Strategies and Chymotrypsin
+        - id: enzyme-inhibition
+          title: Enzyme Inhibition
       alias: enzyme_inhibition
       title: Enzyme Inhibition
       description: Students classify inhibition type (competitive, noncompetitive, uncompetitive, mixed) from changes in Km and Vmax in Michaelis-Menten data, and interpret inhibitor effects on Lineweaver-Burk plots.
@@ -84,6 +122,13 @@ biochemistry:
         unit: 2
         chapter: 4
     topic10:
+      sections:
+        - id: monosaccharide-classification
+          title: Monosaccharide Classification and Configuration
+        - id: fischer-haworth-conversions
+          title: Fischer and Haworth Conversions
+        - id: polysaccharides
+          title: Polysaccharides
       alias: carbohydrates
       title: Carbohydrates
       description: Students classify monosaccharides using Fischer and Haworth projections, identify anomers and epimers, and analyze glycosidic bond formation in disaccharides.
@@ -92,6 +137,13 @@ biochemistry:
         unit: 3
         chapter: 1
     topic11:
+      sections:
+        - id: nucleotide-structures
+          title: Nucleotide, DNA, and RNA Structure
+        - id: dna-pairing
+          title: DNA Base Pairing and Stability
+        - id: rna-and-gene-expression
+          title: RNA Base Pairing and Gene Expression
       alias: nucleic_acids
       title: Nucleic Acids
       description: Students identify nucleotide components, compare DNA and RNA chemical structure, name nucleosides and nucleotides, and analyze phosphodiester bond formation.
@@ -167,6 +219,15 @@ genetics:
         url: "https://bio.libretexts.org/Courses/Roosevelt_University/Advanced_Genetics:_Mechanisms_of_Inheritance_and_Analysis/01:_Foundations_of_Genetic_Disorders"
         chapter: 1
     topic02:
+      sections:
+        - id: dna-composition
+          title: DNA Composition and Base Pairing
+        - id: palindromes
+          title: Sequence Palindromes
+        - id: restriction-cuts
+          title: Restriction Enzyme Cuts and Overhangs
+        - id: restriction-maps
+          title: Linear and Circular Restriction Maps
       alias: dna_structure
       title: DNA Structure
       description: Students answer questions about DNA composition, base pairing rules, nucleotide components, and double-helix complementarity.
@@ -174,6 +235,13 @@ genetics:
         url: "https://bio.libretexts.org/Courses/Roosevelt_University/Advanced_Genetics:_Mechanisms_of_Inheritance_and_Analysis/02:_DNA_Structure_and_Sequences"
         chapter: 2
     topic03:
+      sections:
+        - id: blood-group-and-hla-typing
+          title: Blood Group and HLA Typing
+        - id: paternity-testing
+          title: Paternity Testing
+        - id: forensic-dna-profiles
+          title: Forensic DNA Profiles
       alias: dna_profiling
       title: DNA Profiling
       description: Students use blood typing agglutination tests, HLA genotyping, gel electrophoresis band patterns, and DNA fingerprinting techniques to solve paternity disputes and forensic identification problems.
@@ -181,6 +249,13 @@ genetics:
         url: "https://bio.libretexts.org/Courses/Roosevelt_University/Advanced_Genetics:_Mechanisms_of_Inheritance_and_Analysis/03:_DNA_Profiling_and_Techniques"
         chapter: 3
     topic04:
+      sections:
+        - id: mendelian-concepts
+          title: Mendelian Principles and Terminology
+        - id: monohybrid-crosses
+          title: Monohybrid Crosses and Punnett Squares
+        - id: multigene-crosses
+          title: Gamete, Genotype, and Phenotype Counts
       alias: mendelian
       title: Mendelian Genetics
       description: Students predict offspring ratios using Punnett squares, apply Mendel's principles of segregation and independent assortment, and trace traits through pedigrees.
@@ -188,6 +263,15 @@ genetics:
         url: "https://bio.libretexts.org/Courses/Roosevelt_University/Advanced_Genetics:_Mechanisms_of_Inheritance_and_Analysis/04:_Mendelian_Genetics"
         chapter: 4
     topic05:
+      sections:
+        - id: blood-groups-and-lethality
+          title: ABO Blood Groups and Lethal Alleles
+        - id: dominance-and-phenotypes
+          title: Dominance and Phenotype Probabilities
+        - id: epistasis
+          title: Epistasis and Metabolic Pathways
+        - id: autosomal-pedigrees
+          title: Autosomal Pedigrees
       alias: gene_interactions
       title: Gene Interactions
       description: Students determine how multiple genes interact to produce phenotypes, including epistasis in metabolic and biochemical pathways.
@@ -195,6 +279,13 @@ genetics:
         url: "https://bio.libretexts.org/Courses/Roosevelt_University/Advanced_Genetics:_Mechanisms_of_Inheritance_and_Analysis/05:_Allele_and_Gene_Interactions"
         chapter: 5
     topic06:
+      sections:
+        - id: meiosis-and-sex-determination
+          title: Meiosis and Sex Determination
+        - id: sex-linked-crosses
+          title: X-Linked and Combined Inheritance
+        - id: pedigrees
+          title: Pedigree Analysis
       alias: chromosomal_inheritance
       title: Chromosomal Inheritance
       description: Students trace inheritance of X-linked genes through meiosis, predict progeny outcomes from sex-linked crosses, and explain the chromosomal basis of inheritance.
@@ -202,6 +293,13 @@ genetics:
         url: "https://bio.libretexts.org/Courses/Roosevelt_University/Advanced_Genetics:_Mechanisms_of_Inheritance_and_Analysis/06:_Chromosomal_Inheritance"
         chapter: 6
     topic07:
+      sections:
+        - id: offspring-probabilities
+          title: Binomial Probabilities for Offspring Counts
+        - id: hypotheses-and-terms
+          title: Chi-Square Terms and Hypotheses
+        - id: calculations-and-conclusions
+          title: Chi-Square Calculations and Conclusions
       alias: chi_square
       title: Chi Square Analysis
       description: Students calculate offspring probabilities from visible outcomes and small families, then use expected counts, hypotheses, and chi-square results to evaluate Mendelian predictions.
@@ -209,6 +307,15 @@ genetics:
         url: "https://bio.libretexts.org/Courses/Roosevelt_University/Advanced_Genetics:_Mechanisms_of_Inheritance_and_Analysis/07:_Chi_Square_Analysis"
         chapter: 7
     topic08:
+      sections:
+        - id: two-point-crosses
+          title: Two-Point Test Crosses
+        - id: three-and-four-point-crosses
+          title: Three- and Four-Point Test Crosses
+        - id: ordered-tetrads
+          title: Ordered Tetrads and Centromere Distance
+        - id: unordered-tetrads
+          title: Unordered Tetrad Mapping
       alias: gene_mapping
       title: Gene Mapping
       description: Students determine gene order on chromosomes using recombination data from test crosses, calculate map distances between linked genes, and use deletion mutants to establish gene arrangement.
@@ -219,10 +326,26 @@ genetics:
       alias: chromosomal_disorders
       title: Chromosomal Disorders
       description: Students interpret karyotypes and chromosome bands, classify chromosome alterations, map gene order from deletion and complementation evidence, and predict chromosome counts and translocation outcomes.
+      sections:
+        - id: chromosome-structure
+          title: Chromosome Structure and Alterations
+        - id: cytogenetic-notation
+          title: Cytogenetic Notation
+        - id: deletion-mapping
+          title: Deletion Mapping
+        - id: translocations
+          title: Chromosomal Translocations
+        - id: polyploidy
+          title: Polyploidy
       libretexts:
         url: "https://bio.libretexts.org/Courses/Roosevelt_University/Advanced_Genetics:_Mechanisms_of_Inheritance_and_Analysis/09:_Chromosomal_Disorders"
         chapter: 9
     topic10:
+      sections:
+        - id: hardy-weinberg-model
+          title: Population Genetics and the Hardy-Weinberg Model
+        - id: hardy-weinberg-test
+          title: Testing Hardy-Weinberg Equilibrium
       alias: population_genetics
       title: Population Genetics
       description: Students calculate allele and genotype frequencies in populations, apply the Hardy-Weinberg equation, and evaluate factors that change allele frequencies.
@@ -230,6 +353,11 @@ genetics:
         url: "https://bio.libretexts.org/Courses/Roosevelt_University/Advanced_Genetics:_Mechanisms_of_Inheritance_and_Analysis/10:_Population_Genetics"
         chapter: 10
     topic11:
+      sections:
+        - id: distance-matrices
+          title: Trees from Distance Matrices
+        - id: tree-topologies
+          title: Comparing Tree Topologies
       alias: phylogenetics
       title: Gene Trees
       description: Students construct and compare phylogenetic trees, interpret evolutionary distances, and trace gene inheritance across species.
@@ -285,6 +413,13 @@ laboratory:
       title: Macromolecule Presentations
       description: Students research and present on a macromolecule, integrating data analysis and visual communication of biochemical properties.
     topic11:
+      sections:
+        - id: pcr-and-gene-expression
+          title: PCR and Gene Expression
+        - id: dna-gels-and-restriction-maps
+          title: DNA Gels and Restriction Maps
+        - id: protein-gels
+          title: Protein Gels
       alias: pcr_electrophoresis
       title: PCR and Electrophoresis
       description: Students extract DNA, perform initial and nested PCR amplification of the GAPDH gene, run gel electrophoresis to separate DNA fragments, and interpret band patterns.
@@ -309,6 +444,11 @@ molecular_biology:
       title: Introduction to Molecular Biology
       description: What is molecular biology, cells, organisms, gene creatures, genes, and chromosomes.
     topic02:
+      sections:
+        - id: nucleotides-and-nucleic-acids
+          title: Nucleotides and Nucleic Acid Structure
+        - id: dna-base-pairing-and-stability
+          title: DNA Base Pairing and Stability
       alias: dna_structure
       title: DNA Structure
       description: DNA composition, base pairing, and double-helix structure.
@@ -317,10 +457,22 @@ molecular_biology:
       title: Protein Structure and Chromosomes
       description: Overview of the central dogma, and chromosome organization.
     topic04:
+      sections:
+        - id: restriction-enzymes-and-sequences
+          title: Restriction Enzymes and DNA Sequences
+        - id: agarose-gel-analysis
+          title: Agarose Gel Analysis
+        - id: pcr-and-primer-selection
+          title: PCR and Primer Selection
       alias: restriction_pcr
       title: Manipulation of Nucleic Acids
       description: Restriction enzymes, gel electrophoresis, and PCR.
     topic05:
+      sections:
+        - id: pcr-and-gene-expression
+          title: PCR and Gene Expression
+        - id: consensus-sequences-and-alignments
+          title: Consensus Sequences and Alignments
       alias: cloning_sequencing
       title: Cloning and Sequencing
       description: Gene cloning, DNA sequencing methods, and RT-qPCR.
@@ -373,6 +525,13 @@ biostatistics:
       title: Grouping with Z-Scores
       description: Students convert raw scores to z-scores, use z-score thresholds to classify observations into groups, and identify statistical outliers using standard deviation cutoffs.
     topic06:
+      sections:
+        - id: testing-fundamentals
+          title: Hypothesis Testing Terms and Decisions
+        - id: hypothesis-statements
+          title: Null and Alternative Hypotheses
+        - id: test-selection
+          title: Checking Hypotheses and Selecting Tests
       alias: hypothesis_testing
       title: Hypothesis Testing Concepts
       description: Students formulate and critique null and alternative hypotheses, choose appropriate statistical tests, and interpret p-values, significance levels, and test decisions.
@@ -401,6 +560,15 @@ biotechnology:
     Questions ask students to design cloning strategies with restriction enzymes and plasmids, evaluate gene therapy approaches, analyze PCR and transformation protocols, and discuss bioethics and regulation of GMOs.
   topics:
     topic01:
+      sections:
+        - id: history-and-industry
+          title: Biotechnology History and Applications
+        - id: model-organisms
+          title: Model Organisms
+        - id: metabolic-pathways
+          title: Mutant Screens and Metabolic Pathways
+        - id: central-dogma
+          title: Transcription, RNA Processing, and Translation
       alias: biotech_basics
       title: Biotech Basics and Central Dogma
       description: Students explore the history of biotechnology, model organisms, bacteriophage, cell culture, subviral agents, the central dogma, and endosymbiotic theory.
@@ -409,18 +577,52 @@ biotechnology:
       title: DNA and Genomics Biotechnology
       description: Students analyze DNA isolation, FISH, SNP arrays, plasmids, gene libraries, PCR, Sanger and next-generation sequencing, RT-qPCR, CRISPR technology, RNA interference, GWAS, and synthetic biology.
     topic03:
+      sections:
+        - id: protein-stability-and-charge
+          title: Protein Stability and Charge
+        - id: gel-electrophoresis
+          title: Gel Electrophoresis and Protein Size
+        - id: proteomics-and-metabolomics
+          title: Proteomics and Metabolomics
       alias: protein_biotech
       title: Protein Biotechnology
       description: Students examine proteomics, western blotting, mass spectrometry, phage display, ELISA, recombinant expression systems, directed evolution, AlphaFold, cryo-EM, and de novo protein design.
     topic04:
+      sections:
+        - id: environmental-microbiology
+          title: Environmental Microbiology
+        - id: biofuels-and-remediation
+          title: Biofuels and Remediation
+        - id: plant-and-synthetic-biology
+          title: Plant Biotechnology and Synthetic Biology
+        - id: research-milestones
+          title: Research Milestones and Applications
       alias: environmental_biotech
       title: Environmental and Synthetic Biology
       description: Students evaluate bioremediation, biofuels, synthetic cells, minimal genomes, biosensors, Agrobacterium, gene guns, transgenic organisms, and GMO applications.
     topic05:
+      sections:
+        - id: genetic-medicines
+          title: Gene Therapy, RNA Medicines, and Genome Editing
+        - id: gene-delivery
+          title: Gene Delivery Vectors and Routes
+        - id: stem-cells-and-cloning
+          title: Stem Cells and Cloning
+        - id: cancer
+          title: Cancer Treatments and Carcinogens
       alias: medicinal_biotech
       title: Medicinal Biotechnology
       description: Students assess gene therapy, viral vectors, genome editing (ZFNs, TALENs, CRISPR), stem cells, iPSC therapies, CAR-T therapy, cancer gene therapy, and prime editing.
     topic06:
+      sections:
+        - id: research-and-ip
+          title: Research Agreements and Intellectual Property
+        - id: medical-regulation
+          title: Clinical Trials and Food and Drug Regulation
+        - id: biosafety
+          title: Biotechnology Regulation and Biosafety
+        - id: pfas
+          title: PFAS Exposure and Filtration
       alias: biotech_regulation
       title: Regulation in Biotechnology
       description: Students review FDA history, clinical trial phases, the Asilomar Conference, the Coordinated Framework, biotech patents, CRISPR patent disputes, and drug regulation.
@@ -437,6 +639,17 @@ other:
     Questions ask students to work with concepts that cross traditional subject boundaries or belong to smaller specialized fields.
   topics:
     topic01:
+      sections:
+        - id: cell-organization
+          title: Cell Structure and Organization
+        - id: membranes-and-signaling
+          title: Membranes, Transport, and Signaling
+        - id: growth-and-development
+          title: Cell Division and Stem Cell Potency
+        - id: metabolism
+          title: Energy and Carbon Sources
+        - id: sensory-transduction
+          title: Sensory Receptors and Transduction
       alias: cell_biology
       title: Cell Biology
       description: Students analyze cell structure and function, calculate surface-to-volume ratios for different cell shapes, compare prokaryotic and eukaryotic organelles, and interpret membrane transport mechanisms.

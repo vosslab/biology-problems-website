@@ -62,6 +62,7 @@ def _topic_entry(subject_folder: str, relative_topic_name: str) -> dict:
 		"title": topic.title,
 		"description": topic.description,
 		"libretexts": libretexts,
+		"sections": topic.sections,
 	}
 
 
@@ -89,6 +90,10 @@ def get_topic_title(topic_folder: str) -> str:
 def get_libretexts_link(topic_folder: str) -> dict | None:
 	"""Return a topic's LibreTexts mapping, or None when it has no link."""
 	return _get_topic_entry(topic_folder).get("libretexts")
+
+
+def get_topic_sections(topic_folder: str) -> tuple[tuple[str, str], ...]:
+	return _get_topic_entry(topic_folder)["sections"]
 
 
 def get_topic_description(topic_folder: str) -> str:

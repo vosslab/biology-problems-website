@@ -26,6 +26,7 @@ The supported columns are:
 | `program`     | no       | Interpreter; defaults to `python3`.                                |
 | `output`      | no       | Explicit output path; usually omitted (auto-derived).              |
 | `output_file` | no       | Output basename; combined with the auto-derived output dir.        |
+| `section`     | no       | ID of a section declared in the topic's metadata.                  |
 
 The runner reads these columns in `load_tasks_csv` in
 [bbq_config.py](../bioproblems_site/bbq_config.py); see the row loop near the
@@ -35,6 +36,22 @@ The loader rejects missing or duplicate required columns, malformed active rows,
 and files with no active task rows. Completely blank separator rows are ignored.
 If an unrelated task file prevents repository-wide ownership checks, the build
 skips orphan cleanup so uncertain configuration cannot remove generated content.
+
+## Sections on topic pages
+
+Set `section` to an ID from the topic's ordered `sections` list in
+[TOPICS_METADATA_FORMAT.md](TOPICS_METADATA_FORMAT.md). Every bank produced by a
+task row uses that section. Section order comes from the metadata, so you can
+sort or move CSV rows freely. Blank cells leave those banks in **Other Problem
+Sets** when the topic has assigned sections. If variants of the same generator
+belong in different sections, supply their existing bank names in `output_file`
+to distinguish their outputs.
+
+Refresh assignments without regenerating banks:
+
+```bash
+source source_me.sh && python3 build_site.py -I -S genetics -T chromosomal_disorders --cli
+```
 
 ## Subject and topic resolution
 

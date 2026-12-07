@@ -40,6 +40,8 @@ RESERVED_NAV_DIR_PREFIXES = (
 SUBJECT_KEY_RE = re.compile(r"^[a-z_]+$")
 TOPIC_KEY_RE = re.compile(r"^topic\d{2}$")
 TOPIC_ALIAS_RE = re.compile(r"^[a-z0-9_]+$")
+SECTION_ID_RE = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+OTHER_SECTION_ID = "other-problem-sets"
 LIBRETEXTS_PREFIX = "https://bio.libretexts.org/"
 
 
@@ -73,6 +75,7 @@ class Topic:
 	# (CSV task files and former page-only CLI filters). None when no
 	# alias has been assigned. Charset [a-z0-9_]; unique per subject.
 	alias: "str | None"
+	sections: tuple[tuple[str, str], ...] = ()
 
 
 @dataclasses.dataclass(frozen=True)
@@ -115,12 +118,31 @@ def _validate_libretexts(payload: dict, topic_key: str) -> "LibreTextsLink | Non
 	return LibreTextsLink(url=url, unit=unit, chapter=chapter)
 
 
+def _validate_sections(topic_key: str, payload: object) -> tuple[tuple[str, str], ...]:
+	if not isinstance(payload, list):
+		raise MetadataError(f"{topic_key}: sections must be a list")
+	sections: dict[str, str] = {}
+	for entry in payload:
+		if not isinstance(entry, dict) or entry.keys() != {"id", "title"}:
+			raise MetadataError(f"{topic_key}: each section requires an id and title")
+		key, title = entry["id"], entry["title"]
+		if not isinstance(key, str) or not SECTION_ID_RE.fullmatch(key):
+			raise MetadataError(f"{topic_key}: invalid section id {key!r}")
+		if key in sections or key == OTHER_SECTION_ID:
+			raise MetadataError(f"{topic_key}: duplicate or reserved section id {key!r}")
+		if not isinstance(title, str) or not title.strip() or len(title.splitlines()) != 1:
+			raise MetadataError(f"{topic_key}: section {key!r} requires a single-line title")
+		sections[key] = title.strip()
+	return tuple(sections.items())
+
+
+#============================================
 def _build_topic(topic_key: str, payload: dict) -> Topic:
 	if not TOPIC_KEY_RE.match(topic_key):
 		raise MetadataError(f"invalid topic key {topic_key!r}")
 	if not isinstance(payload, dict):
 		raise MetadataError(f"{topic_key}: topic must be a mapping")
-	allowed = {"title", "description", "libretexts", "visible", "alias"}
+	allowed = {"title", "description", "libretexts", "visible", "alias", "sections"}
 	unknown = set(payload.keys()) - allowed
 	if unknown:
 		raise MetadataError(f"{topic_key}: unknown keys {sorted(unknown)}")
@@ -163,6 +185,7 @@ def _build_topic(topic_key: str, payload: dict) -> Topic:
 		libretexts=libretexts,
 		visible=visible,
 		alias=alias,
+		sections=_validate_sections(topic_key, payload.get("sections", [])),
 	)
 
 

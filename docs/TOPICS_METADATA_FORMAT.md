@@ -54,6 +54,17 @@ human-meaningful names (`biochemistry`, `genetics`, `molecular_biology`).
 | `libretexts`  | no       | mapping | External link block; see below.                    |
 | `visible`     | no       | bool    | Defaults to `true`. Hidden topics still resolvable. |
 | `alias`       | no       | string  | Author-facing slug; charset `[a-z0-9_]+`.          |
+| `sections`    | no       | list    | Ordered problem-set groups within the topic page.  |
+
+Each `sections` entry has an `id` and `title`. Use lowercase letters, digits, and
+single hyphens in IDs. Keep an ID when renaming its displayed title so links keep
+working. The ID `other-problem-sets` is reserved for unassigned banks.
+
+```yaml
+sections:
+  - id: deletion-mapping
+    title: Deletion Mapping
+```
 
 The `libretexts` block (when present) requires `url` (must start with
 `https://bio.libretexts.org/`) and `chapter` (integer, 1 or greater).

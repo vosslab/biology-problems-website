@@ -155,6 +155,8 @@ test("wide scientific tables scroll locally on mobile without losing answer cont
     await route.fulfill({ response, body: record });
   });
   await page.goto("/biochemistry/topic11/");
+  await page.getByRole("navigation", { name: "Contents", exact: true })
+    .getByRole("link", { name: /RNA Base Pairing and Gene Expression$/ }).click();
   const host = page.locator(`.qpm-selftest[data-bbq="${bank}"]`);
   await host.getByRole("button", { name: "Show practice question", exact: true }).click();
   await waitForReady(host);

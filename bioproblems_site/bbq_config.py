@@ -335,6 +335,7 @@ def load_tasks_csv(
 				output = (row.get("output") or "").strip()
 				subject = (row.get("subject") or "").strip()
 				raw_topic = (row.get("topic") or "").strip()
+				section = (row.get("section") or "").strip()
 				output_file = (row.get("output_file") or "").strip()
 				topic = bioproblems_site.topic_aliases.resolve_topic_key(
 					subject,
@@ -401,6 +402,7 @@ def load_tasks_csv(
 						# Downstream stages must not recover them from output paths.
 						"subject": subject,
 						"topic": topic,
+						"section": section,
 					}
 					script_basename = os.path.basename(script_path)
 					if script_basename in pgml_script_map and input_path:

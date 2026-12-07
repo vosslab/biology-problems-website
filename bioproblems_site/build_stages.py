@@ -14,6 +14,7 @@ import bioproblems_site.scanner as scanner_module
 import bioproblems_site.selftest_manifest as selftest_manifest_module
 import bioproblems_site.subject_index as subject_index_module
 import bioproblems_site.topic_page as topic_page_module
+from bioproblems_site.topic_metadata import get_topic_sections
 import bioproblems_site.git_paths as git_paths
 import bioproblems_site.homepage_data as homepage_data
 import bioproblems_site.bloom as bloom
@@ -61,7 +62,7 @@ def is_newer_than_any(output_path: Path, input_paths: list[Path]) -> bool:
 	if not output_path.is_file():
 		return True
 	output_mtime = output_path.stat().st_mtime
-	newer = any(path.is_file() and path.stat().st_mtime > output_mtime for path in input_paths)
+	newer = any(path.exists() and path.stat().st_mtime > output_mtime for path in input_paths)
 	return newer
 
 
@@ -71,9 +72,12 @@ def topic_page_needs_run(topic_ref: TopicRef, scope: BuildScope, changes: BuildC
 	page_path = topic_folder(topic_ref) / "index.md"
 	inputs = [DEFAULT_METADATA_PATH, DEFAULT_SITE_DOCS.parent / bloom.CACHE_NAME,
 		DEFAULT_SITE_DOCS / "assets/data/bloom_taxonomy.json"]
-	inputs.extend(topic_sources(topic_ref))
 	if scope.full or topic_ref in changes.changed_topics:
 		return True
+	inputs.extend(topic_sources(topic_ref))
+	if get_topic_sections(str(topic_folder(topic_ref))):
+		inputs.append(bbq_workflow.DEFAULT_TASK_DIR)
+		inputs.extend(bbq_workflow.DEFAULT_TASK_DIR.glob("*.csv"))
 	return is_newer_than_any(page_path, inputs)
 
 

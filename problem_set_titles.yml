@@ -583,8 +583,6 @@ bbq-hla_genotype-2_markers-black-questions.txt: Offspring HLA Genotypes (2 Marke
   Black-and-White, MC)
 bbq-hla_genotype-3_markers-color-questions.txt: Offspring HLA Genotypes (3 Markers,
   Color, MC)
-bbq-horse_coat_pattern_inference-questions.txt: Horse Coat Genotypes from Offspring
-  Patterns (MC)
 bbq-hypothesis_statement_errors-hypotheses_partner-questions.txt: Errors in Null and
   Alternative Hypotheses for Shannon Diversity Means and Variances (MC)
 bbq-inverse_pcr_design-len_15-questions.txt: Inverse PCR Primer Selection (15 nt,

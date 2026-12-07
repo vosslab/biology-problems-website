@@ -10,9 +10,23 @@ Students construct and compare phylogenetic trees, interpret evolutionary distan
 
 </div>
 
+<nav class="topic-contents" aria-label="Contents">
+<ol>
+<li><a href="#chapter-section-distance-matrices"><span>11.1</span> Trees from Distance Matrices</a></li>
+<li><a href="#chapter-section-tree-topologies"><span>11.2</span> Comparing Tree Topologies</a></li>
+</ol>
+</nav>
+
+<section class="topic-section" markdown="1">
+
+## 11.1 Trees from Distance Matrices {#chapter-section-distance-matrices tabindex=-1}
+
+<details class="topic-section-banks" markdown="1" open>
+<summary aria-label="11.1 Trees from Distance Matrices, 5 problem sets">5 problem sets</summary>
+
 <section class="problem-set" markdown="1" aria-labelledby="phylogenetic-trees-from-distance-matrices-3-taxa">
 
-## 11.1 Phylogenetic Trees from Distance Matrices (3 Taxa) {#phylogenetic-trees-from-distance-matrices-3-taxa}
+### 11.1.1 Phylogenetic Trees from Distance Matrices (3 Taxa) {#phylogenetic-trees-from-distance-matrices-3-taxa}
 
 <div id="gene_tree_choice_plus-MC-with_hint-TABLE_mode-LEVEL_1-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-gene_tree_choice_plus-MC-with_hint-TABLE_mode-LEVEL_1-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -36,7 +50,7 @@ Students construct and compare phylogenetic trees, interpret evolutionary distan
 
 <section class="problem-set" markdown="1" aria-labelledby="phylogenetic-trees-from-distance-matrices-4-taxa">
 
-## 11.2 Phylogenetic Trees from Distance Matrices (4 Taxa) {#phylogenetic-trees-from-distance-matrices-4-taxa}
+### 11.1.2 Phylogenetic Trees from Distance Matrices (4 Taxa) {#phylogenetic-trees-from-distance-matrices-4-taxa}
 
 <div id="gene_tree_choice_plus-MC-with_hint-TABLE_mode-LEVEL_2-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-gene_tree_choice_plus-MC-with_hint-TABLE_mode-LEVEL_2-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -60,7 +74,7 @@ Students construct and compare phylogenetic trees, interpret evolutionary distan
 
 <section class="problem-set" markdown="1" aria-labelledby="phylogenetic-trees-from-distance-matrices-5-taxa">
 
-## 11.3 Phylogenetic Trees from Distance Matrices (5 Taxa) {#phylogenetic-trees-from-distance-matrices-5-taxa}
+### 11.1.3 Phylogenetic Trees from Distance Matrices (5 Taxa) {#phylogenetic-trees-from-distance-matrices-5-taxa}
 
 <div id="gene_tree_choice_plus-MC-with_hint-TABLE_mode-LEVEL_3-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-gene_tree_choice_plus-MC-with_hint-TABLE_mode-LEVEL_3-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -84,7 +98,7 @@ Students construct and compare phylogenetic trees, interpret evolutionary distan
 
 <section class="problem-set" markdown="1" aria-labelledby="phylogenetic-trees-from-distance-matrices-6-taxa">
 
-## 11.4 Phylogenetic Trees from Distance Matrices (6 Taxa) {#phylogenetic-trees-from-distance-matrices-6-taxa}
+### 11.1.4 Phylogenetic Trees from Distance Matrices (6 Taxa) {#phylogenetic-trees-from-distance-matrices-6-taxa}
 
 <div id="gene_tree_choice_plus-MC-with_hint-TABLE_mode-LEVEL_4-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-gene_tree_choice_plus-MC-with_hint-TABLE_mode-LEVEL_4-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -108,7 +122,7 @@ Students construct and compare phylogenetic trees, interpret evolutionary distan
 
 <section class="problem-set" markdown="1" aria-labelledby="phylogenetic-trees-from-distance-matrices-7-taxa">
 
-## 11.5 Phylogenetic Trees from Distance Matrices (7 Taxa) {#phylogenetic-trees-from-distance-matrices-7-taxa}
+### 11.1.5 Phylogenetic Trees from Distance Matrices (7 Taxa) {#phylogenetic-trees-from-distance-matrices-7-taxa}
 
 <div id="gene_tree_choice_plus-MC-with_hint-TABLE_mode-LEVEL_5-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-gene_tree_choice_plus-MC-with_hint-TABLE_mode-LEVEL_5-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -130,9 +144,20 @@ Students construct and compare phylogenetic trees, interpret evolutionary distan
 
 </section>
 
+</details>
+
+</section>
+
+<section class="topic-section" markdown="1">
+
+## 11.2 Comparing Tree Topologies {#chapter-section-tree-topologies tabindex=-1}
+
+<details class="topic-section-banks" markdown="1" open>
+<summary aria-label="11.2 Comparing Tree Topologies, 4 problem sets">4 problem sets</summary>
+
 <section class="problem-set" markdown="1" aria-labelledby="phylogenetic-trees-with-different-evolutionary-relationships-easy-6-taxa-with-hint">
 
-## 11.6 Phylogenetic Trees with Different Evolutionary Relationships (Easy, 6 Taxa, With Hint) {#phylogenetic-trees-with-different-evolutionary-relationships-easy-6-taxa-with-hint}
+### 11.2.1 Phylogenetic Trees with Different Evolutionary Relationships (Easy, 6 Taxa, With Hint) {#phylogenetic-trees-with-different-evolutionary-relationships-easy-6-taxa-with-hint}
 
 <div id="gene_tree_matches_plus-MC-with_hint-DIFFERENT_mode-EASY_level-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-gene_tree_matches_plus-MC-with_hint-DIFFERENT_mode-EASY_level-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -156,7 +181,7 @@ Students construct and compare phylogenetic trees, interpret evolutionary distan
 
 <section class="problem-set" markdown="1" aria-labelledby="phylogenetic-trees-with-different-evolutionary-relationships-medium-7-taxa-with-hint">
 
-## 11.7 Phylogenetic Trees with Different Evolutionary Relationships (Medium, 7 Taxa, With Hint) {#phylogenetic-trees-with-different-evolutionary-relationships-medium-7-taxa-with-hint}
+### 11.2.2 Phylogenetic Trees with Different Evolutionary Relationships (Medium, 7 Taxa, With Hint) {#phylogenetic-trees-with-different-evolutionary-relationships-medium-7-taxa-with-hint}
 
 <div id="gene_tree_matches_plus-MC-with_hint-DIFFERENT_mode-MEDIUM_level-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-gene_tree_matches_plus-MC-with_hint-DIFFERENT_mode-MEDIUM_level-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -180,7 +205,7 @@ Students construct and compare phylogenetic trees, interpret evolutionary distan
 
 <section class="problem-set" markdown="1" aria-labelledby="phylogenetic-trees-with-equivalent-evolutionary-relationships-easy-5-taxa-with-hint">
 
-## 11.8 Phylogenetic Trees with Equivalent Evolutionary Relationships (Easy, 5 Taxa, With Hint) {#phylogenetic-trees-with-equivalent-evolutionary-relationships-easy-5-taxa-with-hint}
+### 11.2.3 Phylogenetic Trees with Equivalent Evolutionary Relationships (Easy, 5 Taxa, With Hint) {#phylogenetic-trees-with-equivalent-evolutionary-relationships-easy-5-taxa-with-hint}
 
 <div id="gene_tree_matches_plus-MC-with_hint-SAME_mode-EASY_level-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-gene_tree_matches_plus-MC-with_hint-SAME_mode-EASY_level-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -204,7 +229,7 @@ Students construct and compare phylogenetic trees, interpret evolutionary distan
 
 <section class="problem-set" markdown="1" aria-labelledby="phylogenetic-trees-with-equivalent-evolutionary-relationships-medium-6-taxa-with-hint">
 
-## 11.9 Phylogenetic Trees with Equivalent Evolutionary Relationships (Medium, 6 Taxa, With Hint) {#phylogenetic-trees-with-equivalent-evolutionary-relationships-medium-6-taxa-with-hint}
+### 11.2.4 Phylogenetic Trees with Equivalent Evolutionary Relationships (Medium, 6 Taxa, With Hint) {#phylogenetic-trees-with-equivalent-evolutionary-relationships-medium-6-taxa-with-hint}
 
 <div id="gene_tree_matches_plus-MC-with_hint-SAME_mode-MEDIUM_level-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-gene_tree_matches_plus-MC-with_hint-SAME_mode-MEDIUM_level-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -223,6 +248,10 @@ Students construct and compare phylogenetic trees, interpret evolutionary distan
   <div class="selftest-reroll-content"></div>
 </div>
 
+
+</section>
+
+</details>
 
 </section>
 

@@ -334,13 +334,6 @@
       "url": "biotechnology/topic06/#MATCH-clinical_trial_phases-button-container"
     },
     {
-      "date": "2026-09-23",
-      "name": "Horse Coat Genotypes from Offspring Patterns",
-      "subject": "Genetics",
-      "topic": "Gene Interactions",
-      "url": "genetics/topic05/#horse_coat_pattern_inference-button-container"
-    },
-    {
       "date": "2026-09-22",
       "name": "Restriction Fragment Sizes from Circular DNA Maps (16 kb, 3 Sites)",
       "subject": "Genetics",
@@ -2559,17 +2552,6 @@
       "topic": "Gene Interactions",
       "updated": "2026-10-13",
       "url": "genetics/topic05/#epistasis_test_cross-inverse_direction-6_choices-button-container"
-    },
-    {
-      "added": "2026-09-23",
-      "created": "2026-09-23",
-      "family": "4abb0facac28592c814dcbf00e0cfbed2246472e:problems/inheritance-problems/horse_coat_pattern_inference.py",
-      "id": "genetics/topic05/bbq-horse_coat_pattern_inference-questions.txt",
-      "name": "Horse Coat Genotypes from Offspring Patterns",
-      "subject": "Genetics",
-      "topic": "Gene Interactions",
-      "updated": null,
-      "url": "genetics/topic05/#horse_coat_pattern_inference-button-container"
     },
     {
       "added": null,
@@ -6192,7 +6174,7 @@
     {
       "icon": "\ud83e\udeb0",
       "key": "genetics",
-      "sets": 160,
+      "sets": 159,
       "title": "Genetics",
       "topics": 11,
       "url": "genetics/"
@@ -6239,7 +6221,7 @@
     }
   ],
   "totals": {
-    "sets": 530,
+    "sets": 529,
     "subjects": 7,
     "topics": 57
   },

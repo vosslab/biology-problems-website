@@ -85,7 +85,7 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
   Use "Selection of the Correct Sorting Sequence Multiple Choice" as the Sequence MC tooltip.
 - On topic pages, keep breadcrumbs, the title, topic summary, and LibreTexts reference; remove
   chapter-top self-test progress and Bloom scales, reduce excess space, and number problem headings.
-  Keep all per-bank downloads, labels, controls, questions, and grading intact. Apply the layout to
+- Keep all per-bank downloads, labels, controls, questions, and grading intact. Apply the layout to
   every topic page; Topic 07 is an internal trial, not the stopping point.
 
 ## Multiple-answer question design

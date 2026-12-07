@@ -140,11 +140,18 @@ def test_numbered_banks_keep_legacy_fragments_and_source_association(
 	topic_page.update_index_md(
 		str(topic_dir), [str(topic_dir / name) for name in reversed(bank_names)],
 		{"count": 0}, len(bank_names), ["bb_text"], False, {},
+		groups=[
+			("second", "Second Section", [str(topic_dir / bank_names[1])]),
+			("first", "First Section", [str(topic_dir / bank_names[0])]),
+		],
 	)
 	page = (topic_dir / "index.md").read_text(encoding="utf-8")
 	rendered = markdown.markdown(page, extensions=["toc", "attr_list", "md_in_html"])
 	soup = BeautifulSoup(rendered, "html.parser")
 	assert soup.find(id="cells-dna").name == "h1"
+	assert [heading["id"] for heading in soup.select(".topic-section > h2")] == [
+		"chapter-section-second", "chapter-section-first",
+	]
 	for fragment, bank_name, download_id in zip(
 		["cells-dna_1", "cells-dna_2"], bank_names,
 		["first-button-container", "second-button-container"],
