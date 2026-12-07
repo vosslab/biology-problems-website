@@ -27,10 +27,10 @@
     },
     {
       "date": "2026-12-06",
-      "name": "Gene Order from Deletion Maps and Complementation Tests (6 Genes)",
+      "name": "Gene Order from Deletion Maps and Complementation Tests (Rigorous, 6 Genes, 5 Deletions)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#deletion_gene_mapping-random-06_genes-complementation-MC-button-container"
+      "url": "genetics/topic09/#deletion_gene_mapping-RIGOROUS-MC-button-container"
     },
     {
       "date": "2026-12-06",
@@ -3429,45 +3429,45 @@
       "added": "2026-12-06",
       "created": "2026-12-06",
       "family": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
-      "id": "genetics/topic09/bbq-deletion_gene_mapping-random-04_genes-complementation-MC-questions.txt",
-      "name": "Gene Order from Deletion Maps and Complementation Tests (4 Genes)",
-      "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "updated": null,
-      "url": "genetics/topic09/#deletion_gene_mapping-random-04_genes-complementation-MC-button-container"
-    },
-    {
-      "added": "2026-12-06",
-      "created": "2026-12-06",
-      "family": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
-      "id": "genetics/topic09/bbq-deletion_gene_mapping-random-06_genes-complementation-MC-questions.txt",
-      "name": "Gene Order from Deletion Maps and Complementation Tests (6 Genes)",
-      "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "updated": null,
-      "url": "genetics/topic09/#deletion_gene_mapping-random-06_genes-complementation-MC-button-container"
-    },
-    {
-      "added": "2026-12-06",
-      "created": "2026-12-06",
-      "family": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
-      "id": "genetics/topic09/bbq-deletion_gene_mapping-random-12_genes-complementation-FIB-questions.txt",
+      "id": "genetics/topic09/bbq-deletion_gene_mapping-12_genes-FIB-questions.txt",
       "name": "Gene Order from Deletion Maps and Complementation Tests (12 Genes)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": null,
-      "url": "genetics/topic09/#deletion_gene_mapping-random-12_genes-complementation-FIB-button-container"
+      "updated": "2026-12-06",
+      "url": "genetics/topic09/#deletion_gene_mapping-12_genes-FIB-button-container"
     },
     {
       "added": "2026-12-06",
       "created": "2026-12-06",
       "family": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
-      "id": "genetics/topic09/bbq-deletion_gene_mapping-words-05-06_genes-complementation-FIB-questions.txt",
-      "name": "Gene Order from Deletion Maps and Complementation Tests (5-6 Genes, English Word Answers, With Hint)",
+      "id": "genetics/topic09/bbq-deletion_gene_mapping-EASY-MC-questions.txt",
+      "name": "Gene Order from Deletion Maps and Complementation Tables (Easy, 4 Genes)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": null,
-      "url": "genetics/topic09/#deletion_gene_mapping-words-05-06_genes-complementation-FIB-button-container"
+      "updated": "2026-12-06",
+      "url": "genetics/topic09/#deletion_gene_mapping-EASY-MC-button-container"
+    },
+    {
+      "added": "2026-12-06",
+      "created": "2026-12-06",
+      "family": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
+      "id": "genetics/topic09/bbq-deletion_gene_mapping-MEDIUM-words-FIB-questions.txt",
+      "name": "Gene Order from Deletion Maps and Complementation Tests (Medium, 5 Genes, With Word Hint)",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "updated": "2026-12-06",
+      "url": "genetics/topic09/#deletion_gene_mapping-MEDIUM-words-FIB-button-container"
+    },
+    {
+      "added": "2026-12-06",
+      "created": "2026-12-06",
+      "family": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
+      "id": "genetics/topic09/bbq-deletion_gene_mapping-RIGOROUS-MC-questions.txt",
+      "name": "Gene Order from Deletion Maps and Complementation Tests (Rigorous, 6 Genes, 5 Deletions)",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "updated": "2026-12-06",
+      "url": "genetics/topic09/#deletion_gene_mapping-RIGOROUS-MC-button-container"
     },
     {
       "added": "2026-12-06",
