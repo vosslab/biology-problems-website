@@ -3208,7 +3208,7 @@
     "source_updated": "2026-04-19"
   },
   "genetics/topic09/bbq-MATCH-chromosome_alterations-questions.txt": {
-    "output_fingerprint": "6f7efe40f826fa0be6987efb37873468480526d3cd8d51ce0676740bc265be24",
+    "output_fingerprint": "b404b89ceffa2c806d0c81fa1b27094ac30944bd3ac35a456fab8d6d28436c89",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "8bb966c64f2728b2ac62a213576d98b802b8d0c4ab656bd3410d298d364765e8",
     "source_id": "0bf36f22439a2c6bf7e6e786ec7a680c9457de71:matching_sets/chromosome_alterations.yml",
@@ -3216,7 +3216,7 @@
     "source_updated": "2026-11-09"
   },
   "genetics/topic09/bbq-MATCH-chromosome_shapes-questions.txt": {
-    "output_fingerprint": "ad04b5a982b761b2ddc1dc5af7d63eaa9646e540e183c17eb1cc9a886f59c501",
+    "output_fingerprint": "8d2412f030e0140f385c5187876a9a9d804d96238adf98c8c8f7e44ea9cd0e6e",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "2f42ae89872401d3903dc36803b3602a7fd5c38420e8a28faee5f0eb4f26944e",
     "source_id": "d40f13f4434ba5784f819bf1406e3410321f35c3:matching_sets/chromosome_shapes.yml",
@@ -3224,7 +3224,7 @@
     "source_updated": "2026-11-09"
   },
   "genetics/topic09/bbq-WOMC-chromosome_alterations-questions.txt": {
-    "output_fingerprint": "2e7f458d5df880fb53ccdd244fd6c2c8df626a9b7f07a11ea47094e1cd9cddf8",
+    "output_fingerprint": "df20c0e2cfadbfb0995f3e4f17941c8af45e297345f5e9c0dac5678535308ab9",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "8bb966c64f2728b2ac62a213576d98b802b8d0c4ab656bd3410d298d364765e8",
     "source_id": "0bf36f22439a2c6bf7e6e786ec7a680c9457de71:matching_sets/chromosome_alterations.yml",
@@ -3232,7 +3232,7 @@
     "source_updated": "2026-11-09"
   },
   "genetics/topic09/bbq-WOMC-chromosome_shapes-questions.txt": {
-    "output_fingerprint": "84675f11d031cc78f1a93b89556a98761e493f0bf999367729798f9da4cad6c1",
+    "output_fingerprint": "09e34121601685990d2974240ad65dbef269d784d1c0f1c8608030f481bde305",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "2f42ae89872401d3903dc36803b3602a7fd5c38420e8a28faee5f0eb4f26944e",
     "source_id": "d40f13f4434ba5784f819bf1406e3410321f35c3:matching_sets/chromosome_shapes.yml",
@@ -3240,7 +3240,7 @@
     "source_updated": "2026-11-09"
   },
   "genetics/topic09/bbq-chromosome_alterations_visual-matching-questions.txt": {
-    "output_fingerprint": "bbbfb570ca3c7caaa9c21a4fdaf2b349690fc270101e82aaac62617c568afed1",
+    "output_fingerprint": "305c979bd701a33162196f65bd4c126de08cbb61c559fdd70627656697cbd476",
     "source_commit": "a785dc4953566bb1da35f504e6500167e833543d",
     "source_fingerprint": "63804dc6cfc01dacb55cfe7d3848c672e6ddbe61465c2b17d654d290e9b0cfc2",
     "source_id": "15ff39a0d3584557d346acb29d652fe50c9a5a58:problems/inheritance-problems/translocation/chromosome_alterations_visual.py",
@@ -3248,7 +3248,7 @@
     "source_updated": "2026-12-06"
   },
   "genetics/topic09/bbq-chromosome_alterations_visual-which_one-flipped-questions.txt": {
-    "output_fingerprint": "b073ce2d3ecb401a8c1e2078aab7c4d0cc9c45f6b8a1fd3a8bb6bc03e2dab6fa",
+    "output_fingerprint": "efdec6cd81158cf7438dfe847b5ede9dc1d5aac3f47b3b504560fdc9c1337ffc",
     "source_commit": "a785dc4953566bb1da35f504e6500167e833543d",
     "source_fingerprint": "63804dc6cfc01dacb55cfe7d3848c672e6ddbe61465c2b17d654d290e9b0cfc2",
     "source_id": "15ff39a0d3584557d346acb29d652fe50c9a5a58:problems/inheritance-problems/translocation/chromosome_alterations_visual.py",
@@ -3256,7 +3256,7 @@
     "source_updated": "2026-12-06"
   },
   "genetics/topic09/bbq-chromosome_alterations_visual-which_one-questions.txt": {
-    "output_fingerprint": "e914d55e77c0d339472e7293c07f31baa71f9992bb8353c11d742620390fb185",
+    "output_fingerprint": "8e4db4b95c83b23424b77e17fd51ddebbb523be0e3f398ac969bb59619ad9782",
     "source_commit": "a785dc4953566bb1da35f504e6500167e833543d",
     "source_fingerprint": "63804dc6cfc01dacb55cfe7d3848c672e6ddbe61465c2b17d654d290e9b0cfc2",
     "source_id": "15ff39a0d3584557d346acb29d652fe50c9a5a58:problems/inheritance-problems/translocation/chromosome_alterations_visual.py",
@@ -3264,7 +3264,7 @@
     "source_updated": "2026-12-06"
   },
   "genetics/topic09/bbq-cytogenetic_notation-aneuploidy-5_choices-questions.txt": {
-    "output_fingerprint": "958ebfcc4fc9ea79b612403cf234469f6b38dcc993a6eb42b07ca9bca86c59fb",
+    "output_fingerprint": "17c44b0a2b93dad9b8a5f137c1c7143a850b93c988d3519c1901397260b52303",
     "source_commit": "15fb1b6126d5259c2973217601beb942fc91575a",
     "source_fingerprint": "dbdf6568c3179488c3f983642fe97f8b0f8579cf8449caf97e610ad39ffbe417",
     "source_id": "a3cf91041beb4fb25655558be0799f0bd2cbd2fd:inheritance-problems/cytogenetic_notation-aneuploidy.py",
@@ -3272,7 +3272,7 @@
     "source_updated": "2026-12-06"
   },
   "genetics/topic09/bbq-cytogenetic_notation-band_order-5_choices-questions.txt": {
-    "output_fingerprint": "05eccd08c55adc221445cafdeee9d51868cb8cc69f245115a19b3a2d03ca4b28",
+    "output_fingerprint": "e8c5590375dbbc0b9b0174ecf0fdfb7be309b1034c387b51cd9d386a8fdbb552",
     "source_commit": "15fb1b6126d5259c2973217601beb942fc91575a",
     "source_fingerprint": "f5a4091b7505ca914a0be764c72097c29dffcc3168366be50e50cb838caffbce",
     "source_id": "a63736b8ef007761738cec0a713e7516ce6341f4:inheritance-problems/cytogenetic_notation/cytogenetic_notation-band_order.py",
@@ -3280,7 +3280,7 @@
     "source_updated": "2026-12-06"
   },
   "genetics/topic09/bbq-cytogenetic_notation-disorders-5_choices-questions.txt": {
-    "output_fingerprint": "8988060c7aceff3f4ef8846cdeee083e1ff4a900b1b42114ac93c884b4cf0ceb",
+    "output_fingerprint": "ea7dc45e95c84d6e6b6e5904bc8c752a46cd0b624a8d4b0aa52de859c0e34a9d",
     "source_commit": "15fb1b6126d5259c2973217601beb942fc91575a",
     "source_fingerprint": "6adc375ff5771f1b767bf1449b845f73c7bcaeffa60288dcdcbc850a46563b71",
     "source_id": "a63736b8ef007761738cec0a713e7516ce6341f4:inheritance-problems/cytogenetic_notation/cytogenetic_notation-disorders.py",
@@ -3288,7 +3288,7 @@
     "source_updated": "2026-12-06"
   },
   "genetics/topic09/bbq-cytogenetic_notation-rearrangements-questions.txt": {
-    "output_fingerprint": "c1818319c74847974ad051a043269f04e877d6eddc13bf7a9878993424afa162",
+    "output_fingerprint": "1a3e55730d3497d01e167599270df04882439b556d1f3212ded48c7c1dfecf17",
     "source_commit": "15fb1b6126d5259c2973217601beb942fc91575a",
     "source_fingerprint": "7d5ec2c8cfe93f70ea58fefddf05736fa3d08658426ccf9e6016e726e1ba97f2",
     "source_id": "6d485e4796c512baf5416d0838f71adbe8e833a3:inheritance-problems/cytogenetic_notation-rearrangements.py",
@@ -3296,7 +3296,7 @@
     "source_updated": "2026-12-06"
   },
   "genetics/topic09/bbq-cytogenetic_notation-sub-band_notation-questions.txt": {
-    "output_fingerprint": "de48fe15f238b5e6254631f092ff6404707abf8341f90572a8487d0728ff589c",
+    "output_fingerprint": "011bc5aade56d5b4716726fdef2d90d6e8cc92bcfad76a27c1a4f0e860a98a1a",
     "source_commit": "15fb1b6126d5259c2973217601beb942fc91575a",
     "source_fingerprint": "bbd54e6c8ff7541caa2dd26e1cb4d37c20f7447d5ab987917ca2a7c553b6eaa4",
     "source_id": "450cfb15cfb8ca1f37673129e9182b562d3ff0c9:TEMPLATE.py",
@@ -3304,7 +3304,7 @@
     "source_updated": "2026-12-06"
   },
   "genetics/topic09/bbq-deletion_gene_mapping-random-04_genes-complementation-MC-questions.txt": {
-    "output_fingerprint": "0a398b760d304d654043b66df461eacb21ade355a46596b18d106aea3a1071c3",
+    "output_fingerprint": "a2c7a02eee714f185b6f7465a00afd2204978136c75b8ffa945315a774b135fe",
     "source_commit": null,
     "source_fingerprint": "7387cbc91ad195bf57e44aa954ae66f40d2ccdd9bd4a06b3a7bcb3876533335c",
     "source_id": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
@@ -3312,7 +3312,7 @@
     "source_updated": null
   },
   "genetics/topic09/bbq-deletion_gene_mapping-random-06_genes-complementation-MC-questions.txt": {
-    "output_fingerprint": "647d938641a6824caf2992373c7241357495615849e4b1e0f4c4f4742aee76cf",
+    "output_fingerprint": "14e69142662f344729d71975649814b909e392021e19ae1f7cdb8ada10553331",
     "source_commit": null,
     "source_fingerprint": "7387cbc91ad195bf57e44aa954ae66f40d2ccdd9bd4a06b3a7bcb3876533335c",
     "source_id": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
@@ -3320,7 +3320,7 @@
     "source_updated": null
   },
   "genetics/topic09/bbq-deletion_gene_mapping-random-12_genes-complementation-FIB-questions.txt": {
-    "output_fingerprint": "9d9a462e3ce3c53255fe876fa6d32895f224f8fd0c83883d7515d59413302ef8",
+    "output_fingerprint": "0b6460c8e5c869b30fd592bd03ac999bc6a43ced88388498a51f97331d9475dd",
     "source_commit": null,
     "source_fingerprint": "7387cbc91ad195bf57e44aa954ae66f40d2ccdd9bd4a06b3a7bcb3876533335c",
     "source_id": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
@@ -3328,7 +3328,7 @@
     "source_updated": null
   },
   "genetics/topic09/bbq-deletion_gene_mapping-words-05-06_genes-complementation-FIB-questions.txt": {
-    "output_fingerprint": "88b9f66d4afe278e020cda1d9faec8f0364803ac6e1058cbd60596074aad6012",
+    "output_fingerprint": "ee293b9a3da9bbbdd3c7a0c8bf7d40ef60914230a7486dbd7efc6b5a703cf25f",
     "source_commit": null,
     "source_fingerprint": "7387cbc91ad195bf57e44aa954ae66f40d2ccdd9bd4a06b3a7bcb3876533335c",
     "source_id": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
@@ -3336,7 +3336,7 @@
     "source_updated": null
   },
   "genetics/topic09/bbq-deletion_mutant_random-04_genes-complementation-MC-questions.txt": {
-    "output_fingerprint": "f91c00fe5f8371e4abf92babf6da099d3793f29f1d62d4a8f3e0067cd5132495",
+    "output_fingerprint": "29ab044340ef4739b943915c8790b74d94cfcf476c6b6236360eba48ed233476",
     "source_commit": null,
     "source_fingerprint": "76a3c6a1c9d954da6d2d2dc8a8be4f12b181b9b563f34dbda6c10dde3d5c83cb",
     "source_id": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
@@ -3344,7 +3344,7 @@
     "source_updated": null
   },
   "genetics/topic09/bbq-deletion_mutant_random-06_genes-complementation-MC-questions.txt": {
-    "output_fingerprint": "55ed4ab19c0123dfd2be15d347dc925b45a0bfe7a6136de3e59120889824c8ac",
+    "output_fingerprint": "d8e1e693d4e6db46ef27864ea5b8a497934f8a54ec360143e06a174ab4f46eb4",
     "source_commit": null,
     "source_fingerprint": "76a3c6a1c9d954da6d2d2dc8a8be4f12b181b9b563f34dbda6c10dde3d5c83cb",
     "source_id": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
@@ -3352,7 +3352,7 @@
     "source_updated": null
   },
   "genetics/topic09/bbq-deletion_mutant_random-12_genes-complementation-FIB-questions.txt": {
-    "output_fingerprint": "eff648a8beedb0c0e7e46126a0118f77cb84e3c49260f831fe1564b200a7ecae",
+    "output_fingerprint": "6d6c89e2c447bbd75e419055b6d36a106461e564d719e7c5f98c2f989787ed48",
     "source_commit": null,
     "source_fingerprint": "76a3c6a1c9d954da6d2d2dc8a8be4f12b181b9b563f34dbda6c10dde3d5c83cb",
     "source_id": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
@@ -3360,12 +3360,28 @@
     "source_updated": null
   },
   "genetics/topic09/bbq-deletion_mutant_words-05-06_genes-complementation-FIB-questions.txt": {
-    "output_fingerprint": "cbe6af641b7fc16933650a3254bfef610a8f99bf74b51d17fb334be92ef38640",
+    "output_fingerprint": "9c48cb5278747f3ea4626da707e3e1a0edbc788b09b1d27398e36807d1dbd082",
     "source_commit": null,
     "source_fingerprint": "76a3c6a1c9d954da6d2d2dc8a8be4f12b181b9b563f34dbda6c10dde3d5c83cb",
     "source_id": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
     "source_path": "problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
     "source_updated": null
+  },
+  "genetics/topic09/bbq-inversion_meiosis-para-questions.txt": {
+    "output_fingerprint": "5ed2f897d6032118e1d5a182be35caefc8c47e1777d75866f341180ee8be1dfa",
+    "source_commit": "70d44886c32ae55b45c0742563e3c859646a1f70",
+    "source_fingerprint": "4e59d9e8d08bbcd72a4263e0afbf230c035d425b3326af47f8b514c3065de71b",
+    "source_id": "4476653605a748c72e6ce36c60896a9b363e6e56:problems/inheritance-problems/translocation/inversion_meiosis.py",
+    "source_path": "problems/inheritance-problems/chromosome_visuals/inversion_meiosis.py",
+    "source_updated": "2026-12-06"
+  },
+  "genetics/topic09/bbq-inversion_meiosis-peri-questions.txt": {
+    "output_fingerprint": "a44cafc7e2f3871ead6bb0b8b0f0122b7f7364743989c32d9776d61b61ca3a76",
+    "source_commit": "70d44886c32ae55b45c0742563e3c859646a1f70",
+    "source_fingerprint": "4e59d9e8d08bbcd72a4263e0afbf230c035d425b3326af47f8b514c3065de71b",
+    "source_id": "4476653605a748c72e6ce36c60896a9b363e6e56:problems/inheritance-problems/translocation/inversion_meiosis.py",
+    "source_path": "problems/inheritance-problems/chromosome_visuals/inversion_meiosis.py",
+    "source_updated": "2026-12-06"
   },
   "genetics/topic09/bbq-inversion_meiosis-questions.txt": {
     "output_fingerprint": "6ff758caef0e0480197131c1728e64b515aeee975ae765f98128fe4412aeb4e7",
@@ -3376,7 +3392,7 @@
     "source_updated": "2026-12-06"
   },
   "genetics/topic09/bbq-letter_translocation_color-questions.txt": {
-    "output_fingerprint": "b1e2f6cf813d44166caf8a018c0e4cf2f91513d1e5d452f9927a4040e2a91270",
+    "output_fingerprint": "675ab3ad5345036dad96c41f2c0e135c3542bf03d3eb28c7040bdbd4cbd27f38",
     "source_commit": "70d44886c32ae55b45c0742563e3c859646a1f70",
     "source_fingerprint": "36f85db134ffddb11c14f3162444298b4ef78bc26eee2565eebc9c2a801524dd",
     "source_id": "5a4e22f914f58a8ae11b47aedb08258108da0989:inheritance-problems/letter_translocation_problem_color.py",
@@ -3384,7 +3400,7 @@
     "source_updated": "2026-12-06"
   },
   "genetics/topic09/bbq-letter_translocation_visual-questions.txt": {
-    "output_fingerprint": "6eaf8b3f0c59aa2ea0a7ddaee83549a84332660b2292497197f242747df26af6",
+    "output_fingerprint": "9482d1cec1abf99924288b527afcbe1b63ffc8292856b837ffb897bb5b0cba9c",
     "source_commit": "70d44886c32ae55b45c0742563e3c859646a1f70",
     "source_fingerprint": "06c17e2ca4461502f294b903ad9e53a1d758db244ae5c8fd45c11cf65ea3ea8f",
     "source_id": "1c1408627f873914e8d5a42abd736c2860e1b3aa:problems/inheritance-problems/translocation/letter_translocation_problem_visual.py",
@@ -3392,7 +3408,7 @@
     "source_updated": "2026-12-06"
   },
   "genetics/topic09/bbq-polyploid-gametes-questions.txt": {
-    "output_fingerprint": "94ecd31f300f499840e7dd583e3bbbc3a36d97163efff80bf9e6d32c07ab597d",
+    "output_fingerprint": "462ad94d93d8f7a866e7a4961337f3ad288d86c1a46d4d6690bced2d798cab7a",
     "source_commit": "63e2c8bb39634be0adb3b85d166f97d88d5c4b2e",
     "source_fingerprint": "3342bdd8bdda4b3e9c646423e44db29c5e087b7a2576a2c14d744ea70770dacc",
     "source_id": "d40f13f4434ba5784f819bf1406e3410321f35c3:inheritance-problems/polyploid-gametes.py",
@@ -3400,7 +3416,7 @@
     "source_updated": "2026-01-10"
   },
   "genetics/topic09/bbq-polyploid-monoploid_v_haploid-questions.txt": {
-    "output_fingerprint": "8306d31356bb406a3b24904a2dbd66ac618193d9500c89ad359189bc8fc03633",
+    "output_fingerprint": "3a5fc2a7fc02c58dc480c2ce277619730381da9e995974060d6ea0b101a36993",
     "source_commit": "6c513cc834dd2a352c94bde086e1a6389e2aaf58",
     "source_fingerprint": "2ca5b422895ed891ddff33ef67f9fde9856066c71f0df5ccfcd54762b0f3dd01",
     "source_id": "f02ddfe4fad3affb9d2982ab25a97341080a5777:polyploid.py",
@@ -3408,7 +3424,7 @@
     "source_updated": "2026-12-06"
   },
   "genetics/topic09/bbq-robertsonian_gametes-questions.txt": {
-    "output_fingerprint": "c0dcf4bdc7d82472a4f9947dd29eae506a1ead8037302dd311f6091cb383bf1f",
+    "output_fingerprint": "bb61adca8896c244b96b2b0caf98736cab52c1ac16296af414d583f46c9e3cf6",
     "source_commit": "70d44886c32ae55b45c0742563e3c859646a1f70",
     "source_fingerprint": "385a0466407a6b28da557576878f8ee90c16244d832631fb2fe9bcd28cbd9bd6",
     "source_id": "f02ddfe4fad3affb9d2982ab25a97341080a5777:robertsonian.py",
@@ -3416,7 +3432,7 @@
     "source_updated": "2026-12-06"
   },
   "genetics/topic09/bbq-translocation_meiosis_gametes-questions.txt": {
-    "output_fingerprint": "cdc428b5595ab670434adc6cc541a2c43816818485f9b5a01e91f284b45c9230",
+    "output_fingerprint": "4ff227dd80784dba3643eeff04d5b82eceac542c9a9a67ea6975ee741b5a5ea5",
     "source_commit": "a785dc4953566bb1da35f504e6500167e833543d",
     "source_fingerprint": "b2d5a113d4b739607481044790fb14f37be9001dfd1c9ecf5fa3d71ab174a501",
     "source_id": "f02ddfe4fad3affb9d2982ab25a97341080a5777:translocation_meiosis.py",

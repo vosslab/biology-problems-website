@@ -20,10 +20,17 @@
     },
     {
       "date": "2026-12-06",
-      "name": "Gene Order from Deletion Maps and Complementation Tests (5-6 Genes, With Word Hint)",
+      "name": "Intact Gamete Chromosomes after Crossing Over in a Paracentric Inversion",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#deletion_mutant_words-05-06_genes-complementation-FIB-button-container"
+      "url": "genetics/topic09/#inversion_meiosis-para-button-container"
+    },
+    {
+      "date": "2026-12-06",
+      "name": "Gene Order from Deletion Maps and Complementation Tests (6 Genes)",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#deletion_gene_mapping-random-06_genes-complementation-MC-button-container"
     },
     {
       "date": "2026-12-06",
@@ -3422,56 +3429,67 @@
       "added": "2026-12-06",
       "created": "2026-12-06",
       "family": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
-      "id": "genetics/topic09/bbq-deletion_mutant_random-04_genes-complementation-MC-questions.txt",
+      "id": "genetics/topic09/bbq-deletion_gene_mapping-random-04_genes-complementation-MC-questions.txt",
       "name": "Gene Order from Deletion Maps and Complementation Tests (4 Genes)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
       "updated": null,
-      "url": "genetics/topic09/#deletion_mutant_random-04_genes-complementation-MC-button-container"
+      "url": "genetics/topic09/#deletion_gene_mapping-random-04_genes-complementation-MC-button-container"
     },
     {
       "added": "2026-12-06",
       "created": "2026-12-06",
       "family": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
-      "id": "genetics/topic09/bbq-deletion_mutant_random-06_genes-complementation-MC-questions.txt",
-      "name": "Gene Order from Deletion Maps and Complementation Tables (6 Genes, MC)</title>",
+      "id": "genetics/topic09/bbq-deletion_gene_mapping-random-06_genes-complementation-MC-questions.txt",
+      "name": "Gene Order from Deletion Maps and Complementation Tests (6 Genes)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
       "updated": null,
-      "url": "genetics/topic09/#deletion_mutant_random-06_genes-complementation-MC-button-container"
+      "url": "genetics/topic09/#deletion_gene_mapping-random-06_genes-complementation-MC-button-container"
     },
     {
       "added": "2026-12-06",
       "created": "2026-12-06",
       "family": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
-      "id": "genetics/topic09/bbq-deletion_mutant_random-12_genes-complementation-FIB-questions.txt",
+      "id": "genetics/topic09/bbq-deletion_gene_mapping-random-12_genes-complementation-FIB-questions.txt",
       "name": "Gene Order from Deletion Maps and Complementation Tests (12 Genes)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
       "updated": null,
-      "url": "genetics/topic09/#deletion_mutant_random-12_genes-complementation-FIB-button-container"
+      "url": "genetics/topic09/#deletion_gene_mapping-random-12_genes-complementation-FIB-button-container"
     },
     {
       "added": "2026-12-06",
       "created": "2026-12-06",
       "family": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
-      "id": "genetics/topic09/bbq-deletion_mutant_words-05-06_genes-complementation-FIB-questions.txt",
-      "name": "Gene Order from Deletion Maps and Complementation Tests (5-6 Genes, With Word Hint)",
+      "id": "genetics/topic09/bbq-deletion_gene_mapping-words-05-06_genes-complementation-FIB-questions.txt",
+      "name": "Gene Order from Deletion Maps and Complementation Tests (5-6 Genes, English Word Answers, With Hint)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
       "updated": null,
-      "url": "genetics/topic09/#deletion_mutant_words-05-06_genes-complementation-FIB-button-container"
+      "url": "genetics/topic09/#deletion_gene_mapping-words-05-06_genes-complementation-FIB-button-container"
     },
     {
-      "added": null,
+      "added": "2026-12-06",
       "created": "2026-12-06",
       "family": "4476653605a748c72e6ce36c60896a9b363e6e56:problems/inheritance-problems/translocation/inversion_meiosis.py",
-      "id": "genetics/topic09/bbq-inversion_meiosis-questions.txt",
-      "name": "Gametes and Crossover Products from Chromosomal Inversions",
+      "id": "genetics/topic09/bbq-inversion_meiosis-para-questions.txt",
+      "name": "Intact Gamete Chromosomes after Crossing Over in a Paracentric Inversion",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
       "updated": "2026-12-06",
-      "url": "genetics/topic09/#inversion_meiosis-button-container"
+      "url": "genetics/topic09/#inversion_meiosis-para-button-container"
+    },
+    {
+      "added": "2026-12-06",
+      "created": "2026-12-06",
+      "family": "4476653605a748c72e6ce36c60896a9b363e6e56:problems/inheritance-problems/translocation/inversion_meiosis.py",
+      "id": "genetics/topic09/bbq-inversion_meiosis-peri-questions.txt",
+      "name": "Crossover Products and Intact Gamete Chromosomes in Pericentric Inversions",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "updated": "2026-12-06",
+      "url": "genetics/topic09/#inversion_meiosis-peri-button-container"
     },
     {
       "added": null,
@@ -6192,7 +6210,7 @@
     {
       "icon": "\ud83e\udeb0",
       "key": "genetics",
-      "sets": 160,
+      "sets": 161,
       "title": "Genetics",
       "topics": 11,
       "url": "genetics/"
@@ -6239,7 +6257,7 @@
     }
   ],
   "totals": {
-    "sets": 530,
+    "sets": 531,
     "subjects": 7,
     "topics": 57
   },

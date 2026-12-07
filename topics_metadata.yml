@@ -336,6 +336,8 @@ genetics:
           title: Cytogenetic Notation
         - id: deletion-mapping
           title: Deletion Mapping
+        - id: inversions
+          title: Chromosomal Inversions
         - id: translocations
           title: Chromosomal Translocations
         - id: polyploidy

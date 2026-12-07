@@ -13,13 +13,13 @@ Rubric versions: {}.
 
 ## Overall
 
-Classified: 456; unavailable: 4.
+Classified: 455; unavailable: 5.
 
 | Cognitive process | Factual | Conceptual | Procedural | Metacognitive |
 | --- | --- | --- | --- | --- |
 | Remember | 113 (24.8%) | 63 (13.8%) | 3 (0.7%) | 0 (0.0%) |
 | Understand | 8 (1.8%) | 57 (12.5%) | 1 (0.2%) | 0 (0.0%) |
-| Apply | 5 (1.1%) | 42 (9.2%) | 128 (28.1%) | 0 (0.0%) |
+| Apply | 5 (1.1%) | 41 (9.0%) | 128 (28.1%) | 0 (0.0%) |
 | Analyze | 0 (0.0%) | 11 (2.4%) | 21 (4.6%) | 0 (0.0%) |
 | Evaluate | 0 (0.0%) | 1 (0.2%) | 3 (0.7%) | 0 (0.0%) |
 | Create | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
@@ -91,14 +91,14 @@ Classified: 33; unavailable: 0.
 
 ## Question type: MA
 
-Classified: 26; unavailable: 0.
+Classified: 25; unavailable: 1.
 
 | Cognitive process | Factual | Conceptual | Procedural | Metacognitive |
 | --- | --- | --- | --- | --- |
 | Remember | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
-| Understand | 0 (0.0%) | 3 (11.5%) | 0 (0.0%) | 0 (0.0%) |
-| Apply | 0 (0.0%) | 10 (38.5%) | 11 (42.3%) | 0 (0.0%) |
-| Analyze | 0 (0.0%) | 1 (3.8%) | 1 (3.8%) | 0 (0.0%) |
+| Understand | 0 (0.0%) | 3 (12.0%) | 0 (0.0%) | 0 (0.0%) |
+| Apply | 0 (0.0%) | 9 (36.0%) | 11 (44.0%) | 0 (0.0%) |
+| Analyze | 0 (0.0%) | 1 (4.0%) | 1 (4.0%) | 0 (0.0%) |
 | Evaluate | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
 | Create | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
 
@@ -156,14 +156,14 @@ Classified: 4; unavailable: 0.
 
 ## Subject: Genetics
 
-Classified: 156; unavailable: 4.
+Classified: 155; unavailable: 5.
 
 | Cognitive process | Factual | Conceptual | Procedural | Metacognitive |
 | --- | --- | --- | --- | --- |
-| Remember | 23 (14.7%) | 8 (5.1%) | 1 (0.6%) | 0 (0.0%) |
-| Understand | 3 (1.9%) | 20 (12.8%) | 0 (0.0%) | 0 (0.0%) |
-| Apply | 2 (1.3%) | 21 (13.5%) | 55 (35.3%) | 0 (0.0%) |
-| Analyze | 0 (0.0%) | 4 (2.6%) | 17 (10.9%) | 0 (0.0%) |
+| Remember | 23 (14.8%) | 8 (5.2%) | 1 (0.6%) | 0 (0.0%) |
+| Understand | 3 (1.9%) | 20 (12.9%) | 0 (0.0%) | 0 (0.0%) |
+| Apply | 2 (1.3%) | 20 (12.9%) | 55 (35.5%) | 0 (0.0%) |
+| Analyze | 0 (0.0%) | 4 (2.6%) | 17 (11.0%) | 0 (0.0%) |
 | Evaluate | 0 (0.0%) | 0 (0.0%) | 2 (1.3%) | 0 (0.0%) |
 | Create | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
 
@@ -256,7 +256,7 @@ Examples are filenames, not additional counts or reference labels.
 - Understand / Conceptual (57): `bbq-MATCH-biotech_vs_improved-questions.txt`, `bbq-MATCH-bond_types-questions.txt`
 - Understand / Procedural (1): `bbq-MATCH-selecting_statistical_tests-questions.txt`
 - Apply / Factual (5): `bbq-blood_type_agglutination_test-questions.txt`, `bbq-cytogenetic_notation-band_order-5_choices-questions.txt`
-- Apply / Conceptual (42): `bbq-MATCH-monohybrid_cross_genotype-questions.txt`, `bbq-WOMC-monohybrid_cross_genotype-questions.txt`
+- Apply / Conceptual (41): `bbq-MATCH-monohybrid_cross_genotype-questions.txt`, `bbq-WOMC-monohybrid_cross_genotype-questions.txt`
 - Apply / Procedural (128): `bbq-D_to_L_Fischer_configuration-MC-with_hint-5_choices-questions.txt`, `bbq-D_to_L_Haworth_configuration-MC-with_hint-5_choices-questions.txt`
 - Analyze / Conceptual (11): `bbq-ORDER-glycolysis-11_items-questions.txt`, `bbq-SEQUENCEMC-glycolysis-11_items-questions.txt`
 - Analyze / Procedural (21): `bbq-ORDER-animal_cloning-4_items-questions.txt`, `bbq-ORDER-microbial_16s_survey-6_items-questions.txt`
@@ -266,6 +266,7 @@ Examples are filenames, not additional counts or reference labels.
 ## Unavailable classifications
 
 - `bbq-cytogenetic_notation-sub-band_notation-questions.txt`
+- `bbq-inversion_meiosis-questions.txt`
 - `bbq-tetrad_unordered_4_gene-distances_plus-questions.txt`
 - `bbq-two_gene_dominance_probability-questions.txt`
 - `bbq-two_gene_selected_offspring_bonus-questions.txt`

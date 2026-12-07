@@ -15,8 +15,9 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 <li><a href="#chapter-section-chromosome-structure"><span>9.1</span> Chromosome Structure and Alterations</a></li>
 <li><a href="#chapter-section-cytogenetic-notation"><span>9.2</span> Cytogenetic Notation</a></li>
 <li><a href="#chapter-section-deletion-mapping"><span>9.3</span> Deletion Mapping</a></li>
-<li><a href="#chapter-section-translocations"><span>9.4</span> Chromosomal Translocations</a></li>
-<li><a href="#chapter-section-polyploidy"><span>9.5</span> Polyploidy</a></li>
+<li><a href="#chapter-section-inversions"><span>9.4</span> Chromosomal Inversions</a></li>
+<li><a href="#chapter-section-translocations"><span>9.5</span> Chromosomal Translocations</a></li>
+<li><a href="#chapter-section-polyploidy"><span>9.6</span> Polyploidy</a></li>
 </ol>
 </nav>
 
@@ -25,7 +26,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 ## 9.1 Chromosome Structure and Alterations {#chapter-section-chromosome-structure tabindex=-1}
 
 <details class="topic-section-banks" markdown="1" open>
-<summary aria-label="9.1 Chromosome Structure and Alterations, 8 problem sets">8 problem sets</summary>
+<summary aria-label="9.1 Chromosome Structure and Alterations, 7 problem sets">7 problem sets</summary>
 
 <section class="problem-set" markdown="1" aria-labelledby="chromosome-structure-alterations-from-descriptions">
 
@@ -199,30 +200,6 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 </section>
 
-<section class="problem-set" markdown="1" aria-labelledby="gametes-and-crossover-products-from-chromosomal-inversions">
-
-### 9.1.8 Gametes and Crossover Products from Chromosomal Inversions {#gametes-and-crossover-products-from-chromosomal-inversions}
-
-<div id="inversion_meiosis-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-inversion_meiosis-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-inversion_meiosis-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-inversion_meiosis.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-inversion_meiosis-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-inversion_meiosis.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-inversion_meiosis-questions.txt" data-format="human_readable" data-filename="human_readable-inversion_meiosis.html" aria-label="Generate Human-Readable">Human-Readable</button>
-<span class="qpm-package-status" role="status" aria-live="polite"></span>
-<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
-</div>
-
-<div class="qpm-selftest" data-bbq="bbq-inversion_meiosis-questions.txt">
-<div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-ma" title="Multiple Answer">MA</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Conceptual" title="Knowledge of categories, principles, theories, models, and how they relate.">Conceptual <span class="bloom-level">&#10113;</span></span></span>
-</div>
-  <div class="selftest-reroll-content"></div>
-</div>
-
-
-</section>
-
 </details>
 
 </section>
@@ -368,16 +345,16 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 ### 9.3.1 Gene Order from Deletion Maps and Complementation Tests (4 Genes) {#gene-order-from-deletion-maps-and-complementation-tests-4-genes}
 
-<div id="deletion_mutant_random-04_genes-complementation-MC-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-deletion_mutant_random-04_genes-complementation-MC-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-deletion_mutant_random-04_genes-complementation-MC-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-deletion_mutant_random-04_genes-complementation-MC.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-deletion_mutant_random-04_genes-complementation-MC-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-deletion_mutant_random-04_genes-complementation-MC.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-deletion_mutant_random-04_genes-complementation-MC-questions.txt" data-format="human_readable" data-filename="human_readable-deletion_mutant_random-04_genes-complementation-MC.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<div id="deletion_gene_mapping-random-04_genes-complementation-MC-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-deletion_gene_mapping-random-04_genes-complementation-MC-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-deletion_gene_mapping-random-04_genes-complementation-MC-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-deletion_gene_mapping-random-04_genes-complementation-MC.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-deletion_gene_mapping-random-04_genes-complementation-MC-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-deletion_gene_mapping-random-04_genes-complementation-MC.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-deletion_gene_mapping-random-04_genes-complementation-MC-questions.txt" data-format="human_readable" data-filename="human_readable-deletion_gene_mapping-random-04_genes-complementation-MC.html" aria-label="Generate Human-Readable">Human-Readable</button>
 <span class="qpm-package-status" role="status" aria-live="polite"></span>
 <progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
 </div>
 
-<div class="qpm-selftest" data-bbq="bbq-deletion_mutant_random-04_genes-complementation-MC-questions.txt">
+<div class="qpm-selftest" data-bbq="bbq-deletion_gene_mapping-random-04_genes-complementation-MC-questions.txt">
 <div class="selftest-question-header selftest-question-placeholder">
 <span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
 </div>
@@ -387,20 +364,20 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 </section>
 
-<section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-maps-and-complementation-tables-6-genes-mctitle">
+<section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-maps-and-complementation-tests-6-genes">
 
-### 9.3.2 Gene Order from Deletion Maps and Complementation Tables (6 Genes, MC)&lt;/title&gt; {#gene-order-from-deletion-maps-and-complementation-tables-6-genes-mctitle}
+### 9.3.2 Gene Order from Deletion Maps and Complementation Tests (6 Genes) {#gene-order-from-deletion-maps-and-complementation-tests-6-genes}
 
-<div id="deletion_mutant_random-06_genes-complementation-MC-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-deletion_mutant_random-06_genes-complementation-MC-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-deletion_mutant_random-06_genes-complementation-MC-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-deletion_mutant_random-06_genes-complementation-MC.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-deletion_mutant_random-06_genes-complementation-MC-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-deletion_mutant_random-06_genes-complementation-MC.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-deletion_mutant_random-06_genes-complementation-MC-questions.txt" data-format="human_readable" data-filename="human_readable-deletion_mutant_random-06_genes-complementation-MC.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<div id="deletion_gene_mapping-random-06_genes-complementation-MC-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-deletion_gene_mapping-random-06_genes-complementation-MC-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-deletion_gene_mapping-random-06_genes-complementation-MC-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-deletion_gene_mapping-random-06_genes-complementation-MC.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-deletion_gene_mapping-random-06_genes-complementation-MC-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-deletion_gene_mapping-random-06_genes-complementation-MC.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-deletion_gene_mapping-random-06_genes-complementation-MC-questions.txt" data-format="human_readable" data-filename="human_readable-deletion_gene_mapping-random-06_genes-complementation-MC.html" aria-label="Generate Human-Readable">Human-Readable</button>
 <span class="qpm-package-status" role="status" aria-live="polite"></span>
 <progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
 </div>
 
-<div class="qpm-selftest" data-bbq="bbq-deletion_mutant_random-06_genes-complementation-MC-questions.txt">
+<div class="qpm-selftest" data-bbq="bbq-deletion_gene_mapping-random-06_genes-complementation-MC-questions.txt">
 <div class="selftest-question-header selftest-question-placeholder">
 <span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
 </div>
@@ -414,16 +391,16 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 ### 9.3.3 Gene Order from Deletion Maps and Complementation Tests (12 Genes) {#gene-order-from-deletion-maps-and-complementation-tests-12-genes}
 
-<div id="deletion_mutant_random-12_genes-complementation-FIB-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-deletion_mutant_random-12_genes-complementation-FIB-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-deletion_mutant_random-12_genes-complementation-FIB-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-deletion_mutant_random-12_genes-complementation-FIB.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-deletion_mutant_random-12_genes-complementation-FIB-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-deletion_mutant_random-12_genes-complementation-FIB.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-deletion_mutant_random-12_genes-complementation-FIB-questions.txt" data-format="human_readable" data-filename="human_readable-deletion_mutant_random-12_genes-complementation-FIB.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<div id="deletion_gene_mapping-random-12_genes-complementation-FIB-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-deletion_gene_mapping-random-12_genes-complementation-FIB-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-deletion_gene_mapping-random-12_genes-complementation-FIB-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-deletion_gene_mapping-random-12_genes-complementation-FIB.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-deletion_gene_mapping-random-12_genes-complementation-FIB-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-deletion_gene_mapping-random-12_genes-complementation-FIB.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-deletion_gene_mapping-random-12_genes-complementation-FIB-questions.txt" data-format="human_readable" data-filename="human_readable-deletion_gene_mapping-random-12_genes-complementation-FIB.html" aria-label="Generate Human-Readable">Human-Readable</button>
 <span class="qpm-package-status" role="status" aria-live="polite"></span>
 <progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
 </div>
 
-<div class="qpm-selftest" data-bbq="bbq-deletion_mutant_random-12_genes-complementation-FIB-questions.txt">
+<div class="qpm-selftest" data-bbq="bbq-deletion_gene_mapping-random-12_genes-complementation-FIB-questions.txt">
 <div class="selftest-question-header selftest-question-placeholder">
 <span class="question-type-badges"><abbr class="question-type question-type-fib" title="Fill in the Blank">FiB</abbr></span>
 </div>
@@ -433,20 +410,20 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 </section>
 
-<section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-maps-and-complementation-tests-5-6-genes-with-word-hint">
+<section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-maps-and-complementation-tests-5-6-genes-english-word-answers-with-hint">
 
-### 9.3.4 Gene Order from Deletion Maps and Complementation Tests (5-6 Genes, With Word Hint) {#gene-order-from-deletion-maps-and-complementation-tests-5-6-genes-with-word-hint}
+### 9.3.4 Gene Order from Deletion Maps and Complementation Tests (5-6 Genes, English Word Answers, With Hint) {#gene-order-from-deletion-maps-and-complementation-tests-5-6-genes-english-word-answers-with-hint}
 
-<div id="deletion_mutant_words-05-06_genes-complementation-FIB-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-deletion_mutant_words-05-06_genes-complementation-FIB-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-deletion_mutant_words-05-06_genes-complementation-FIB-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-deletion_mutant_words-05-06_genes-complementation-FIB.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-deletion_mutant_words-05-06_genes-complementation-FIB-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-deletion_mutant_words-05-06_genes-complementation-FIB.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-deletion_mutant_words-05-06_genes-complementation-FIB-questions.txt" data-format="human_readable" data-filename="human_readable-deletion_mutant_words-05-06_genes-complementation-FIB.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<div id="deletion_gene_mapping-words-05-06_genes-complementation-FIB-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-deletion_gene_mapping-words-05-06_genes-complementation-FIB-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-deletion_gene_mapping-words-05-06_genes-complementation-FIB-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-deletion_gene_mapping-words-05-06_genes-complementation-FIB.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-deletion_gene_mapping-words-05-06_genes-complementation-FIB-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-deletion_gene_mapping-words-05-06_genes-complementation-FIB.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-deletion_gene_mapping-words-05-06_genes-complementation-FIB-questions.txt" data-format="human_readable" data-filename="human_readable-deletion_gene_mapping-words-05-06_genes-complementation-FIB.html" aria-label="Generate Human-Readable">Human-Readable</button>
 <span class="qpm-package-status" role="status" aria-live="polite"></span>
 <progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
 </div>
 
-<div class="qpm-selftest" data-bbq="bbq-deletion_mutant_words-05-06_genes-complementation-FIB-questions.txt">
+<div class="qpm-selftest" data-bbq="bbq-deletion_gene_mapping-words-05-06_genes-complementation-FIB-questions.txt">
 <div class="selftest-question-header selftest-question-placeholder">
 <span class="question-type-badges"><abbr class="question-type question-type-fib" title="Fill in the Blank">FiB</abbr></span>
 </div>
@@ -462,14 +439,71 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="topic-section" markdown="1">
 
-## 9.4 Chromosomal Translocations {#chapter-section-translocations tabindex=-1}
+## 9.4 Chromosomal Inversions {#chapter-section-inversions tabindex=-1}
 
 <details class="topic-section-banks" markdown="1" open>
-<summary aria-label="9.4 Chromosomal Translocations, 4 problem sets">4 problem sets</summary>
+<summary aria-label="9.4 Chromosomal Inversions, 2 problem sets">2 problem sets</summary>
+
+<section class="problem-set" markdown="1" aria-labelledby="intact-gamete-chromosomes-after-crossing-over-in-a-paracentric-inversion">
+
+### 9.4.1 Intact Gamete Chromosomes after Crossing Over in a Paracentric Inversion {#intact-gamete-chromosomes-after-crossing-over-in-a-paracentric-inversion}
+
+<div id="inversion_meiosis-para-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-inversion_meiosis-para-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-inversion_meiosis-para-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-inversion_meiosis-para.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-inversion_meiosis-para-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-inversion_meiosis-para.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-inversion_meiosis-para-questions.txt" data-format="human_readable" data-filename="human_readable-inversion_meiosis-para.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-inversion_meiosis-para-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-ma" title="Multiple Answer">MA</abbr></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
+<section class="problem-set" markdown="1" aria-labelledby="crossover-products-and-intact-gamete-chromosomes-in-pericentric-inversions">
+
+### 9.4.2 Crossover Products and Intact Gamete Chromosomes in Pericentric Inversions {#crossover-products-and-intact-gamete-chromosomes-in-pericentric-inversions}
+
+<div id="inversion_meiosis-peri-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-inversion_meiosis-peri-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-inversion_meiosis-peri-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-inversion_meiosis-peri.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-inversion_meiosis-peri-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-inversion_meiosis-peri.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-inversion_meiosis-peri-questions.txt" data-format="human_readable" data-filename="human_readable-inversion_meiosis-peri.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-inversion_meiosis-peri-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-ma" title="Multiple Answer">MA</abbr></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
+</details>
+
+</section>
+
+<section class="topic-section" markdown="1">
+
+## 9.5 Chromosomal Translocations {#chapter-section-translocations tabindex=-1}
+
+<details class="topic-section-banks" markdown="1" open>
+<summary aria-label="9.5 Chromosomal Translocations, 4 problem sets">4 problem sets</summary>
 
 <section class="problem-set" markdown="1" aria-labelledby="chromosomal-translocation-outcomes-text">
 
-### 9.4.1 Chromosomal Translocation Outcomes (Text) {#chromosomal-translocation-outcomes-text}
+### 9.5.1 Chromosomal Translocation Outcomes (Text) {#chromosomal-translocation-outcomes-text}
 
 <div id="letter_translocation_color-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-letter_translocation_color-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -493,7 +527,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="problem-set" markdown="1" aria-labelledby="chromosomal-translocation-outcomes-chromosome-diagrams">
 
-### 9.4.2 Chromosomal Translocation Outcomes (Chromosome Diagrams) {#chromosomal-translocation-outcomes-chromosome-diagrams}
+### 9.5.2 Chromosomal Translocation Outcomes (Chromosome Diagrams) {#chromosomal-translocation-outcomes-chromosome-diagrams}
 
 <div id="letter_translocation_visual-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-letter_translocation_visual-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -517,7 +551,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="problem-set" markdown="1" aria-labelledby="gametes-from-robertsonian-translocation">
 
-### 9.4.3 Gametes from Robertsonian Translocation {#gametes-from-robertsonian-translocation}
+### 9.5.3 Gametes from Robertsonian Translocation {#gametes-from-robertsonian-translocation}
 
 <div id="robertsonian_gametes-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-robertsonian_gametes-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -541,7 +575,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="problem-set" markdown="1" aria-labelledby="gametes-from-balanced-translocation-segregation">
 
-### 9.4.4 Gametes from Balanced Translocation Segregation {#gametes-from-balanced-translocation-segregation}
+### 9.5.4 Gametes from Balanced Translocation Segregation {#gametes-from-balanced-translocation-segregation}
 
 <div id="translocation_meiosis_gametes-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-translocation_meiosis_gametes-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -569,14 +603,14 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="topic-section" markdown="1">
 
-## 9.5 Polyploidy {#chapter-section-polyploidy tabindex=-1}
+## 9.6 Polyploidy {#chapter-section-polyploidy tabindex=-1}
 
 <details class="topic-section-banks" markdown="1" open>
-<summary aria-label="9.5 Polyploidy, 2 problem sets">2 problem sets</summary>
+<summary aria-label="9.6 Polyploidy, 2 problem sets">2 problem sets</summary>
 
 <section class="problem-set" markdown="1" aria-labelledby="gamete-chromosome-numbers-in-polyploids">
 
-### 9.5.1 Gamete Chromosome Numbers in Polyploids {#gamete-chromosome-numbers-in-polyploids}
+### 9.6.1 Gamete Chromosome Numbers in Polyploids {#gamete-chromosome-numbers-in-polyploids}
 
 <div id="polyploid-gametes-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-polyploid-gametes-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -600,7 +634,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="problem-set" markdown="1" aria-labelledby="monoploid-and-haploid-numbers-from-chromosome-counts">
 
-### 9.5.2 Monoploid and Haploid Numbers from Chromosome Counts {#monoploid-and-haploid-numbers-from-chromosome-counts}
+### 9.6.2 Monoploid and Haploid Numbers from Chromosome Counts {#monoploid-and-haploid-numbers-from-chromosome-counts}
 
 <div id="polyploid-monoploid_v_haploid-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-polyploid-monoploid_v_haploid-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>

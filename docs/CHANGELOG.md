@@ -23,7 +23,7 @@
 
 - Reject `output` and `output_file` columns in task CSVs. Use the generator's
   filename for each bank, including the four deletion-mapping variants.
-- Use normal output discovery for all four deletion-mapping banks, with no separate filename query.
+- Build the four deletion-mapping banks under the filenames produced by the standard BPQ helper.
 - Update the Chromosomal Disorders task registry for the consolidated BPQ
   chromosome-visualization generators and refresh generated source provenance.
 - Remove the horse coat inheritance bank and its site references pending revision.
@@ -32,7 +32,7 @@
   Match the output filenames to the title and Bloom metadata.
 - Replace the paired deletion-mapping launchers with `deletion_gene_mapping.py`.
   Its default random-letter mode serves Easy, Rigorous, and Bonus, while `--words`
-  serves the Medium dictionary-word bank. Preserve all four published filenames.
+  serves the Medium dictionary-word bank.
 
 ## 2026-11-18
 

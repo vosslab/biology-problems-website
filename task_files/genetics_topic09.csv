@@ -13,7 +13,8 @@ genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/chromosome_alterations_visual.py,--matching,,,chromosome-structure
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/chromosome_alterations_visual.py,--mc,,,chromosome-structure
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/chromosome_alterations_visual.py,--mc --flip,,,chromosome-structure
-genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/inversion_meiosis.py,,,,chromosome-structure
+genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/inversion_meiosis.py,--para-only,,,inversions
+genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/inversion_meiosis.py,--peri-only,,,inversions
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/robertsonian_gametes.py,,,,translocations
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/translocation_meiosis_gametes.py,,,,translocations
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/polyploid/polyploid-gametes.py,,,,polyploidy

@@ -337,7 +337,7 @@ bbq-hla_genotype-2_markers-black-questions.txt,Genetics,MC,Apply,Conceptual
 bbq-hla_genotype-3_markers-color-questions.txt,Genetics,MC,Apply,Conceptual
 bbq-hypothesis_statement_errors-hypotheses_partner-questions.txt,Biostatistics,MC,Evaluate,Conceptual
 bbq-inverse_pcr_design-len_15-questions.txt,Laboratory; Molecular Biology,MC,Apply,Procedural
-bbq-inversion_meiosis-questions.txt,Genetics,MA,Apply,Conceptual
+bbq-inversion_meiosis-questions.txt,Genetics,MA,,
 bbq-ionic_bond_amino_acids-questions.txt,Biochemistry,MC,Understand,Conceptual
 bbq-isoelectric_one_protein-questions.txt,Biochemistry; Biotechnology,MC,Apply,Conceptual
 bbq-isoelectric_two_proteins-questions.txt,Biochemistry,MC,Apply,Conceptual
