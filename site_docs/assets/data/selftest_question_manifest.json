@@ -2781,14 +2781,14 @@
     },
     {
       "pagePath": "genetics/topic09/index.md",
-      "questionId": "bbq-letter_translocation_problem_color-questions.txt",
+      "questionId": "bbq-letter_translocation_color-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic09",
       "topicTitle": "Chromosomal Disorders"
     },
     {
       "pagePath": "genetics/topic09/index.md",
-      "questionId": "bbq-letter_translocation_problem_visual-questions.txt",
+      "questionId": "bbq-letter_translocation_visual-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic09",
       "topicTitle": "Chromosomal Disorders"
@@ -2809,14 +2809,14 @@
     },
     {
       "pagePath": "genetics/topic09/index.md",
-      "questionId": "bbq-robertsonian-questions.txt",
+      "questionId": "bbq-robertsonian_gametes-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic09",
       "topicTitle": "Chromosomal Disorders"
     },
     {
       "pagePath": "genetics/topic09/index.md",
-      "questionId": "bbq-translocation_meiosis_table-questions.txt",
+      "questionId": "bbq-translocation_meiosis_gametes-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic09",
       "topicTitle": "Chromosomal Disorders"

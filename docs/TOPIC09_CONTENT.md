@@ -20,8 +20,8 @@ Titles use the shared base `Gene Order from Deletion Mutants`, with tier, gene c
 evidence, and response format in parentheses. `Deletion Table` means the plus/minus experimental
 results, whose legend explains complementation.
 
-The website uses `deletion_mutant_random.py` and `deletion_mutant_words.py` with their
-default complementation evidence. Easy and Rigorous use their difficulty presets, and
+The website uses `deletion_gene_mapping.py` with its default random letters. `--words`
+selects dictionary words for Medium. Easy and Rigorous use their difficulty presets, and
 Bonus specifies 12 genes. Gene counts above six use random letters so dictionary
 availability does not constrain the puzzle.
 Larger maps scroll within their own panels on narrow screens, preserving readable gene labels.

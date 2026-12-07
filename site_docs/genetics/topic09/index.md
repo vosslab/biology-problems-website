@@ -451,16 +451,16 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 ### 9.4.1 Chromosomal Translocation Outcomes (Text) {#chromosomal-translocation-outcomes-text}
 
-<div id="letter_translocation_problem_color-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-letter_translocation_problem_color-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-letter_translocation_problem_color-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-letter_translocation_problem_color.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-letter_translocation_problem_color-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-letter_translocation_problem_color.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-letter_translocation_problem_color-questions.txt" data-format="human_readable" data-filename="human_readable-letter_translocation_problem_color.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<div id="letter_translocation_color-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-letter_translocation_color-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-letter_translocation_color-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-letter_translocation_color.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-letter_translocation_color-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-letter_translocation_color.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-letter_translocation_color-questions.txt" data-format="human_readable" data-filename="human_readable-letter_translocation_color.html" aria-label="Generate Human-Readable">Human-Readable</button>
 <span class="qpm-package-status" role="status" aria-live="polite"></span>
 <progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
 </div>
 
-<div class="qpm-selftest" data-bbq="bbq-letter_translocation_problem_color-questions.txt">
+<div class="qpm-selftest" data-bbq="bbq-letter_translocation_color-questions.txt">
 <div class="selftest-question-header selftest-question-placeholder">
 <span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
 <span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Conceptual" title="Knowledge of categories, principles, theories, models, and how they relate.">Conceptual <span class="bloom-level">&#10113;</span></span></span>
@@ -475,16 +475,16 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 ### 9.4.2 Chromosomal Translocation Outcomes (Chromosome Diagrams) {#chromosomal-translocation-outcomes-chromosome-diagrams}
 
-<div id="letter_translocation_problem_visual-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-letter_translocation_problem_visual-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-letter_translocation_problem_visual-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-letter_translocation_problem_visual.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-letter_translocation_problem_visual-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-letter_translocation_problem_visual.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-letter_translocation_problem_visual-questions.txt" data-format="human_readable" data-filename="human_readable-letter_translocation_problem_visual.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<div id="letter_translocation_visual-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-letter_translocation_visual-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-letter_translocation_visual-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-letter_translocation_visual.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-letter_translocation_visual-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-letter_translocation_visual.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-letter_translocation_visual-questions.txt" data-format="human_readable" data-filename="human_readable-letter_translocation_visual.html" aria-label="Generate Human-Readable">Human-Readable</button>
 <span class="qpm-package-status" role="status" aria-live="polite"></span>
 <progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
 </div>
 
-<div class="qpm-selftest" data-bbq="bbq-letter_translocation_problem_visual-questions.txt">
+<div class="qpm-selftest" data-bbq="bbq-letter_translocation_visual-questions.txt">
 <div class="selftest-question-header selftest-question-placeholder">
 <span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
 <span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Conceptual" title="Knowledge of categories, principles, theories, models, and how they relate.">Conceptual <span class="bloom-level">&#10113;</span></span></span>
@@ -499,16 +499,16 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 ### 9.4.3 Gametes from Robertsonian Translocation {#gametes-from-robertsonian-translocation}
 
-<div id="robertsonian-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-robertsonian-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-robertsonian-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-robertsonian.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-robertsonian-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-robertsonian.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-robertsonian-questions.txt" data-format="human_readable" data-filename="human_readable-robertsonian.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<div id="robertsonian_gametes-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-robertsonian_gametes-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-robertsonian_gametes-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-robertsonian_gametes.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-robertsonian_gametes-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-robertsonian_gametes.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-robertsonian_gametes-questions.txt" data-format="human_readable" data-filename="human_readable-robertsonian_gametes.html" aria-label="Generate Human-Readable">Human-Readable</button>
 <span class="qpm-package-status" role="status" aria-live="polite"></span>
 <progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
 </div>
 
-<div class="qpm-selftest" data-bbq="bbq-robertsonian-questions.txt">
+<div class="qpm-selftest" data-bbq="bbq-robertsonian_gametes-questions.txt">
 <div class="selftest-question-header selftest-question-placeholder">
 <span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
 <span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Conceptual" title="Knowledge of categories, principles, theories, models, and how they relate.">Conceptual <span class="bloom-level">&#10113;</span></span></span>
@@ -523,16 +523,16 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 ### 9.4.4 Gametes from Balanced Translocation Segregation {#gametes-from-balanced-translocation-segregation}
 
-<div id="translocation_meiosis_table-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-translocation_meiosis_table-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-translocation_meiosis_table-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-translocation_meiosis_table.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-translocation_meiosis_table-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-translocation_meiosis_table.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-translocation_meiosis_table-questions.txt" data-format="human_readable" data-filename="human_readable-translocation_meiosis_table.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<div id="translocation_meiosis_gametes-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-translocation_meiosis_gametes-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-translocation_meiosis_gametes-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-translocation_meiosis_gametes.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-translocation_meiosis_gametes-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-translocation_meiosis_gametes.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-translocation_meiosis_gametes-questions.txt" data-format="human_readable" data-filename="human_readable-translocation_meiosis_gametes.html" aria-label="Generate Human-Readable">Human-Readable</button>
 <span class="qpm-package-status" role="status" aria-live="polite"></span>
 <progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
 </div>
 
-<div class="qpm-selftest" data-bbq="bbq-translocation_meiosis_table-questions.txt">
+<div class="qpm-selftest" data-bbq="bbq-translocation_meiosis_gametes-questions.txt">
 <div class="selftest-question-header selftest-question-placeholder">
 <span class="question-type-badges"><abbr class="question-type question-type-ma" title="Multiple Answer">MA</abbr></span>
 <span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Conceptual" title="Knowledge of categories, principles, theories, models, and how they relate.">Conceptual <span class="bloom-level">&#10113;</span></span></span>

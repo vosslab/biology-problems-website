@@ -349,8 +349,8 @@ bbq-isoelectric_two_proteins-questions.txt: Apply, Conceptual
 bbq-kaleidoscope_ladder_mapping-questions.txt: Remember, Factual
 bbq-kaleidoscope_ladder_unknown_band-questions.txt: Apply, Procedural
 bbq-lethal_allele_survival-questions.txt: Apply, Procedural
-bbq-letter_translocation_problem_color-questions.txt: Apply, Conceptual
-bbq-letter_translocation_problem_visual-questions.txt: Apply, Conceptual
+bbq-letter_translocation_color-questions.txt: Apply, Conceptual
+bbq-letter_translocation_visual-questions.txt: Apply, Conceptual
 bbq-linear_digest-len_10-sites_2-fragment-questions.txt: Apply, Procedural
 bbq-linear_digest-len_10-sites_3-strand-questions.txt: Apply, Procedural
 bbq-linear_digest-len_12-sites_3-fragment-questions.txt: Apply, Procedural
@@ -409,7 +409,7 @@ bbq-rna_transcribe-FIB-directionless-len_9-questions.txt: Apply, Procedural
 bbq-rna_transcribe-FIB-prime-len_9-questions.txt: Apply, Procedural
 bbq-rna_transcribe-MC-prime-len_6-questions.txt: Apply, Procedural
 bbq-rna_transcribe-MC-prime-len_9-questions.txt: Apply, Procedural
-bbq-robertsonian-questions.txt: Apply, Conceptual
+bbq-robertsonian_gametes-questions.txt: Apply, Conceptual
 bbq-serial_dilution_factor_aliquot_numeric-questions.txt: Apply, Procedural
 bbq-serial_dilution_factor_diluent_numeric-questions.txt: Apply, Procedural
 bbq-serial_dilution_factor_mc-questions.txt: Apply, Procedural
@@ -443,7 +443,7 @@ bbq-three-point_test_cross-which_genotypes-PARENTAL-questions.txt: Analyze, Proc
 bbq-titration_pI-questions.txt: Apply, Procedural
 bbq-translate_genetic_code-10_aa-questions.txt: Apply, Procedural
 bbq-translate_genetic_code-MC-5_aa-5_choices-questions.txt: Apply, Procedural
-bbq-translocation_meiosis_table-questions.txt: Apply, Conceptual
+bbq-translocation_meiosis_gametes-questions.txt: Apply, Conceptual
 bbq-two-point_test_cross-cis-trans-MC-questions.txt: Analyze, Conceptual
 bbq-two-point_test_cross-cis-trans-MC-with_hint-questions.txt: Analyze, Conceptual
 bbq-two-point_test_cross-distance-MC-6_choices-questions.txt: Apply, Procedural

@@ -20,10 +20,15 @@
 
 ### Fixes and Maintenance
 
+- Update the Chromosomal Disorders task registry for the consolidated BPQ
+  chromosome-visualization generators and refresh generated source provenance.
 - Remove the horse coat inheritance bank and its site references pending revision.
 - Use the current deletion-table generators for all four genetics tiers. Use the
   Easy and Rigorous presets for four and six genes, and keep 12 genes for Bonus.
   Match the output filenames to the title and Bloom metadata.
+- Replace the paired deletion-mapping launchers with `deletion_gene_mapping.py`.
+  Its default random-letter mode serves Easy, Rigorous, and Bonus, while `--words`
+  serves the Medium dictionary-word bank. Preserve all four published filenames.
 
 ## 2026-11-18
 

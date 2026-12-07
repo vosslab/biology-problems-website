@@ -306,8 +306,8 @@ bbq-isoelectric_two_proteins-questions.txt,Biochemistry,MC,Apply,Conceptual
 bbq-kaleidoscope_ladder_mapping-questions.txt,Laboratory,Matching,Remember,Factual
 bbq-kaleidoscope_ladder_unknown_band-questions.txt,Biochemistry; Biotechnology; Laboratory,MC,Apply,Procedural
 bbq-lethal_allele_survival-questions.txt,Genetics,MC,Apply,Procedural
-bbq-letter_translocation_problem_color-questions.txt,Genetics,MC,Apply,Conceptual
-bbq-letter_translocation_problem_visual-questions.txt,Genetics,MC,Apply,Conceptual
+bbq-letter_translocation_color-questions.txt,Genetics,MC,Apply,Conceptual
+bbq-letter_translocation_visual-questions.txt,Genetics,MC,Apply,Conceptual
 bbq-linear_digest-len_10-sites_2-fragment-questions.txt,Genetics,MA,Apply,Procedural
 bbq-linear_digest-len_10-sites_3-strand-questions.txt,Genetics,MA,Apply,Procedural
 bbq-linear_digest-len_12-sites_3-fragment-questions.txt,Genetics; Laboratory; Molecular Biology,MA,Apply,Procedural
@@ -363,7 +363,7 @@ bbq-rna_transcribe-FIB-directionless-len_9-questions.txt,Biochemistry; Molecular
 bbq-rna_transcribe-FIB-prime-len_9-questions.txt,Biochemistry; Molecular Biology,FiB,Apply,Procedural
 bbq-rna_transcribe-MC-prime-len_6-questions.txt,Biotechnology,MC,Apply,Procedural
 bbq-rna_transcribe-MC-prime-len_9-questions.txt,Biochemistry; Molecular Biology,MC,Apply,Procedural
-bbq-robertsonian-questions.txt,Genetics,MC,Apply,Conceptual
+bbq-robertsonian_gametes-questions.txt,Genetics,MC,Apply,Conceptual
 bbq-serial_dilution_factor_aliquot_numeric-questions.txt,Laboratory,NUM,Apply,Procedural
 bbq-serial_dilution_factor_diluent_numeric-questions.txt,Laboratory,NUM,Apply,Procedural
 bbq-serial_dilution_factor_mc-questions.txt,Laboratory,MC,Apply,Procedural
@@ -390,7 +390,7 @@ bbq-three-point_test_cross-which_genotypes-PARENTAL-questions.txt,Genetics,MA,An
 bbq-titration_pI-questions.txt,Biochemistry,MC,Apply,Procedural
 bbq-translate_genetic_code-10_aa-questions.txt,Biochemistry; Molecular Biology,FiB,Apply,Procedural
 bbq-translate_genetic_code-MC-5_aa-5_choices-questions.txt,Biotechnology,MC,Apply,Procedural
-bbq-translocation_meiosis_table-questions.txt,Genetics,MA,Apply,Conceptual
+bbq-translocation_meiosis_gametes-questions.txt,Genetics,MA,Apply,Conceptual
 bbq-two-point_test_cross-cis-trans-MC-questions.txt,Genetics,MC,Analyze,Conceptual
 bbq-two-point_test_cross-distance-MC-6_choices-questions.txt,Genetics,MC,Apply,Procedural
 bbq-two-point_test_cross-distance-NUM-questions.txt,Genetics,NUM,Apply,Procedural
