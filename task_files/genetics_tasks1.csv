@@ -53,7 +53,6 @@ genetics,gene_interactions,YMATCH,,{bp_match}/inheritance/degrees_of_dominance.y
 genetics,gene_interactions,{bp_root}/inheritance-problems/monohybrid_degrees_of_dominance.py,,,
 genetics,gene_interactions,{bp_root}/inheritance-problems/two_gene_dominance_probability.py,,,
 genetics,gene_interactions,{bp_root}/inheritance-problems/two_gene_selected_offspring_bonus.py,,,
-genetics,gene_interactions,{bp_root}/inheritance-problems/horse_coat_pattern_inference.py,,,
 ,,,,,
 genetics,gene_interactions,{bp_root}/inheritance-problems/epistasis/dihybrid_cross_epistatic_gene_interactions.py,,,
 genetics,gene_interactions,{bp_root}/inheritance-problems/epistasis/dihybrid_cross_epistatic_gene_metabolics.py,,,
