@@ -341,66 +341,20 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 <details class="topic-section-banks" markdown="1" open>
 <summary aria-label="9.3 Deletion Mapping, 4 problem sets">4 problem sets</summary>
 
-<section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-maps-and-complementation-tests-4-genes">
-
-### 9.3.1 Gene Order from Deletion Maps and Complementation Tests (4 Genes) {#gene-order-from-deletion-maps-and-complementation-tests-4-genes}
-
-<div id="deletion_gene_mapping-random-04_genes-complementation-MC-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-deletion_gene_mapping-random-04_genes-complementation-MC-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-deletion_gene_mapping-random-04_genes-complementation-MC-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-deletion_gene_mapping-random-04_genes-complementation-MC.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-deletion_gene_mapping-random-04_genes-complementation-MC-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-deletion_gene_mapping-random-04_genes-complementation-MC.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-deletion_gene_mapping-random-04_genes-complementation-MC-questions.txt" data-format="human_readable" data-filename="human_readable-deletion_gene_mapping-random-04_genes-complementation-MC.html" aria-label="Generate Human-Readable">Human-Readable</button>
-<span class="qpm-package-status" role="status" aria-live="polite"></span>
-<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
-</div>
-
-<div class="qpm-selftest" data-bbq="bbq-deletion_gene_mapping-random-04_genes-complementation-MC-questions.txt">
-<div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
-</div>
-  <div class="selftest-reroll-content"></div>
-</div>
-
-
-</section>
-
-<section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-maps-and-complementation-tests-6-genes">
-
-### 9.3.2 Gene Order from Deletion Maps and Complementation Tests (6 Genes) {#gene-order-from-deletion-maps-and-complementation-tests-6-genes}
-
-<div id="deletion_gene_mapping-random-06_genes-complementation-MC-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-deletion_gene_mapping-random-06_genes-complementation-MC-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-deletion_gene_mapping-random-06_genes-complementation-MC-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-deletion_gene_mapping-random-06_genes-complementation-MC.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-deletion_gene_mapping-random-06_genes-complementation-MC-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-deletion_gene_mapping-random-06_genes-complementation-MC.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-deletion_gene_mapping-random-06_genes-complementation-MC-questions.txt" data-format="human_readable" data-filename="human_readable-deletion_gene_mapping-random-06_genes-complementation-MC.html" aria-label="Generate Human-Readable">Human-Readable</button>
-<span class="qpm-package-status" role="status" aria-live="polite"></span>
-<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
-</div>
-
-<div class="qpm-selftest" data-bbq="bbq-deletion_gene_mapping-random-06_genes-complementation-MC-questions.txt">
-<div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
-</div>
-  <div class="selftest-reroll-content"></div>
-</div>
-
-
-</section>
-
 <section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-maps-and-complementation-tests-12-genes">
 
-### 9.3.3 Gene Order from Deletion Maps and Complementation Tests (12 Genes) {#gene-order-from-deletion-maps-and-complementation-tests-12-genes}
+### 9.3.1 Gene Order from Deletion Maps and Complementation Tests (12 Genes) {#gene-order-from-deletion-maps-and-complementation-tests-12-genes}
 
-<div id="deletion_gene_mapping-random-12_genes-complementation-FIB-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-deletion_gene_mapping-random-12_genes-complementation-FIB-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-deletion_gene_mapping-random-12_genes-complementation-FIB-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-deletion_gene_mapping-random-12_genes-complementation-FIB.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-deletion_gene_mapping-random-12_genes-complementation-FIB-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-deletion_gene_mapping-random-12_genes-complementation-FIB.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-deletion_gene_mapping-random-12_genes-complementation-FIB-questions.txt" data-format="human_readable" data-filename="human_readable-deletion_gene_mapping-random-12_genes-complementation-FIB.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<div id="deletion_gene_mapping-12_genes-FIB-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-deletion_gene_mapping-12_genes-FIB-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-deletion_gene_mapping-12_genes-FIB-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-deletion_gene_mapping-12_genes-FIB.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-deletion_gene_mapping-12_genes-FIB-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-deletion_gene_mapping-12_genes-FIB.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-deletion_gene_mapping-12_genes-FIB-questions.txt" data-format="human_readable" data-filename="human_readable-deletion_gene_mapping-12_genes-FIB.html" aria-label="Generate Human-Readable">Human-Readable</button>
 <span class="qpm-package-status" role="status" aria-live="polite"></span>
 <progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
 </div>
 
-<div class="qpm-selftest" data-bbq="bbq-deletion_gene_mapping-random-12_genes-complementation-FIB-questions.txt">
+<div class="qpm-selftest" data-bbq="bbq-deletion_gene_mapping-12_genes-FIB-questions.txt">
 <div class="selftest-question-header selftest-question-placeholder">
 <span class="question-type-badges"><abbr class="question-type question-type-fib" title="Fill in the Blank">FiB</abbr></span>
 </div>
@@ -410,22 +364,68 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 </section>
 
-<section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-maps-and-complementation-tests-5-6-genes-english-word-answers-with-hint">
+<section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-maps-and-complementation-tables-easy-4-genes">
 
-### 9.3.4 Gene Order from Deletion Maps and Complementation Tests (5-6 Genes, English Word Answers, With Hint) {#gene-order-from-deletion-maps-and-complementation-tests-5-6-genes-english-word-answers-with-hint}
+### 9.3.2 Gene Order from Deletion Maps and Complementation Tables (Easy, 4 Genes) {#gene-order-from-deletion-maps-and-complementation-tables-easy-4-genes}
 
-<div id="deletion_gene_mapping-words-05-06_genes-complementation-FIB-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-deletion_gene_mapping-words-05-06_genes-complementation-FIB-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-deletion_gene_mapping-words-05-06_genes-complementation-FIB-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-deletion_gene_mapping-words-05-06_genes-complementation-FIB.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-deletion_gene_mapping-words-05-06_genes-complementation-FIB-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-deletion_gene_mapping-words-05-06_genes-complementation-FIB.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-deletion_gene_mapping-words-05-06_genes-complementation-FIB-questions.txt" data-format="human_readable" data-filename="human_readable-deletion_gene_mapping-words-05-06_genes-complementation-FIB.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<div id="deletion_gene_mapping-EASY-MC-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-deletion_gene_mapping-EASY-MC-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-deletion_gene_mapping-EASY-MC-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-deletion_gene_mapping-EASY-MC.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-deletion_gene_mapping-EASY-MC-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-deletion_gene_mapping-EASY-MC.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-deletion_gene_mapping-EASY-MC-questions.txt" data-format="human_readable" data-filename="human_readable-deletion_gene_mapping-EASY-MC.html" aria-label="Generate Human-Readable">Human-Readable</button>
 <span class="qpm-package-status" role="status" aria-live="polite"></span>
 <progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
 </div>
 
-<div class="qpm-selftest" data-bbq="bbq-deletion_gene_mapping-words-05-06_genes-complementation-FIB-questions.txt">
+<div class="qpm-selftest" data-bbq="bbq-deletion_gene_mapping-EASY-MC-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
+<section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-maps-and-complementation-tests-medium-5-genes-with-word-hint">
+
+### 9.3.3 Gene Order from Deletion Maps and Complementation Tests (Medium, 5 Genes, With Word Hint) {#gene-order-from-deletion-maps-and-complementation-tests-medium-5-genes-with-word-hint}
+
+<div id="deletion_gene_mapping-MEDIUM-words-FIB-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-deletion_gene_mapping-MEDIUM-words-FIB-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-deletion_gene_mapping-MEDIUM-words-FIB-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-deletion_gene_mapping-MEDIUM-words-FIB.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-deletion_gene_mapping-MEDIUM-words-FIB-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-deletion_gene_mapping-MEDIUM-words-FIB.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-deletion_gene_mapping-MEDIUM-words-FIB-questions.txt" data-format="human_readable" data-filename="human_readable-deletion_gene_mapping-MEDIUM-words-FIB.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-deletion_gene_mapping-MEDIUM-words-FIB-questions.txt">
 <div class="selftest-question-header selftest-question-placeholder">
 <span class="question-type-badges"><abbr class="question-type question-type-fib" title="Fill in the Blank">FiB</abbr></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
+<section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-maps-and-complementation-tests-rigorous-6-genes-5-deletions">
+
+### 9.3.4 Gene Order from Deletion Maps and Complementation Tests (Rigorous, 6 Genes, 5 Deletions) {#gene-order-from-deletion-maps-and-complementation-tests-rigorous-6-genes-5-deletions}
+
+<div id="deletion_gene_mapping-RIGOROUS-MC-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-deletion_gene_mapping-RIGOROUS-MC-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-deletion_gene_mapping-RIGOROUS-MC-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-deletion_gene_mapping-RIGOROUS-MC.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-deletion_gene_mapping-RIGOROUS-MC-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-deletion_gene_mapping-RIGOROUS-MC.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-deletion_gene_mapping-RIGOROUS-MC-questions.txt" data-format="human_readable" data-filename="human_readable-deletion_gene_mapping-RIGOROUS-MC.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-deletion_gene_mapping-RIGOROUS-MC-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
 </div>
   <div class="selftest-reroll-content"></div>
 </div>

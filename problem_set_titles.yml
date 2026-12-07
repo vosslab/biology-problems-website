@@ -459,15 +459,14 @@ bbq-cytogenetic_notation-rearrangements-questions.txt: Chromosome Rearrangements
   Cytogenetic Notation (MC)
 bbq-cytogenetic_notation-sub-band_notation-questions.txt: Regions, Bands, and Subdivisions
   from Cytoband Labels (MC)
-bbq-deletion_gene_mapping-random-04_genes-complementation-MC-questions.txt: Gene Order
-  from Deletion Maps and Complementation Tests (4 Genes, MC)
-bbq-deletion_gene_mapping-random-06_genes-complementation-MC-questions.txt: Gene Order
-  from Deletion Maps and Complementation Tests (6 Genes, MC)
-bbq-deletion_gene_mapping-random-12_genes-complementation-FIB-questions.txt: Gene
-  Order from Deletion Maps and Complementation Tests (12 Genes, FiB)
-bbq-deletion_gene_mapping-words-05-06_genes-complementation-FIB-questions.txt: Gene
-  Order from Deletion Maps and Complementation Tests (5-6 Genes, English Word Answers,
-  With Hint, FiB)
+bbq-deletion_gene_mapping-12_genes-FIB-questions.txt: Gene Order from Deletion Maps
+  and Complementation Tests (12 Genes, FiB)
+bbq-deletion_gene_mapping-EASY-MC-questions.txt: Gene Order from Deletion Maps and
+  Complementation Tables (Easy, 4 Genes, MC)
+bbq-deletion_gene_mapping-MEDIUM-words-FIB-questions.txt: Gene Order from Deletion
+  Maps and Complementation Tests (Medium, 5 Genes, With Word Hint, FiB)
+bbq-deletion_gene_mapping-RIGOROUS-MC-questions.txt: Gene Order from Deletion Maps
+  and Complementation Tests (Rigorous, 6 Genes, 5 Deletions, MC)
 bbq-delta_g_prime_standard_state-questions.txt: Biochemical vs Chemical Standard Free
   Energy States (MC)
 bbq-descriptive_stats_google_sheet-questions.txt: Descriptive Statistics Using Google
@@ -815,4 +814,4 @@ bbq-x_linked_reciprocal_cross-questions.txt: X-Linked Eye Color Inheritance (MC)
 bbq-x_linked_tortoiseshell-questions.txt: X-Linked Coat Color Probability (MC)
 bbq-z_score_google_sheet-questions.txt: Z-Scores in Google Sheets (MC)
 bbq-z_score_table_interp-questions.txt: Biodiversity Comparisons Using Z-Scores (MC)
-last edit: Sun Dec  6 22:05:09 2026
+last edit: Sun Dec  6 22:12:22 2026
