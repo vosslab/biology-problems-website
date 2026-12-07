@@ -3429,12 +3429,12 @@
       "added": "2026-12-06",
       "created": "2026-12-06",
       "family": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
-      "id": "genetics/topic09/bbq-deletion_gene_mapping-12_genes-FIB-questions.txt",
-      "name": "Gene Order from Deletion Maps and Complementation Tests (12 Genes)",
+      "id": "genetics/topic09/bbq-deletion_gene_mapping-12_genes-words-FIB-questions.txt",
+      "name": "Gene Order from Deletion Maps and Complementation Tests (12 Genes, With Word Hint)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-06",
-      "url": "genetics/topic09/#deletion_gene_mapping-12_genes-FIB-button-container"
+      "updated": "2026-12-07",
+      "url": "genetics/topic09/#deletion_gene_mapping-12_genes-words-FIB-button-container"
     },
     {
       "added": "2026-12-06",
@@ -3444,7 +3444,7 @@
       "name": "Gene Order from Deletion Maps and Complementation Tables (Easy, 4 Genes)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-06",
+      "updated": "2026-12-07",
       "url": "genetics/topic09/#deletion_gene_mapping-EASY-MC-button-container"
     },
     {
@@ -3455,7 +3455,7 @@
       "name": "Gene Order from Deletion Maps and Complementation Tests (Medium, 5 Genes, With Word Hint)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-06",
+      "updated": "2026-12-07",
       "url": "genetics/topic09/#deletion_gene_mapping-MEDIUM-words-FIB-button-container"
     },
     {
@@ -3466,7 +3466,7 @@
       "name": "Gene Order from Deletion Maps and Complementation Tests (Rigorous, 6 Genes, 5 Deletions)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-06",
+      "updated": "2026-12-07",
       "url": "genetics/topic09/#deletion_gene_mapping-RIGOROUS-MC-button-container"
     },
     {
@@ -3477,7 +3477,7 @@
       "name": "Intact Gamete Chromosomes after Crossing Over in a Paracentric Inversion",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-06",
+      "updated": "2026-12-07",
       "url": "genetics/topic09/#inversion_meiosis-para-button-container"
     },
     {
@@ -3488,7 +3488,7 @@
       "name": "Crossover Products and Intact Gamete Chromosomes in Pericentric Inversions",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-06",
+      "updated": "2026-12-07",
       "url": "genetics/topic09/#inversion_meiosis-peri-button-container"
     },
     {
@@ -6262,6 +6262,20 @@
     "topics": 57
   },
   "updated": [
+    {
+      "date": "2026-12-07",
+      "name": "Intact Gamete Chromosomes after Crossing Over in a Paracentric Inversion",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#inversion_meiosis-para-button-container"
+    },
+    {
+      "date": "2026-12-07",
+      "name": "Gene Order from Deletion Maps and Complementation Tests (Rigorous, 6 Genes, 5 Deletions)",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#deletion_gene_mapping-RIGOROUS-MC-button-container"
+    },
     {
       "date": "2026-12-06",
       "name": "pKa and pKb Using the Henderson-Hasselbalch Equation",

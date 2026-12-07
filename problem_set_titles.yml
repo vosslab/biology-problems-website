@@ -459,8 +459,8 @@ bbq-cytogenetic_notation-rearrangements-questions.txt: Chromosome Rearrangements
   Cytogenetic Notation (MC)
 bbq-cytogenetic_notation-sub-band_notation-questions.txt: Regions, Bands, and Subdivisions
   from Cytoband Labels (MC)
-bbq-deletion_gene_mapping-12_genes-FIB-questions.txt: Gene Order from Deletion Maps
-  and Complementation Tests (12 Genes, FiB)
+bbq-deletion_gene_mapping-12_genes-words-FIB-questions.txt: Gene Order from Deletion
+  Maps and Complementation Tests (12 Genes, With Word Hint, FiB)
 bbq-deletion_gene_mapping-EASY-MC-questions.txt: Gene Order from Deletion Maps and
   Complementation Tables (Easy, 4 Genes, MC)
 bbq-deletion_gene_mapping-MEDIUM-words-FIB-questions.txt: Gene Order from Deletion
@@ -814,4 +814,4 @@ bbq-x_linked_reciprocal_cross-questions.txt: X-Linked Eye Color Inheritance (MC)
 bbq-x_linked_tortoiseshell-questions.txt: X-Linked Coat Color Probability (MC)
 bbq-z_score_google_sheet-questions.txt: Z-Scores in Google Sheets (MC)
 bbq-z_score_table_interp-questions.txt: Biodiversity Comparisons Using Z-Scores (MC)
-last edit: Sun Dec  6 22:12:22 2026
+last edit: Mon Dec  7 10:28:00 2026
