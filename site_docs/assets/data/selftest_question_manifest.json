@@ -2781,6 +2781,13 @@
     },
     {
       "pagePath": "genetics/topic09/index.md",
+      "questionId": "bbq-inversion_meiosis-questions.txt",
+      "subjectKey": "genetics",
+      "topicKey": "topic09",
+      "topicTitle": "Chromosomal Disorders"
+    },
+    {
+      "pagePath": "genetics/topic09/index.md",
       "questionId": "bbq-letter_translocation_color-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic09",

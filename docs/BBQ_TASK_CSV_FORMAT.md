@@ -1,8 +1,8 @@
 # BBQ task CSV format
 
 BBQ task CSV files under [task_files/](../task_files/) drive
-`build_site.py`. Each row describes one generation task: which script to run,
-which inputs to pass, and where the output belongs.
+`build_site.py`. Each row describes one generation task: which script to run
+and which inputs to pass.
 
 This document describes the column schema and how the `topic` column
 resolves through the alias system defined in
@@ -24,16 +24,16 @@ The supported columns are:
 | `input`       | no       | Path to the input YAML or other input file, if any.                |
 | `notes`       | no       | Free-text comment; ignored by the runner.                          |
 | `program`     | no       | Interpreter; defaults to `python3`.                                |
-| `output`      | no       | Explicit output path; usually omitted (auto-derived).              |
-| `output_file` | no       | Output basename; combined with the auto-derived output dir.        |
 | `section`     | no       | ID of a section declared in the topic's metadata.                  |
 
 The runner reads these columns in `load_tasks_csv` in
 [bbq_config.py](../bioproblems_site/bbq_config.py); see the row loop near the
 `csv.DictReader` block for the exact field handling.
 
-The loader rejects missing or duplicate required columns, malformed active rows,
-and files with no active task rows. Completely blank separator rows are ignored.
+The generator determines its own output filename. The runner moves that exact
+filename into the resolved topic directory. The loader rejects `output` and
+`output_file` columns, missing or duplicate required columns, malformed active
+rows, and files with no active task rows. Completely blank separator rows are ignored.
 If an unrelated task file prevents repository-wide ownership checks, the build
 skips orphan cleanup so uncertain configuration cannot remove generated content.
 
@@ -43,9 +43,7 @@ Set `section` to an ID from the topic's ordered `sections` list in
 [TOPICS_METADATA_FORMAT.md](TOPICS_METADATA_FORMAT.md). Every bank produced by a
 task row uses that section. Section order comes from the metadata, so you can
 sort or move CSV rows freely. Blank cells leave those banks in **Other Problem
-Sets** when the topic has assigned sections. If variants of the same generator
-belong in different sections, supply their existing bank names in `output_file`
-to distinguish their outputs.
+Sets** when the topic has assigned sections.
 
 Refresh assignments without regenerating banks:
 

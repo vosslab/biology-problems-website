@@ -460,13 +460,13 @@ bbq-cytogenetic_notation-rearrangements-questions.txt: Chromosome Rearrangements
 bbq-cytogenetic_notation-sub-band_notation-questions.txt: Regions, Bands, and Subdivisions
   from Cytoband Labels (MC)
 bbq-deletion_mutant_random-04_genes-complementation-MC-questions.txt: Gene Order from
-  Deletion Mutants (Easy, 4 Genes, Random Labels, Deletion Table, MC)
+  Deletion Maps and Complementation Tests (4 Genes, MC)
 bbq-deletion_mutant_random-06_genes-complementation-MC-questions.txt: Gene Order from
-  Deletion Mutants (Rigorous, 6 Genes, Random Labels, Deletion Table, MC)
+  Deletion Maps and Complementation Tables (6 Genes, MC)</title>
 bbq-deletion_mutant_random-12_genes-complementation-FIB-questions.txt: Gene Order
-  from Deletion Mutants (Bonus, 12 Genes, Random Labels, Deletion Table, FiB)
+  from Deletion Maps and Complementation Tests (12 Genes, FiB)
 bbq-deletion_mutant_words-05-06_genes-complementation-FIB-questions.txt: Gene Order
-  from Deletion Mutants (Medium, 5-6 Genes, Word Labels, Deletion Table, FiB)
+  from Deletion Maps and Complementation Tests (5-6 Genes, With Word Hint, FiB)
 bbq-delta_g_prime_standard_state-questions.txt: Biochemical vs Chemical Standard Free
   Energy States (MC)
 bbq-descriptive_stats_google_sheet-questions.txt: Descriptive Statistics Using Google
@@ -587,6 +587,8 @@ bbq-hypothesis_statement_errors-hypotheses_partner-questions.txt: Errors in Null
   Alternative Hypotheses for Shannon Diversity Means and Variances (MC)
 bbq-inverse_pcr_design-len_15-questions.txt: Inverse PCR Primer Selection (15 nt,
   MC)
+bbq-inversion_meiosis-questions.txt: Gametes and Crossover Products from Chromosomal
+  Inversions (MA)
 bbq-ionic_bond_amino_acids-questions.txt: Ionic Bond Formation in Amino Acid Side
   Chains (MC)
 bbq-isoelectric_one_protein-questions.txt: Protein Net Charge at a Given pH (MC)
@@ -810,4 +812,4 @@ bbq-x_linked_reciprocal_cross-questions.txt: X-Linked Eye Color Inheritance (MC)
 bbq-x_linked_tortoiseshell-questions.txt: X-Linked Coat Color Probability (MC)
 bbq-z_score_google_sheet-questions.txt: Z-Scores in Google Sheets (MC)
 bbq-z_score_table_interp-questions.txt: Biodiversity Comparisons Using Z-Scores (MC)
-last edit: Sun Dec  6 17:15:09 2026
+last edit: Sun Dec  6 21:59:17 2026

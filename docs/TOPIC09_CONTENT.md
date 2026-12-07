@@ -46,6 +46,8 @@ other dictionary anagrams. Deletion intervals and presentation also vary between
   Their registrations and assessment behavior are preserved.
   The visual formats use full alteration names with consistent text colors and gene-order
   descriptions that identify centromeres and breaks.
+- Include one inversion meiosis bank with both paracentric and pericentric inversions.
+  Students select direct crossover products or chromosomes that can reach a gamete intact.
 
 ## Missing question bank
 

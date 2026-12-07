@@ -325,7 +325,10 @@ genetics:
     topic09:
       alias: chromosomal_disorders
       title: Chromosomal Disorders
-      description: Students interpret karyotypes and chromosome bands, classify chromosome alterations, map gene order from deletion and complementation evidence, and predict chromosome counts and translocation outcomes.
+      description: >-
+        Students interpret karyotypes and chromosome bands, classify chromosome alterations,
+        map genes from deletion and complementation evidence, and predict chromosome counts
+        and the products of inversions and translocations.
       sections:
         - id: chromosome-structure
           title: Chromosome Structure and Alterations

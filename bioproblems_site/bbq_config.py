@@ -309,6 +309,13 @@ def load_tasks_csv(
 					f"Task CSV {bioproblems_site.git_paths.display_path(config_path)} "
 					f"is missing required columns: {missing_fields}"
 				)
+			output_columns = sorted({name.strip().lower() for name in fieldnames} & {"output", "output_file"})
+			if output_columns:
+				raise ValueError(
+					f"Task CSV {bioproblems_site.git_paths.display_path(config_path)} "
+					f"does not allow output columns: {', '.join(output_columns)}. "
+					"Remove them and use the generator's filenames."
+				)
 			for row in reader:
 				csv_row_number = reader.line_num
 				if None in row:
@@ -332,11 +339,9 @@ def load_tasks_csv(
 				script = (row.get("script") or "").strip()
 				flags = (row.get("flags") or "").strip()
 				input_value = (row.get("input") or "").strip()
-				output = (row.get("output") or "").strip()
 				subject = (row.get("subject") or "").strip()
 				raw_topic = (row.get("topic") or "").strip()
 				section = (row.get("section") or "").strip()
-				output_file = (row.get("output_file") or "").strip()
 				topic = bioproblems_site.topic_aliases.resolve_topic_key(
 					subject,
 					raw_topic,
@@ -362,9 +367,6 @@ def load_tasks_csv(
 				if topic:
 					output_dir_parts.append(topic)
 				output_dir = os.path.join(*output_dir_parts)
-				if not output and output_file:
-					output = os.path.join(output_dir, output_file)
-				output = normalize_path(output, repo_root, "", path_aliases)
 				base_args = shlex.split(expand_text(flags, path_aliases)) if flags else []
 				# ASVS 2.2.1: question limits belong to the build command.
 				for option in base_args:
@@ -390,11 +392,12 @@ def load_tasks_csv(
 							input_value_expanded, repo_root, base_root, path_aliases
 						)
 						args = add_input_args(args, default_input_flag, input_path)
+					script_basename = os.path.basename(script_path)
 					task: dict[str, object] = {
 						"program": program or "python3",
 						"script": script_path,
 						"args": args,
-						"output": output,
+						"output": "",
 						"output_dir": output_dir,
 						"input_path": input_path,
 						"_csv_row_number": csv_row_number,
@@ -404,7 +407,6 @@ def load_tasks_csv(
 						"topic": topic,
 						"section": section,
 					}
-					script_basename = os.path.basename(script_path)
 					if script_basename in pgml_script_map and input_path:
 						pgml_entry = pgml_script_map[script_basename]
 						pgml_script_path = normalize_path(

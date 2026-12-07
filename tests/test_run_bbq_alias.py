@@ -157,6 +157,16 @@ def test_missing_required_task_column_fails_with_csv_context(tmp_path: object) -
 		)
 
 
+@pytest.mark.parametrize("column", ["output", "output_file"])
+def test_task_output_columns_are_rejected(tmp_path: Path, column: str) -> None:
+	"""Generators own output names, so task rows cannot override them."""
+	body = f"subject,topic,script,flags,input,notes,{column}\nbiochemistry,amino_acids,example.py,,,,\n"
+	with pytest.raises(ValueError, match=rf"tasks\.csv.*does not allow output columns: {column}"):
+		bbq_config.load_tasks_csv(
+			_write_csv(tmp_path, body), _bbq_config(tmp_path), _alias_map_with_amino_acids(),
+		)
+
+
 #============================================
 def test_comment_lines_skipped_with_original_line_numbers(tmp_path: object) -> None:
 	"""Notes and disabled rows cannot become tasks or shift active row identities."""

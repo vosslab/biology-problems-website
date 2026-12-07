@@ -15,6 +15,7 @@ bbq-MATCH-biofuels-questions.txt,Biotechnology,Matching,Remember,Factual
 bbq-MATCH-biotech_vs_improved-questions.txt,Biotechnology,Matching,Understand,Conceptual
 bbq-MATCH-biotechnology_periods_and_milestones-questions.txt,Biotechnology,Matching,Remember,Factual
 bbq-MATCH-bond_types-questions.txt,Biochemistry,Matching,Understand,Conceptual
+bbq-MATCH-cancer_treatment_mechanisms-questions.txt,Biotechnology,Matching,Remember,Conceptual
 bbq-MATCH-catalytic_strategies-questions.txt,Biochemistry,Matching,Remember,Conceptual
 bbq-MATCH-cell_disruption-questions.txt,Biochemistry; Biotechnology,Matching,Remember,Factual
 bbq-MATCH-cell_receptors-questions.txt,Other,Matching,Remember,Factual
@@ -32,9 +33,13 @@ bbq-MATCH-dna_replication_enzymes-questions.txt,Molecular Biology,Matching,Remem
 bbq-MATCH-dna_sequencing-questions.txt,Biotechnology,Matching,Remember,Factual
 bbq-MATCH-energy_terms-questions.txt,Biochemistry,Matching,Remember,Conceptual
 bbq-MATCH-enzyme_terminology-questions.txt,Biochemistry,Matching,Remember,Factual
+bbq-MATCH-food_and_drug_law_milestones-questions.txt,Biotechnology,Matching,Remember,Factual
+bbq-MATCH-gene_delivery_vectors-questions.txt,Biotechnology,Matching,Remember,Factual
+bbq-MATCH-gene_therapy_delivery_routes-questions.txt,Biotechnology,Matching,Remember,Conceptual
 bbq-MATCH-gene_therapy_v_edit-questions.txt,Biotechnology,Matching,Understand,Conceptual
 bbq-MATCH-genetic_disorders-questions.txt,Genetics,Matching,Remember,Factual
 bbq-MATCH-genetics_terminology-questions.txt,Genetics,Matching,Remember,Factual
+bbq-MATCH-genome_editing_tools-questions.txt,Biotechnology,Matching,Remember,Factual
 bbq-MATCH-hypothesis_testing_terms-questions.txt,Biostatistics,Matching,Remember,Factual
 bbq-MATCH-intellectual_property-questions.txt,Biotechnology,Matching,Remember,Conceptual
 bbq-MATCH-intercellular_junctions-questions.txt,Other,Matching,Remember,Factual
@@ -58,21 +63,26 @@ bbq-MATCH-population_genetics_terms-questions.txt,Genetics,Matching,Remember,Fac
 bbq-MATCH-protein_v_dna_gels-questions.txt,Biochemistry; Biotechnology,Matching,Remember,Factual
 bbq-MATCH-proteomics_v_metabolomics-questions.txt,Biotechnology,Matching,Remember,Conceptual
 bbq-MATCH-remediation_sites-questions.txt,Biotechnology,Matching,Remember,Factual
+bbq-MATCH-research_agreement_terms-questions.txt,Biotechnology,Matching,Understand,Conceptual
 bbq-MATCH-respiration-questions.txt,Biochemistry,Matching,Remember,Factual
+bbq-MATCH-rna_medicines-questions.txt,Biotechnology,Matching,Remember,Conceptual
 bbq-MATCH-selecting_statistical_tests-questions.txt,Biostatistics,Matching,Understand,Procedural
 bbq-MATCH-senses_receptor_types_by_modality-questions.txt,Biochemistry; Other,Matching,Remember,Factual
 bbq-MATCH-senses_signal_transduction_matching_set-questions.txt,Biochemistry; Other,Matching,Remember,Factual
 bbq-MATCH-senses_taste_quality_to_stimulus-questions.txt,Biochemistry; Other,Matching,Remember,Factual
 bbq-MATCH-sex_determination-questions.txt,Genetics,Matching,Remember,Conceptual
 bbq-MATCH-stem_cell_potency-questions.txt,Biotechnology; Other,Matching,Remember,Conceptual
+bbq-MATCH-stem_cell_sources-questions.txt,Biotechnology,Matching,Remember,Factual
 bbq-MATCH-theranos_people-questions.txt,Biotechnology,Matching,Remember,Factual
 bbq-MATCH-transgenic_crop_regulators-questions.txt,Biotechnology,Matching,Remember,Factual
 bbq-MATCH-trophic_classes-questions.txt,Other,Matching,Remember,Conceptual
 bbq-MATCH-trophic_organisms-questions.txt,Other,Matching,Remember,Conceptual
+bbq-ORDER-animal_cloning-4_items-questions.txt,Biotechnology,ORD,Analyze,Procedural
 bbq-ORDER-glycolysis-11_items-questions.txt,Biochemistry,ORD,Analyze,Conceptual
 bbq-ORDER-microbial_16s_survey-6_items-questions.txt,Biotechnology,ORD,Analyze,Procedural
 bbq-ORDER-model_organism_complexity-7_items-questions.txt,Biotechnology,ORD,Understand,Conceptual
 bbq-RT-qPCR-questions.txt,Laboratory; Molecular Biology,NUM,Apply,Procedural
+bbq-SEQUENCEMC-animal_cloning-4_items-questions.txt,Biotechnology,MCORDER,Analyze,Procedural
 bbq-SEQUENCEMC-glycolysis-11_items-questions.txt,Biochemistry,MCORDER,Analyze,Conceptual
 bbq-SEQUENCEMC-microbial_16s_survey-6_items-questions.txt,Biotechnology,MCORDER,Analyze,Procedural
 bbq-SEQUENCEMC-model_organism_complexity-7_items-questions.txt,Biotechnology,MCORDER,Understand,Conceptual
@@ -109,21 +119,25 @@ bbq-TFMS-melting_Tm_type_2b-questions.txt,Biochemistry; Molecular Biology,TFMS,U
 bbq-TFMS-membrane_diffusion-questions.txt,Biochemistry; Other,TFMS,Understand,Conceptual
 bbq-TFMS-membrane_protein_functions-questions.txt,Biochemistry; Other,TFMS,Remember,Factual
 bbq-TFMS-mitosis_and_meiosis-questions.txt,Genetics; Other,TFMS,Remember,Conceptual
+bbq-TFMS-mutagens_and_carcinogens-questions.txt,Biotechnology,TFMS,Remember,Conceptual
 bbq-TFMS-nobel_prizes-questions.txt,Biotechnology,TFMS,Remember,Factual
 bbq-TFMS-nucleotide_components-questions.txt,Biochemistry; Genetics; Molecular Biology,TFMS,Remember,Factual
 bbq-TFMS-pcr_components-questions.txt,Molecular Biology,TFMS,Remember,Factual
 bbq-TFMS-pcr_primers-questions.txt,Molecular Biology,TFMS,Remember,Procedural
 bbq-TFMS-pcr_step_order-questions.txt,Molecular Biology,TFMS,Remember,Procedural
+bbq-TFMS-pfas_forever_chemicals-questions.txt,Biotechnology,TFMS,Remember,Conceptual
 bbq-TFMS-plant_gene_methods-questions.txt,Biotechnology,TFMS,Remember,Factual
 bbq-TFMS-potential_v_kinetic_energy-questions.txt,Biochemistry,TFMS,Understand,Conceptual
 bbq-TFMS-proofreading-questions.txt,Molecular Biology,TFMS,Remember,Conceptual
 bbq-TFMS-protein_stability-questions.txt,Biotechnology,TFMS,Remember,Conceptual
+bbq-TFMS-recombinant_dna_biosafety-questions.txt,Biotechnology,TFMS,Remember,Conceptual
 bbq-TFMS-rna_v_dna-biol_301-questions.txt,Biochemistry; Molecular Biology,TFMS,Remember,Factual
 bbq-TFMS-rna_v_dna-questions.txt,Biochemistry; Genetics; Molecular Biology,TFMS,Remember,Factual
 bbq-TFMS-secondary_messenger-questions.txt,Other,TFMS,Remember,Factual
 bbq-TFMS-senses_chemosensation_smell_taste-questions.txt,Biochemistry; Other,TFMS,Remember,Conceptual
 bbq-TFMS-senses_smell_vs_taste-questions.txt,Biochemistry; Other,TFMS,Remember,Conceptual
 bbq-TFMS-senses_vision_hearing-questions.txt,Biochemistry; Other,TFMS,Remember,Conceptual
+bbq-TFMS-supplement_label_claims-questions.txt,Biotechnology,TFMS,Understand,Conceptual
 bbq-TFMS-thermodynamics-questions.txt,Biochemistry,TFMS,Remember,Conceptual
 bbq-TFMS-translation_accuracy-questions.txt,Molecular Biology,TFMS,Remember,Conceptual
 bbq-TFMS-which_enzyme-questions.txt,Biochemistry,TFMS,Understand,Conceptual
@@ -135,6 +149,7 @@ bbq-WOMC-biofuels-questions.txt,Biotechnology,WOMC,Remember,Factual
 bbq-WOMC-biotech_vs_improved-questions.txt,Biotechnology,WOMC,Understand,Conceptual
 bbq-WOMC-biotechnology_periods_and_milestones-questions.txt,Biotechnology,WOMC,Remember,Factual
 bbq-WOMC-bond_types-questions.txt,Biochemistry,WOMC,Understand,Conceptual
+bbq-WOMC-cancer_treatment_mechanisms-questions.txt,Biotechnology,WOMC,Remember,Conceptual
 bbq-WOMC-catalytic_strategies-questions.txt,Biochemistry,WOMC,Remember,Conceptual
 bbq-WOMC-cell_disruption-questions.txt,Biochemistry; Biotechnology,WOMC,Remember,Factual
 bbq-WOMC-cell_receptors-questions.txt,Other,WOMC,Remember,Conceptual
@@ -152,9 +167,13 @@ bbq-WOMC-dna_replication_enzymes-questions.txt,Molecular Biology,WOMC,Remember,F
 bbq-WOMC-dna_sequencing-questions.txt,Biotechnology,WOMC,Remember,Factual
 bbq-WOMC-energy_terms-questions.txt,Biochemistry,WOMC,Remember,Conceptual
 bbq-WOMC-enzyme_terminology-questions.txt,Biochemistry,WOMC,Remember,Factual
+bbq-WOMC-food_and_drug_law_milestones-questions.txt,Biotechnology,WOMC,Remember,Factual
+bbq-WOMC-gene_delivery_vectors-questions.txt,Biotechnology,WOMC,Remember,Factual
+bbq-WOMC-gene_therapy_delivery_routes-questions.txt,Biotechnology,WOMC,Understand,Conceptual
 bbq-WOMC-gene_therapy_v_edit-questions.txt,Biotechnology,WOMC,Understand,Conceptual
 bbq-WOMC-genetic_disorders-questions.txt,Genetics,WOMC,Remember,Factual
 bbq-WOMC-genetics_terminology-questions.txt,Genetics,WOMC,Remember,Factual
+bbq-WOMC-genome_editing_tools-questions.txt,Biotechnology,WOMC,Remember,Factual
 bbq-WOMC-hypothesis_testing_terms-questions.txt,Biostatistics,WOMC,Remember,Factual
 bbq-WOMC-intellectual_property-questions.txt,Biotechnology,WOMC,Remember,Conceptual
 bbq-WOMC-intercellular_junctions-questions.txt,Other,WOMC,Remember,Factual
@@ -178,13 +197,16 @@ bbq-WOMC-population_genetics_terms-questions.txt,Genetics,WOMC,Remember,Factual
 bbq-WOMC-protein_v_dna_gels-questions.txt,Biochemistry; Biotechnology,WOMC,Understand,Factual
 bbq-WOMC-proteomics_v_metabolomics-questions.txt,Biotechnology,WOMC,Remember,Conceptual
 bbq-WOMC-remediation_sites-questions.txt,Biotechnology,WOMC,Remember,Factual
+bbq-WOMC-research_agreement_terms-questions.txt,Biotechnology,WOMC,Understand,Conceptual
 bbq-WOMC-respiration-questions.txt,Biochemistry,WOMC,Remember,Factual
+bbq-WOMC-rna_medicines-questions.txt,Biotechnology,WOMC,Remember,Conceptual
 bbq-WOMC-selecting_statistical_tests-questions.txt,Biostatistics,WOMC,Apply,Procedural
 bbq-WOMC-senses_receptor_types_by_modality-questions.txt,Biochemistry; Other,WOMC,Remember,Factual
 bbq-WOMC-senses_signal_transduction_matching_set-questions.txt,Biochemistry; Other,WOMC,Remember,Factual
 bbq-WOMC-senses_taste_quality_to_stimulus-questions.txt,Biochemistry; Other,WOMC,Remember,Factual
 bbq-WOMC-sex_determination-questions.txt,Genetics,WOMC,Remember,Conceptual
 bbq-WOMC-stem_cell_potency-questions.txt,Biotechnology; Other,WOMC,Remember,Conceptual
+bbq-WOMC-stem_cell_sources-questions.txt,Biotechnology,WOMC,Remember,Conceptual
 bbq-WOMC-theranos_people-questions.txt,Biotechnology,WOMC,Remember,Factual
 bbq-WOMC-transgenic_crop_regulators-questions.txt,Biotechnology,WOMC,Remember,Factual
 bbq-WOMC-trophic_classes-questions.txt,Other,WOMC,Remember,Conceptual
@@ -248,9 +270,10 @@ bbq-cytogenetic_notation-aneuploidy-5_choices-questions.txt,Genetics,MC,Understa
 bbq-cytogenetic_notation-band_order-5_choices-questions.txt,Genetics,MC,Apply,Factual
 bbq-cytogenetic_notation-disorders-5_choices-questions.txt,Genetics,MC,Apply,Procedural
 bbq-cytogenetic_notation-rearrangements-questions.txt,Genetics,MC,Understand,Factual
-bbq-deletion_mutant_random-04_genes-MC-questions.txt,Genetics,MC,Analyze,Procedural
-bbq-deletion_mutant_random-08_genes-complementation-MC-questions.txt,Genetics,MC,Analyze,Procedural
-bbq-deletion_mutant_random-12_genes-FIB-questions.txt,Genetics,FiB,Analyze,Procedural
+bbq-cytogenetic_notation-sub-band_notation-questions.txt,Genetics,MC,,
+bbq-deletion_mutant_random-04_genes-complementation-MC-questions.txt,Genetics,MC,Analyze,Procedural
+bbq-deletion_mutant_random-06_genes-complementation-MC-questions.txt,Genetics,MC,Analyze,Procedural
+bbq-deletion_mutant_random-12_genes-complementation-FIB-questions.txt,Genetics,FiB,Analyze,Procedural
 bbq-deletion_mutant_words-05-06_genes-complementation-FIB-questions.txt,Genetics,FiB,Analyze,Procedural
 bbq-delta_g_prime_standard_state-questions.txt,Biochemistry,MC,Remember,Factual
 bbq-descriptive_stats_google_sheet-questions.txt,Biostatistics,MULTI_FIB,Apply,Procedural
@@ -277,7 +300,20 @@ bbq-fatty_acid_naming_delta-questions.txt,Biochemistry,MC,Apply,Procedural
 bbq-fatty_acid_naming_omega-questions.txt,Biochemistry,MC,Apply,Procedural
 bbq-feedback_merging_pathway-questions.txt,Biochemistry,MC,Analyze,Conceptual
 bbq-feedback_splitting_pathway-questions.txt,Biochemistry,MC,Analyze,Conceptual
-bbq-four_point_test-cross_gene_map-distances_plus-questions.txt,Genetics,MULTI_FIB,Apply,Procedural
+bbq-flies-2_point_test_cross-cis-trans-MC-questions.txt,Genetics,MC,Apply,Procedural
+bbq-flies-2_point_test_cross-distance-MC-6_choices-questions.txt,Genetics,MC,Apply,Procedural
+bbq-flies-2_point_test_cross-distance-NUM-questions.txt,Genetics,NUM,Apply,Procedural
+bbq-flies-2_point_test_cross-which_genotypes-MA-PARENTAL-questions.txt,Genetics,MA,Analyze,Conceptual
+bbq-flies-2_point_test_cross-which_genotypes-MA-RECOMBINANT-questions.txt,Genetics,MA,Apply,Conceptual
+bbq-flies-3_point_test_cross-distances_plus-questions.txt,Genetics,MULTI_FIB,Apply,Procedural
+bbq-flies-3_point_test_cross-find_interence-MC-6_choices-questions.txt,Genetics,MC,Apply,Procedural
+bbq-flies-3_point_test_cross-find_interence-NUM-questions.txt,Genetics,NUM,Apply,Procedural
+bbq-flies-3_point_test_cross-one_gene_distance-MC-questions.txt,Genetics,MC,Apply,Procedural
+bbq-flies-3_point_test_cross-one_gene_distance-NUM-questions.txt,Genetics,NUM,Apply,Procedural
+bbq-flies-3_point_test_cross-which_genotypes-DOUBLE-questions.txt,Genetics,MA,Apply,Procedural
+bbq-flies-3_point_test_cross-which_genotypes-GENES-questions.txt,Genetics,MA,Apply,Procedural
+bbq-flies-3_point_test_cross-which_genotypes-PARENTAL-questions.txt,Genetics,MA,Analyze,Procedural
+bbq-flies-4_point_test-cross_gene_map-distances_plus-questions.txt,Genetics,MULTI_FIB,Apply,Procedural
 bbq-free_energy_keq_relationship-questions.txt,Biochemistry,MC,Understand,Conceptual
 bbq-fret_overlap_colors-questions.txt,Other,MC,Apply,Conceptual
 bbq-fret_permute_colors-questions.txt,Other,MC,Apply,Conceptual
@@ -291,6 +327,7 @@ bbq-gene_tree_matches_plus-MC-with_hint-DIFFERENT_mode-EASY_level-questions.txt,
 bbq-gene_tree_matches_plus-MC-with_hint-DIFFERENT_mode-MEDIUM_level-questions.txt,Genetics,MC,Analyze,Conceptual
 bbq-gene_tree_matches_plus-MC-with_hint-SAME_mode-EASY_level-questions.txt,Genetics,MC,Analyze,Procedural
 bbq-gene_tree_matches_plus-MC-with_hint-SAME_mode-MEDIUM_level-questions.txt,Genetics,MC,Analyze,Procedural
+bbq-generic_drug_exposure_ranges-MC-questions.txt,Biotechnology,MC,Evaluate,Procedural
 bbq-gibbs_free_energy_equation_symbols-questions.txt,Biochemistry,Matching,Remember,Factual
 bbq-hardy_weinberg_mc_type-questions.txt,Genetics,MC,Understand,Conceptual
 bbq-hardy_weinberg_numeric-NUM-5_choices-questions.txt,Genetics,NUM,Apply,Procedural
@@ -300,6 +337,7 @@ bbq-hla_genotype-2_markers-black-questions.txt,Genetics,MC,Apply,Conceptual
 bbq-hla_genotype-3_markers-color-questions.txt,Genetics,MC,Apply,Conceptual
 bbq-hypothesis_statement_errors-hypotheses_partner-questions.txt,Biostatistics,MC,Evaluate,Conceptual
 bbq-inverse_pcr_design-len_15-questions.txt,Laboratory; Molecular Biology,MC,Apply,Procedural
+bbq-inversion_meiosis-questions.txt,Genetics,MA,Apply,Conceptual
 bbq-ionic_bond_amino_acids-questions.txt,Biochemistry,MC,Understand,Conceptual
 bbq-isoelectric_one_protein-questions.txt,Biochemistry; Biotechnology,MC,Apply,Conceptual
 bbq-isoelectric_two_proteins-questions.txt,Biochemistry,MC,Apply,Conceptual
@@ -344,6 +382,7 @@ bbq-pascal_triangle-MC-questions.txt,Genetics,MC,Apply,Procedural
 bbq-pcr_design-36_bp-9_primer-questions.txt,Laboratory; Molecular Biology,MC,Apply,Procedural
 bbq-pcr_design-9_bp-6_primer-questions.txt,Biotechnology,MC,Apply,Procedural
 bbq-percent_dilution_aliquot_numeric-questions.txt,Laboratory,NUM,Apply,Procedural
+bbq-pfas_filter_fate-MC-questions.txt,Biotechnology,MC,Understand,Conceptual
 bbq-ph_h_concentration_ratio-questions.txt,Biochemistry,MC,Apply,Procedural
 bbq-photosynthetic_light_pigments-questions.txt,Biochemistry,MC,Apply,Conceptual
 bbq-pipet_size_mc-questions.txt,Laboratory,MC,Apply,Procedural
@@ -372,36 +411,26 @@ bbq-solution-mass_vol-numeric-questions.txt,Laboratory,NUM,Apply,Procedural
 bbq-solution-molarity-mol_weight-numeric-questions.txt,Laboratory,NUM,Apply,Procedural
 bbq-solution-vol_vol-numeric-questions.txt,Laboratory,NUM,Apply,Procedural
 bbq-tetrad_ordered-centromere_distance-MC-questions.txt,Genetics,MC,Apply,Procedural
-bbq-tetrad_unordered_three_gene-distances_plus-questions.txt,Genetics,MULTI_FIB,Apply,Procedural
-bbq-tetrad_unordered_three_gene-find_one_distance-MC-5_choices-questions.txt,Genetics,MC,Apply,Procedural
-bbq-tetrad_unordered_two_gene-find_distance-MC-6_choices-questions.txt,Genetics,MC,Apply,Procedural
-bbq-tetrad_unordered_two_gene-test_linkage-questions.txt,Genetics,MC,Apply,Procedural
+bbq-tetrad_ordered-centromere_distance-NUM-questions.txt,Genetics,NUM,Apply,Procedural
+bbq-tetrad_unordered_2_gene-find_distance-MC-6_choices-questions.txt,Genetics,MC,Apply,Procedural
+bbq-tetrad_unordered_2_gene-find_distance-NUM-questions.txt,Genetics,NUM,Apply,Procedural
+bbq-tetrad_unordered_2_gene-test_linkage-questions.txt,Genetics,MC,Apply,Procedural
+bbq-tetrad_unordered_3_gene-distances_plus-questions.txt,Genetics,MULTI_FIB,Apply,Procedural
+bbq-tetrad_unordered_3_gene-find_one_distance-MC-5_choices-questions.txt,Genetics,MC,Apply,Procedural
+bbq-tetrad_unordered_3_gene-find_one_distance-NUM-questions.txt,Genetics,NUM,Apply,Procedural
+bbq-tetrad_unordered_4_gene-distances_plus-questions.txt,Genetics,MULTI_FIB,,
 bbq-tetrapeptide_net_charge-tetrapeptide_net_charge-5_choices-questions.txt,Biochemistry,MC,Apply,Procedural
 bbq-thermodynamics_law_statements-questions.txt,Biochemistry,MC,Remember,Conceptual
 bbq-thermodynamics_system_laws-questions.txt,Biochemistry,MC,Remember,Conceptual
-bbq-three-point_test_cross-distances_plus-questions.txt,Genetics,MULTI_FIB,Apply,Procedural
-bbq-three-point_test_cross-find_interence-MC-6_choices-questions.txt,Genetics,MC,Apply,Procedural
-bbq-three-point_test_cross-find_interence-NUM-questions.txt,Genetics,NUM,Apply,Procedural
-bbq-three-point_test_cross-one_gene_distance-MC-questions.txt,Genetics,MC,Apply,Procedural
-bbq-three-point_test_cross-one_gene_distance-NUM-questions.txt,Genetics,NUM,Apply,Procedural
-bbq-three-point_test_cross-which_genotypes-DOUBLE-questions.txt,Genetics,MA,Apply,Procedural
-bbq-three-point_test_cross-which_genotypes-GENES-questions.txt,Genetics,MA,Apply,Procedural
-bbq-three-point_test_cross-which_genotypes-PARENTAL-questions.txt,Genetics,MA,Analyze,Procedural
 bbq-titration_pI-questions.txt,Biochemistry,MC,Apply,Procedural
 bbq-translate_genetic_code-10_aa-questions.txt,Biochemistry; Molecular Biology,FiB,Apply,Procedural
 bbq-translate_genetic_code-MC-5_aa-5_choices-questions.txt,Biotechnology,MC,Apply,Procedural
 bbq-translocation_meiosis_gametes-questions.txt,Genetics,MA,Apply,Conceptual
-bbq-two-point_test_cross-cis-trans-MC-questions.txt,Genetics,MC,Analyze,Conceptual
-bbq-two-point_test_cross-distance-MC-6_choices-questions.txt,Genetics,MC,Apply,Procedural
-bbq-two-point_test_cross-distance-NUM-questions.txt,Genetics,NUM,Apply,Procedural
-bbq-two-point_test_cross-which_genotypes-MA-PARENTAL-questions.txt,Genetics,MA,Analyze,Conceptual
-bbq-two-point_test_cross-which_genotypes-MA-RECOMBINANT-questions.txt,Genetics,MA,Analyze,Conceptual
+bbq-two_gene_dominance_probability-questions.txt,Genetics,MC,,
+bbq-two_gene_selected_offspring_bonus-questions.txt,Genetics,MC,,
 bbq-unique_cross_genotypes-genotypes-with_hint-4_genes-questions.txt,Genetics,MC,Apply,Procedural
-bbq-unique_cross_genotypes-with_hint-4_genes-questions.txt,Genetics,MC,Apply,Procedural
 bbq-unique_cross_phenotypes-phenotypes-with_hint-4_genes-questions.txt,Genetics,MC,Apply,Procedural
-bbq-unique_cross_phenotypes-with_hint-4_genes-questions.txt,Genetics,MC,Apply,Procedural
 bbq-unique_gametes-gametes-with_hint-4_genes-parent_1-questions.txt,Genetics,MC,Apply,Procedural
-bbq-unique_gametes-with_hint-4_genes-questions.txt,Genetics,MC,Apply,Procedural
 bbq-which_amino_acid-FIB-questions.txt,Biochemistry,FiB,Understand,Factual
 bbq-which_amino_acid-MC-7_choices-questions.txt,Biochemistry,MC,Understand,Factual
 bbq-which_hydrophobic-simple-questions.txt,Biochemistry,MC,Understand,Conceptual

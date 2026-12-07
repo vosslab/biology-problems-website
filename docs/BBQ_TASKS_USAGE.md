@@ -102,14 +102,12 @@ or `--max-questions`).
 
 ## CSV format
 
-- Columns: `subject,topic,script,flags,input,notes` (optional: `output`).
+- Columns: `subject,topic,script,flags,input,notes` with optional `program` and
+  `section` columns.
 - The `topic` cell must use a per-subject alias when one is defined in
   `topics_metadata.yml`; otherwise, use the canonical `topicNN` key.
-- Output files are auto-detected from newly generated
-  `bbq-<script_name>*-problems.txt` files and moved to the matching
-  `site_docs/<subject>/<topicNN>/` directory.
-- If auto-detection is ambiguous, add an `output` column with a full or
-  relative path.
+- The generator determines its output filename. The runner moves that unchanged
+  filename to the matching `site_docs/<subject>/<topicNN>/` directory.
 - `script` can be a full path, a relative path, or a configured script alias.
 - `flags` holds extra CLI flags. `input` supplies a required input file and is
   added as `-y` by default.

@@ -4,6 +4,7 @@
 
 ### Additions and New Features
 
+- Add a mixed paracentric and pericentric inversion meiosis bank to Chromosomal Disorders.
 - Group the Chromosomal Disorders topic into five sections with jump links and
   expandable problem sets. Use optional task CSV assignments and topic metadata
   to organize other topics. Preserve saved links to individual banks and downloads.
@@ -20,6 +21,9 @@
 
 ### Fixes and Maintenance
 
+- Reject `output` and `output_file` columns in task CSVs. Use the generator's
+  filename for each bank, including the four deletion-mapping variants.
+- Use normal output discovery for all four deletion-mapping banks, with no separate filename query.
 - Update the Chromosomal Disorders task registry for the consolidated BPQ
   chromosome-visualization generators and refresh generated source provenance.
 - Remove the horse coat inheritance bank and its site references pending revision.

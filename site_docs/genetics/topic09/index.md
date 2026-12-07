@@ -4,7 +4,7 @@
 
 # 9: Chromosomal Disorders
 
-Students interpret karyotypes and chromosome bands, classify chromosome alterations, map gene order from deletion and complementation evidence, and predict chromosome counts and translocation outcomes.
+Students interpret karyotypes and chromosome bands, classify chromosome alterations, map genes from deletion and complementation evidence, and predict chromosome counts and the products of inversions and translocations.
 
 **LibreTexts reference:** [Chapter 9: Chromosomal Disorders](https://bio.libretexts.org/Courses/Roosevelt_University/Advanced_Genetics:_Mechanisms_of_Inheritance_and_Analysis/09:_Chromosomal_Disorders) <a href="https://bio.libretexts.org/Courses/Roosevelt_University/Advanced_Genetics:_Mechanisms_of_Inheritance_and_Analysis/09:_Chromosomal_Disorders" target="_blank" rel="noopener" aria-label="LibreTexts Chapter 9" title="Open LibreTexts chapter"><img src="/assets/images/libretexts.png" alt="LibreTexts" class="lt-icon"></a>
 
@@ -25,7 +25,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 ## 9.1 Chromosome Structure and Alterations {#chapter-section-chromosome-structure tabindex=-1}
 
 <details class="topic-section-banks" markdown="1" open>
-<summary aria-label="9.1 Chromosome Structure and Alterations, 7 problem sets">7 problem sets</summary>
+<summary aria-label="9.1 Chromosome Structure and Alterations, 8 problem sets">8 problem sets</summary>
 
 <section class="problem-set" markdown="1" aria-labelledby="chromosome-structure-alterations-from-descriptions">
 
@@ -199,6 +199,30 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 </section>
 
+<section class="problem-set" markdown="1" aria-labelledby="gametes-and-crossover-products-from-chromosomal-inversions">
+
+### 9.1.8 Gametes and Crossover Products from Chromosomal Inversions {#gametes-and-crossover-products-from-chromosomal-inversions}
+
+<div id="inversion_meiosis-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-inversion_meiosis-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-inversion_meiosis-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-inversion_meiosis.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-inversion_meiosis-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-inversion_meiosis.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-inversion_meiosis-questions.txt" data-format="human_readable" data-filename="human_readable-inversion_meiosis.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-inversion_meiosis-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-ma" title="Multiple Answer">MA</abbr></span>
+<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Conceptual" title="Knowledge of categories, principles, theories, models, and how they relate.">Conceptual <span class="bloom-level">&#10113;</span></span></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
 </details>
 
 </section>
@@ -340,9 +364,9 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 <details class="topic-section-banks" markdown="1" open>
 <summary aria-label="9.3 Deletion Mapping, 4 problem sets">4 problem sets</summary>
 
-<section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-mutants-easy-4-genes-random-labels-deletion-table">
+<section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-maps-and-complementation-tests-4-genes">
 
-### 9.3.1 Gene Order from Deletion Mutants (Easy, 4 Genes, Random Labels, Deletion Table) {#gene-order-from-deletion-mutants-easy-4-genes-random-labels-deletion-table}
+### 9.3.1 Gene Order from Deletion Maps and Complementation Tests (4 Genes) {#gene-order-from-deletion-maps-and-complementation-tests-4-genes}
 
 <div id="deletion_mutant_random-04_genes-complementation-MC-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-deletion_mutant_random-04_genes-complementation-MC-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -356,7 +380,6 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 <div class="qpm-selftest" data-bbq="bbq-deletion_mutant_random-04_genes-complementation-MC-questions.txt">
 <div class="selftest-question-header selftest-question-placeholder">
 <span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Analyze" title="Separate material into parts and identify their relationships and overall structure.">Analyze <span class="bloom-level">&#10115;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Procedural" title="Knowledge of subject-specific skills, algorithms, techniques, methods, and when to use them.">Procedural <span class="bloom-level">&#10114;</span></span></span>
 </div>
   <div class="selftest-reroll-content"></div>
 </div>
@@ -364,9 +387,9 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 </section>
 
-<section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-mutants-rigorous-6-genes-random-labels-deletion-table">
+<section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-maps-and-complementation-tables-6-genes-mctitle">
 
-### 9.3.2 Gene Order from Deletion Mutants (Rigorous, 6 Genes, Random Labels, Deletion Table) {#gene-order-from-deletion-mutants-rigorous-6-genes-random-labels-deletion-table}
+### 9.3.2 Gene Order from Deletion Maps and Complementation Tables (6 Genes, MC)&lt;/title&gt; {#gene-order-from-deletion-maps-and-complementation-tables-6-genes-mctitle}
 
 <div id="deletion_mutant_random-06_genes-complementation-MC-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-deletion_mutant_random-06_genes-complementation-MC-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -380,7 +403,6 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 <div class="qpm-selftest" data-bbq="bbq-deletion_mutant_random-06_genes-complementation-MC-questions.txt">
 <div class="selftest-question-header selftest-question-placeholder">
 <span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Analyze" title="Separate material into parts and identify their relationships and overall structure.">Analyze <span class="bloom-level">&#10115;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Procedural" title="Knowledge of subject-specific skills, algorithms, techniques, methods, and when to use them.">Procedural <span class="bloom-level">&#10114;</span></span></span>
 </div>
   <div class="selftest-reroll-content"></div>
 </div>
@@ -388,9 +410,9 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 </section>
 
-<section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-mutants-bonus-12-genes-random-labels-deletion-table">
+<section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-maps-and-complementation-tests-12-genes">
 
-### 9.3.3 Gene Order from Deletion Mutants (Bonus, 12 Genes, Random Labels, Deletion Table) {#gene-order-from-deletion-mutants-bonus-12-genes-random-labels-deletion-table}
+### 9.3.3 Gene Order from Deletion Maps and Complementation Tests (12 Genes) {#gene-order-from-deletion-maps-and-complementation-tests-12-genes}
 
 <div id="deletion_mutant_random-12_genes-complementation-FIB-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-deletion_mutant_random-12_genes-complementation-FIB-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -404,7 +426,6 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 <div class="qpm-selftest" data-bbq="bbq-deletion_mutant_random-12_genes-complementation-FIB-questions.txt">
 <div class="selftest-question-header selftest-question-placeholder">
 <span class="question-type-badges"><abbr class="question-type question-type-fib" title="Fill in the Blank">FiB</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Analyze" title="Separate material into parts and identify their relationships and overall structure.">Analyze <span class="bloom-level">&#10115;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Procedural" title="Knowledge of subject-specific skills, algorithms, techniques, methods, and when to use them.">Procedural <span class="bloom-level">&#10114;</span></span></span>
 </div>
   <div class="selftest-reroll-content"></div>
 </div>
@@ -412,9 +433,9 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 </section>
 
-<section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-mutants-medium-5-6-genes-word-labels-deletion-table">
+<section class="problem-set" markdown="1" aria-labelledby="gene-order-from-deletion-maps-and-complementation-tests-5-6-genes-with-word-hint">
 
-### 9.3.4 Gene Order from Deletion Mutants (Medium, 5-6 Genes, Word Labels, Deletion Table) {#gene-order-from-deletion-mutants-medium-5-6-genes-word-labels-deletion-table}
+### 9.3.4 Gene Order from Deletion Maps and Complementation Tests (5-6 Genes, With Word Hint) {#gene-order-from-deletion-maps-and-complementation-tests-5-6-genes-with-word-hint}
 
 <div id="deletion_mutant_words-05-06_genes-complementation-FIB-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-deletion_mutant_words-05-06_genes-complementation-FIB-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -428,7 +449,6 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 <div class="qpm-selftest" data-bbq="bbq-deletion_mutant_words-05-06_genes-complementation-FIB-questions.txt">
 <div class="selftest-question-header selftest-question-placeholder">
 <span class="question-type-badges"><abbr class="question-type question-type-fib" title="Fill in the Blank">FiB</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Analyze" title="Separate material into parts and identify their relationships and overall structure.">Analyze <span class="bloom-level">&#10115;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Procedural" title="Knowledge of subject-specific skills, algorithms, techniques, methods, and when to use them.">Procedural <span class="bloom-level">&#10114;</span></span></span>
 </div>
   <div class="selftest-reroll-content"></div>
 </div>
