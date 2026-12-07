@@ -2567,14 +2567,6 @@
     "source_path": "problems/inheritance-problems/epistasis/epistasis_test_cross.py",
     "source_updated": "2026-10-13"
   },
-  "genetics/topic05/bbq-horse_coat_pattern_inference-questions.txt": {
-    "output_fingerprint": "7fd0d39f67dc16fc1ceaed0982684b663342fca2c3ea888e15590976a8742aa1",
-    "source_commit": null,
-    "source_fingerprint": "9248a326502cd899e1b211e77538eecd85225356eb794f4670ee85002c809abf",
-    "source_id": "4abb0facac28592c814dcbf00e0cfbed2246472e:problems/inheritance-problems/horse_coat_pattern_inference.py",
-    "source_path": "problems/inheritance-problems/horse_coat_pattern_inference.py",
-    "source_updated": null
-  },
   "genetics/topic05/bbq-lethal_allele_survival-questions.txt": {
     "output_fingerprint": "c9c47a7cfbac3cf1dbd02b37341c61afa9305c7a75c2b05e53ebede0a11118c9",
     "source_commit": "bd221d81a63406cf867b4cb1f9d4c2420b87f03c",

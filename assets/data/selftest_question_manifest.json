@@ -2207,13 +2207,6 @@
     },
     {
       "pagePath": "genetics/topic05/index.md",
-      "questionId": "bbq-horse_coat_pattern_inference-questions.txt",
-      "subjectKey": "genetics",
-      "topicKey": "topic05",
-      "topicTitle": "Gene Interactions"
-    },
-    {
-      "pagePath": "genetics/topic05/index.md",
       "questionId": "bbq-lethal_allele_survival-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic05",

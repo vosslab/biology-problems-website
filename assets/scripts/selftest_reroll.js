@@ -257,6 +257,8 @@
 			}
 			if (!task.elapsed || !task.ready) { return; }
 			advancement = null;
+			var section = next.host.closest("details.topic-section-banks");
+			if (section) { section.open = true; }
 			showBody(next, true);
 			next.host.focus({ preventScroll: true });
 			var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

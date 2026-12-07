@@ -414,7 +414,7 @@
   background: var(--md-default-bg-color);
 }}
 
-@scope (:root) to (.selftest-reroll-content) {.topic-page > .problem-set:nth-of-type(even){
+@scope (:root) to (.selftest-reroll-content) {.topic-page > .problem-set:nth-of-type(even),.topic-section > .problem-set:nth-of-type(even),.topic-section-banks > .problem-set:nth-of-type(even){
   --problem-set-border-color: #388e55;
 }}
 
@@ -429,8 +429,76 @@
   border-radius: 0.6rem;
 }}
 
-@scope (:root) to (.selftest-reroll-content) {.topic-page .problem-set > h2{
+@scope (:root) to (.selftest-reroll-content) {.topic-page .problem-set > :is(h2, h3){
   margin: 0 0 0.35rem;
+}}
+
+@scope (:root) to (.selftest-reroll-content) {.topic-page .topic-contents{
+  margin-block: 0.75rem 1rem;
+}}
+
+@scope (:root) to (.selftest-reroll-content) {.md-typeset .topic-page .topic-contents :is(ol, li){
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}}
+
+@scope (:root) to (.selftest-reroll-content) {.md-typeset .topic-contents a{
+  display: inline-flex;
+  align-items: baseline;
+  column-gap: 0.45em;
+  min-block-size: 24px;
+  color: var(--md-default-fg-color);
+  text-decoration: underline;
+  text-underline-offset: 0.14em;
+}}
+
+@scope (:root) to (.selftest-reroll-content) {.topic-contents a > span{
+  font-variant-numeric: tabular-nums;
+}}
+
+@scope (:root) to (.selftest-reroll-content) {.topic-page .topic-section{
+  margin-block: 0.85rem;
+}}
+
+@scope (:root) to (.selftest-reroll-content) {.topic-page .topic-section > h2{
+  margin: 0 0 0.15rem;
+}}
+
+@scope (:root) to (.selftest-reroll-content) {.topic-page .topic-section-banks{
+  margin: 0;
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}}
+
+@scope (:root) to (.selftest-reroll-content) {.topic-page .topic-section-banks > summary{
+  display: list-item;
+  margin: 0;
+  padding: 0.25rem 0;
+  list-style: revert;
+  list-style-position: inside;
+  border: 0;
+  background: transparent;
+  color: var(--md-default-fg-color);
+  font-size: 0.72rem;
+  font-weight: 400;
+  cursor: pointer;
+}}
+
+@scope (:root) to (.selftest-reroll-content) {.topic-page .topic-section-banks[open] > summary{
+  margin-bottom: 0.5rem;
+}}
+
+@scope (:root) to (.selftest-reroll-content) {.topic-page .topic-section-banks > summary::before,.topic-page .topic-section-banks > summary::after{
+  content: none;
+}}
+
+@scope (:root) to (.selftest-reroll-content) {.topic-page :is(.topic-section > h2, .problem-set > h3, .topic-section .button-container){
+  scroll-margin-top: 4rem;
 }}
 
 @media screen and (max-width: 600px) {
