@@ -758,6 +758,8 @@ bbq-two_gene_dominance_probability-questions.txt: Two-Gene Phenotype Probabiliti
   with Incomplete Dominance and Codominance (MC)
 bbq-two_gene_selected_offspring_bonus-questions.txt: Offspring Phenotype Probabilities
   After Selection for Brightness (Bonus, MC)
+bbq-unequal_crossover_duplication_meiosis-questions.txt: Chromatid Products of Unequal
+  Crossing Over in Tandem Repeats (MA)
 bbq-unique_cross_genotypes-genotypes-with_hint-4_genes-questions.txt: Unique Offspring
   Genotype Counts from Parental Genotypes (4 Genes, With Hint, MC)
 bbq-unique_cross_phenotypes-phenotypes-with_hint-4_genes-questions.txt: Offspring
@@ -814,4 +816,4 @@ bbq-x_linked_reciprocal_cross-questions.txt: X-Linked Eye Color Inheritance (MC)
 bbq-x_linked_tortoiseshell-questions.txt: X-Linked Coat Color Probability (MC)
 bbq-z_score_google_sheet-questions.txt: Z-Scores in Google Sheets (MC)
 bbq-z_score_table_interp-questions.txt: Biodiversity Comparisons Using Z-Scores (MC)
-last edit: Mon Dec  7 10:28:00 2026
+last edit: Mon Dec  7 13:51:13 2026
