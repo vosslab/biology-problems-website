@@ -272,10 +272,10 @@ bbq-convert_Fischer_to_Haworth-MC-with_hint-FURAN-5_choices-questions.txt: Apply
 bbq-convert_Fischer_to_Haworth-MC-with_hint-PYRAN-5_choices-questions.txt: Apply, Procedural
 bbq-convert_Haworth_to_Fischer-MC-with_hint-FURAN-5_choices-questions.txt: Apply, Procedural
 bbq-convert_Haworth_to_Fischer-MC-with_hint-PYRAN-5_choices-questions.txt: Apply, Procedural
-bbq-cytogenetic_notation-aneuploidy-5_choices-questions.txt: Understand, Factual
-bbq-cytogenetic_notation-band_order-5_choices-questions.txt: Apply, Factual
-bbq-cytogenetic_notation-disorders-5_choices-questions.txt: Apply, Procedural
-bbq-cytogenetic_notation-rearrangements-questions.txt: Understand, Factual
+bbq-cyto_aneuploidy_karyotype-5_choices-questions.txt: Understand, Factual
+bbq-cyto_band_proximity-5_choices-questions.txt: Apply, Factual
+bbq-cyto_disorder_karyotypes-5_choices-questions.txt: Apply, Procedural
+bbq-cyto_rearrangement_karyotypes-questions.txt: Understand, Factual
 bbq-deletion_mutant_random-04_genes-complementation-MC-questions.txt: Analyze, Procedural
 bbq-deletion_mutant_random-06_genes-complementation-MC-questions.txt: Analyze, Procedural
 bbq-deletion_mutant_random-12_genes-complementation-FIB-questions.txt: Analyze, Procedural

@@ -13,14 +13,14 @@ Rubric versions: {}.
 
 ## Overall
 
-Classified: 455; unavailable: 5.
+Classified: 451; unavailable: 16.
 
 | Cognitive process | Factual | Conceptual | Procedural | Metacognitive |
 | --- | --- | --- | --- | --- |
-| Remember | 113 (24.8%) | 63 (13.8%) | 3 (0.7%) | 0 (0.0%) |
-| Understand | 8 (1.8%) | 57 (12.5%) | 1 (0.2%) | 0 (0.0%) |
-| Apply | 5 (1.1%) | 41 (9.0%) | 128 (28.1%) | 0 (0.0%) |
-| Analyze | 0 (0.0%) | 11 (2.4%) | 21 (4.6%) | 0 (0.0%) |
+| Remember | 113 (25.1%) | 63 (14.0%) | 3 (0.7%) | 0 (0.0%) |
+| Understand | 8 (1.8%) | 57 (12.6%) | 1 (0.2%) | 0 (0.0%) |
+| Apply | 5 (1.1%) | 41 (9.1%) | 128 (28.4%) | 0 (0.0%) |
+| Analyze | 0 (0.0%) | 11 (2.4%) | 17 (3.8%) | 0 (0.0%) |
 | Evaluate | 0 (0.0%) | 1 (0.2%) | 3 (0.7%) | 0 (0.0%) |
 | Create | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
 
@@ -65,15 +65,15 @@ Classified: 69; unavailable: 0.
 
 ## Question type: MC
 
-Classified: 172; unavailable: 3.
+Classified: 170; unavailable: 10.
 
 | Cognitive process | Factual | Conceptual | Procedural | Metacognitive |
 | --- | --- | --- | --- | --- |
 | Remember | 2 (1.2%) | 5 (2.9%) | 0 (0.0%) | 0 (0.0%) |
-| Understand | 5 (2.9%) | 29 (16.9%) | 0 (0.0%) | 0 (0.0%) |
-| Apply | 4 (2.3%) | 29 (16.9%) | 73 (42.4%) | 0 (0.0%) |
-| Analyze | 0 (0.0%) | 7 (4.1%) | 14 (8.1%) | 0 (0.0%) |
-| Evaluate | 0 (0.0%) | 1 (0.6%) | 3 (1.7%) | 0 (0.0%) |
+| Understand | 5 (2.9%) | 29 (17.1%) | 0 (0.0%) | 0 (0.0%) |
+| Apply | 4 (2.4%) | 29 (17.1%) | 73 (42.9%) | 0 (0.0%) |
+| Analyze | 0 (0.0%) | 7 (4.1%) | 12 (7.1%) | 0 (0.0%) |
+| Evaluate | 0 (0.0%) | 1 (0.6%) | 3 (1.8%) | 0 (0.0%) |
 | Create | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
 
 ## Question type: NUM
@@ -91,7 +91,7 @@ Classified: 33; unavailable: 0.
 
 ## Question type: MA
 
-Classified: 25; unavailable: 1.
+Classified: 25; unavailable: 3.
 
 | Cognitive process | Factual | Conceptual | Procedural | Metacognitive |
 | --- | --- | --- | --- | --- |
@@ -104,14 +104,14 @@ Classified: 25; unavailable: 1.
 
 ## Question type: FiB
 
-Classified: 12; unavailable: 0.
+Classified: 10; unavailable: 2.
 
 | Cognitive process | Factual | Conceptual | Procedural | Metacognitive |
 | --- | --- | --- | --- | --- |
 | Remember | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
-| Understand | 1 (8.3%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
-| Apply | 1 (8.3%) | 0 (0.0%) | 7 (58.3%) | 0 (0.0%) |
-| Analyze | 0 (0.0%) | 1 (8.3%) | 2 (16.7%) | 0 (0.0%) |
+| Understand | 1 (10.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
+| Apply | 1 (10.0%) | 0 (0.0%) | 7 (70.0%) | 0 (0.0%) |
+| Analyze | 0 (0.0%) | 1 (10.0%) | 0 (0.0%) | 0 (0.0%) |
 | Evaluate | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
 | Create | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
 
@@ -156,14 +156,14 @@ Classified: 4; unavailable: 0.
 
 ## Subject: Genetics
 
-Classified: 155; unavailable: 5.
+Classified: 151; unavailable: 16.
 
 | Cognitive process | Factual | Conceptual | Procedural | Metacognitive |
 | --- | --- | --- | --- | --- |
-| Remember | 23 (14.8%) | 8 (5.2%) | 1 (0.6%) | 0 (0.0%) |
-| Understand | 3 (1.9%) | 20 (12.9%) | 0 (0.0%) | 0 (0.0%) |
-| Apply | 2 (1.3%) | 20 (12.9%) | 55 (35.5%) | 0 (0.0%) |
-| Analyze | 0 (0.0%) | 4 (2.6%) | 17 (11.0%) | 0 (0.0%) |
+| Remember | 23 (15.2%) | 8 (5.3%) | 1 (0.7%) | 0 (0.0%) |
+| Understand | 3 (2.0%) | 20 (13.2%) | 0 (0.0%) | 0 (0.0%) |
+| Apply | 2 (1.3%) | 20 (13.2%) | 55 (36.4%) | 0 (0.0%) |
+| Analyze | 0 (0.0%) | 4 (2.6%) | 13 (8.6%) | 0 (0.0%) |
 | Evaluate | 0 (0.0%) | 0 (0.0%) | 2 (1.3%) | 0 (0.0%) |
 | Create | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
 
@@ -255,18 +255,29 @@ Examples are filenames, not additional counts or reference labels.
 - Understand / Factual (8): `bbq-TFMS-english_palindromes-questions.txt`, `bbq-WOMC-protein_v_dna_gels-questions.txt`
 - Understand / Conceptual (57): `bbq-MATCH-biotech_vs_improved-questions.txt`, `bbq-MATCH-bond_types-questions.txt`
 - Understand / Procedural (1): `bbq-MATCH-selecting_statistical_tests-questions.txt`
-- Apply / Factual (5): `bbq-blood_type_agglutination_test-questions.txt`, `bbq-cytogenetic_notation-band_order-5_choices-questions.txt`
+- Apply / Factual (5): `bbq-blood_type_agglutination_test-questions.txt`, `bbq-cyto_band_proximity-5_choices-questions.txt`
 - Apply / Conceptual (41): `bbq-MATCH-monohybrid_cross_genotype-questions.txt`, `bbq-WOMC-monohybrid_cross_genotype-questions.txt`
 - Apply / Procedural (128): `bbq-D_to_L_Fischer_configuration-MC-with_hint-5_choices-questions.txt`, `bbq-D_to_L_Haworth_configuration-MC-with_hint-5_choices-questions.txt`
 - Analyze / Conceptual (11): `bbq-ORDER-glycolysis-11_items-questions.txt`, `bbq-SEQUENCEMC-glycolysis-11_items-questions.txt`
-- Analyze / Procedural (21): `bbq-ORDER-animal_cloning-4_items-questions.txt`, `bbq-ORDER-microbial_16s_survey-6_items-questions.txt`
+- Analyze / Procedural (17): `bbq-ORDER-animal_cloning-4_items-questions.txt`, `bbq-ORDER-microbial_16s_survey-6_items-questions.txt`
 - Evaluate / Conceptual (1): `bbq-hypothesis_statement_errors-hypotheses_partner-questions.txt`
 - Evaluate / Procedural (3): `bbq-chi2-find_errors-questions.txt`, `bbq-chi2-test_hardy_weinberg-questions.txt`
 
 ## Unavailable classifications
 
-- `bbq-cytogenetic_notation-sub-band_notation-questions.txt`
-- `bbq-inversion_meiosis-questions.txt`
+- `bbq-chromosome_banding-questions.txt`
+- `bbq-chromosome_false_color_banding-questions.txt`
+- `bbq-cyto_aneuploidy_vs_polyploidy-questions.txt`
+- `bbq-cyto_band_label_parts-questions.txt`
+- `bbq-cyto_gamete_fusion_zygote_count-questions.txt`
+- `bbq-cyto_nondisjunction_from_gamete_counts-questions.txt`
+- `bbq-deletion_gene_mapping-12_genes-words-FIB-questions.txt`
+- `bbq-deletion_gene_mapping-EASY-MC-questions.txt`
+- `bbq-deletion_gene_mapping-MEDIUM-words-FIB-questions.txt`
+- `bbq-deletion_gene_mapping-RIGOROUS-MC-questions.txt`
+- `bbq-inversion_meiosis-para-questions.txt`
+- `bbq-inversion_meiosis-peri-questions.txt`
 - `bbq-tetrad_unordered_4_gene-distances_plus-questions.txt`
 - `bbq-two_gene_dominance_probability-questions.txt`
 - `bbq-two_gene_selected_offspring_bonus-questions.txt`
+- `bbq-unequal_crossover_duplication_meiosis-questions.txt`

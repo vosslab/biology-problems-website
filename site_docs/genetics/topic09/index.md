@@ -17,7 +17,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 <li><a href="#chapter-section-deletion-mapping"><span>9.3</span> Deletion Mapping</a></li>
 <li><a href="#chapter-section-inversions"><span>9.4</span> Chromosomal Inversions</a></li>
 <li><a href="#chapter-section-translocations"><span>9.5</span> Chromosomal Translocations</a></li>
-<li><a href="#chapter-section-polyploidy"><span>9.6</span> Polyploidy</a></li>
+<li><a href="#chapter-section-polyploidy"><span>9.6</span> Ploidy and Chromosome Number Changes</a></li>
 </ol>
 </nav>
 
@@ -26,7 +26,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 ## 9.1 Chromosome Structure and Alterations {#chapter-section-chromosome-structure tabindex=-1}
 
 <details class="topic-section-banks" markdown="1" open>
-<summary aria-label="9.1 Chromosome Structure and Alterations, 8 problem sets">8 problem sets</summary>
+<summary aria-label="9.1 Chromosome Structure and Alterations, 10 problem sets">10 problem sets</summary>
 
 <section class="problem-set" markdown="1" aria-labelledby="chromosome-structure-alterations-from-descriptions">
 
@@ -200,9 +200,55 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 </section>
 
+<section class="problem-set" markdown="1" aria-labelledby="homologous-chromosomes-from-giemsa-banding">
+
+### 9.1.8 Homologous Chromosomes from Giemsa Banding {#homologous-chromosomes-from-giemsa-banding}
+
+<div id="chromosome_banding-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-chromosome_banding-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-chromosome_banding-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-chromosome_banding.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-chromosome_banding-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-chromosome_banding.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-chromosome_banding-questions.txt" data-format="human_readable" data-filename="human_readable-chromosome_banding.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-chromosome_banding-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
+<section class="problem-set" markdown="1" aria-labelledby="homologous-chromosomes-from-giemsa-banding-false-color">
+
+### 9.1.9 Homologous Chromosomes from Giemsa Banding (False Color) {#homologous-chromosomes-from-giemsa-banding-false-color}
+
+<div id="chromosome_false_color_banding-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-chromosome_false_color_banding-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-chromosome_false_color_banding-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-chromosome_false_color_banding.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-chromosome_false_color_banding-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-chromosome_false_color_banding.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-chromosome_false_color_banding-questions.txt" data-format="human_readable" data-filename="human_readable-chromosome_false_color_banding.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-chromosome_false_color_banding-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
 <section class="problem-set" markdown="1" aria-labelledby="chromatid-products-of-unequal-crossing-over-in-tandem-repeats">
 
-### 9.1.8 Chromatid Products of Unequal Crossing Over in Tandem Repeats {#chromatid-products-of-unequal-crossing-over-in-tandem-repeats}
+### 9.1.10 Chromatid Products of Unequal Crossing Over in Tandem Repeats {#chromatid-products-of-unequal-crossing-over-in-tandem-repeats}
 
 <div id="unequal_crossover_duplication_meiosis-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-unequal_crossover_duplication_meiosis-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -238,88 +284,16 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 ### 9.2.1 Aneuploidy from Cytogenetic Notation {#aneuploidy-from-cytogenetic-notation}
 
-<div id="cytogenetic_notation-aneuploidy-5_choices-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-cytogenetic_notation-aneuploidy-5_choices-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-cytogenetic_notation-aneuploidy-5_choices-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-cytogenetic_notation-aneuploidy-5_choices.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-cytogenetic_notation-aneuploidy-5_choices-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-cytogenetic_notation-aneuploidy-5_choices.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-cytogenetic_notation-aneuploidy-5_choices-questions.txt" data-format="human_readable" data-filename="human_readable-cytogenetic_notation-aneuploidy-5_choices.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<div id="cyto_aneuploidy_karyotype-5_choices-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-cyto_aneuploidy_karyotype-5_choices-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-cyto_aneuploidy_karyotype-5_choices-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-cyto_aneuploidy_karyotype-5_choices.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-cyto_aneuploidy_karyotype-5_choices-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-cyto_aneuploidy_karyotype-5_choices.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-cyto_aneuploidy_karyotype-5_choices-questions.txt" data-format="human_readable" data-filename="human_readable-cyto_aneuploidy_karyotype-5_choices.html" aria-label="Generate Human-Readable">Human-Readable</button>
 <span class="qpm-package-status" role="status" aria-live="polite"></span>
 <progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
 </div>
 
-<div class="qpm-selftest" data-bbq="bbq-cytogenetic_notation-aneuploidy-5_choices-questions.txt">
-<div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Understand" title="Construct meaning by interpreting, classifying, summarizing, comparing, or explaining.">Understand <span class="bloom-level">&#10113;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Factual" title="Knowledge of basic elements, terminology, and specific details.">Factual <span class="bloom-level">&#10112;</span></span></span>
-</div>
-  <div class="selftest-reroll-content"></div>
-</div>
-
-
-</section>
-
-<section class="problem-set" markdown="1" aria-labelledby="proximal-and-distal-chromosome-bands">
-
-### 9.2.2 Proximal and Distal Chromosome Bands {#proximal-and-distal-chromosome-bands}
-
-<div id="cytogenetic_notation-band_order-5_choices-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-cytogenetic_notation-band_order-5_choices-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-cytogenetic_notation-band_order-5_choices-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-cytogenetic_notation-band_order-5_choices.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-cytogenetic_notation-band_order-5_choices-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-cytogenetic_notation-band_order-5_choices.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-cytogenetic_notation-band_order-5_choices-questions.txt" data-format="human_readable" data-filename="human_readable-cytogenetic_notation-band_order-5_choices.html" aria-label="Generate Human-Readable">Human-Readable</button>
-<span class="qpm-package-status" role="status" aria-live="polite"></span>
-<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
-</div>
-
-<div class="qpm-selftest" data-bbq="bbq-cytogenetic_notation-band_order-5_choices-questions.txt">
-<div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Factual" title="Knowledge of basic elements, terminology, and specific details.">Factual <span class="bloom-level">&#10112;</span></span></span>
-</div>
-  <div class="selftest-reroll-content"></div>
-</div>
-
-
-</section>
-
-<section class="problem-set" markdown="1" aria-labelledby="cytogenetic-notation-from-disorder-descriptions">
-
-### 9.2.3 Cytogenetic Notation from Disorder Descriptions {#cytogenetic-notation-from-disorder-descriptions}
-
-<div id="cytogenetic_notation-disorders-5_choices-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-cytogenetic_notation-disorders-5_choices-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-cytogenetic_notation-disorders-5_choices-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-cytogenetic_notation-disorders-5_choices.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-cytogenetic_notation-disorders-5_choices-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-cytogenetic_notation-disorders-5_choices.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-cytogenetic_notation-disorders-5_choices-questions.txt" data-format="human_readable" data-filename="human_readable-cytogenetic_notation-disorders-5_choices.html" aria-label="Generate Human-Readable">Human-Readable</button>
-<span class="qpm-package-status" role="status" aria-live="polite"></span>
-<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
-</div>
-
-<div class="qpm-selftest" data-bbq="bbq-cytogenetic_notation-disorders-5_choices-questions.txt">
-<div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Procedural" title="Knowledge of subject-specific skills, algorithms, techniques, methods, and when to use them.">Procedural <span class="bloom-level">&#10114;</span></span></span>
-</div>
-  <div class="selftest-reroll-content"></div>
-</div>
-
-
-</section>
-
-<section class="problem-set" markdown="1" aria-labelledby="chromosome-rearrangements-from-cytogenetic-notation">
-
-### 9.2.4 Chromosome Rearrangements from Cytogenetic Notation {#chromosome-rearrangements-from-cytogenetic-notation}
-
-<div id="cytogenetic_notation-rearrangements-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-cytogenetic_notation-rearrangements-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-cytogenetic_notation-rearrangements-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-cytogenetic_notation-rearrangements.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-cytogenetic_notation-rearrangements-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-cytogenetic_notation-rearrangements.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-cytogenetic_notation-rearrangements-questions.txt" data-format="human_readable" data-filename="human_readable-cytogenetic_notation-rearrangements.html" aria-label="Generate Human-Readable">Human-Readable</button>
-<span class="qpm-package-status" role="status" aria-live="polite"></span>
-<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
-</div>
-
-<div class="qpm-selftest" data-bbq="bbq-cytogenetic_notation-rearrangements-questions.txt">
+<div class="qpm-selftest" data-bbq="bbq-cyto_aneuploidy_karyotype-5_choices-questions.txt">
 <div class="selftest-question-header selftest-question-placeholder">
 <span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
 <span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Understand" title="Construct meaning by interpreting, classifying, summarizing, comparing, or explaining.">Understand <span class="bloom-level">&#10113;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Factual" title="Knowledge of basic elements, terminology, and specific details.">Factual <span class="bloom-level">&#10112;</span></span></span>
@@ -332,20 +306,92 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="problem-set" markdown="1" aria-labelledby="regions-bands-and-subdivisions-from-cytoband-labels">
 
-### 9.2.5 Regions, Bands, and Subdivisions from Cytoband Labels {#regions-bands-and-subdivisions-from-cytoband-labels}
+### 9.2.2 Regions, Bands, and Subdivisions from Cytoband Labels {#regions-bands-and-subdivisions-from-cytoband-labels}
 
-<div id="cytogenetic_notation-sub-band_notation-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-cytogenetic_notation-sub-band_notation-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-cytogenetic_notation-sub-band_notation-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-cytogenetic_notation-sub-band_notation.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-cytogenetic_notation-sub-band_notation-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-cytogenetic_notation-sub-band_notation.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-cytogenetic_notation-sub-band_notation-questions.txt" data-format="human_readable" data-filename="human_readable-cytogenetic_notation-sub-band_notation.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<div id="cyto_band_label_parts-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-cyto_band_label_parts-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-cyto_band_label_parts-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-cyto_band_label_parts.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-cyto_band_label_parts-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-cyto_band_label_parts.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-cyto_band_label_parts-questions.txt" data-format="human_readable" data-filename="human_readable-cyto_band_label_parts.html" aria-label="Generate Human-Readable">Human-Readable</button>
 <span class="qpm-package-status" role="status" aria-live="polite"></span>
 <progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
 </div>
 
-<div class="qpm-selftest" data-bbq="bbq-cytogenetic_notation-sub-band_notation-questions.txt">
+<div class="qpm-selftest" data-bbq="bbq-cyto_band_label_parts-questions.txt">
 <div class="selftest-question-header selftest-question-placeholder">
 <span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
+<section class="problem-set" markdown="1" aria-labelledby="proximal-and-distal-chromosome-bands">
+
+### 9.2.3 Proximal and Distal Chromosome Bands {#proximal-and-distal-chromosome-bands}
+
+<div id="cyto_band_proximity-5_choices-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-cyto_band_proximity-5_choices-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-cyto_band_proximity-5_choices-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-cyto_band_proximity-5_choices.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-cyto_band_proximity-5_choices-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-cyto_band_proximity-5_choices.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-cyto_band_proximity-5_choices-questions.txt" data-format="human_readable" data-filename="human_readable-cyto_band_proximity-5_choices.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-cyto_band_proximity-5_choices-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
+<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Factual" title="Knowledge of basic elements, terminology, and specific details.">Factual <span class="bloom-level">&#10112;</span></span></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
+<section class="problem-set" markdown="1" aria-labelledby="cytogenetic-notation-from-disorder-descriptions">
+
+### 9.2.4 Cytogenetic Notation from Disorder Descriptions {#cytogenetic-notation-from-disorder-descriptions}
+
+<div id="cyto_disorder_karyotypes-5_choices-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-cyto_disorder_karyotypes-5_choices-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-cyto_disorder_karyotypes-5_choices-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-cyto_disorder_karyotypes-5_choices.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-cyto_disorder_karyotypes-5_choices-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-cyto_disorder_karyotypes-5_choices.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-cyto_disorder_karyotypes-5_choices-questions.txt" data-format="human_readable" data-filename="human_readable-cyto_disorder_karyotypes-5_choices.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-cyto_disorder_karyotypes-5_choices-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
+<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Procedural" title="Knowledge of subject-specific skills, algorithms, techniques, methods, and when to use them.">Procedural <span class="bloom-level">&#10114;</span></span></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
+<section class="problem-set" markdown="1" aria-labelledby="chromosome-rearrangements-from-cytogenetic-notation">
+
+### 9.2.5 Chromosome Rearrangements from Cytogenetic Notation {#chromosome-rearrangements-from-cytogenetic-notation}
+
+<div id="cyto_rearrangement_karyotypes-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-cyto_rearrangement_karyotypes-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-cyto_rearrangement_karyotypes-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-cyto_rearrangement_karyotypes.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-cyto_rearrangement_karyotypes-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-cyto_rearrangement_karyotypes.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-cyto_rearrangement_karyotypes-questions.txt" data-format="human_readable" data-filename="human_readable-cyto_rearrangement_karyotypes.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-cyto_rearrangement_karyotypes-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
+<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Understand" title="Construct meaning by interpreting, classifying, summarizing, comparing, or explaining.">Understand <span class="bloom-level">&#10113;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Factual" title="Knowledge of basic elements, terminology, and specific details.">Factual <span class="bloom-level">&#10112;</span></span></span>
 </div>
   <div class="selftest-reroll-content"></div>
 </div>
@@ -626,14 +672,83 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="topic-section" markdown="1">
 
-## 9.6 Polyploidy {#chapter-section-polyploidy tabindex=-1}
+## 9.6 Ploidy and Chromosome Number Changes {#chapter-section-polyploidy tabindex=-1}
 
 <details class="topic-section-banks" markdown="1" open>
-<summary aria-label="9.6 Polyploidy, 2 problem sets">2 problem sets</summary>
+<summary aria-label="9.6 Ploidy and Chromosome Number Changes, 5 problem sets">5 problem sets</summary>
+
+<section class="problem-set" markdown="1" aria-labelledby="aneuploidy-and-polyploidy-from-chromosome-counts">
+
+### 9.6.1 Aneuploidy and Polyploidy from Chromosome Counts {#aneuploidy-and-polyploidy-from-chromosome-counts}
+
+<div id="cyto_aneuploidy_vs_polyploidy-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-cyto_aneuploidy_vs_polyploidy-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-cyto_aneuploidy_vs_polyploidy-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-cyto_aneuploidy_vs_polyploidy.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-cyto_aneuploidy_vs_polyploidy-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-cyto_aneuploidy_vs_polyploidy.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-cyto_aneuploidy_vs_polyploidy-questions.txt" data-format="human_readable" data-filename="human_readable-cyto_aneuploidy_vs_polyploidy.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-cyto_aneuploidy_vs_polyploidy-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
+<section class="problem-set" markdown="1" aria-labelledby="zygote-chromosome-counts-after-gamete-fusion">
+
+### 9.6.2 Zygote Chromosome Counts after Gamete Fusion {#zygote-chromosome-counts-after-gamete-fusion}
+
+<div id="cyto_gamete_fusion_zygote_count-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-cyto_gamete_fusion_zygote_count-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-cyto_gamete_fusion_zygote_count-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-cyto_gamete_fusion_zygote_count.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-cyto_gamete_fusion_zygote_count-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-cyto_gamete_fusion_zygote_count.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-cyto_gamete_fusion_zygote_count-questions.txt" data-format="human_readable" data-filename="human_readable-cyto_gamete_fusion_zygote_count.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-cyto_gamete_fusion_zygote_count-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
+<section class="problem-set" markdown="1" aria-labelledby="meiotic-nondisjunction-from-gamete-chromosome-counts">
+
+### 9.6.3 Meiotic Nondisjunction from Gamete Chromosome Counts {#meiotic-nondisjunction-from-gamete-chromosome-counts}
+
+<div id="cyto_nondisjunction_from_gamete_counts-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-cyto_nondisjunction_from_gamete_counts-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-cyto_nondisjunction_from_gamete_counts-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-cyto_nondisjunction_from_gamete_counts.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-cyto_nondisjunction_from_gamete_counts-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-cyto_nondisjunction_from_gamete_counts.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-cyto_nondisjunction_from_gamete_counts-questions.txt" data-format="human_readable" data-filename="human_readable-cyto_nondisjunction_from_gamete_counts.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-cyto_nondisjunction_from_gamete_counts-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
 
 <section class="problem-set" markdown="1" aria-labelledby="gamete-chromosome-numbers-in-polyploids">
 
-### 9.6.1 Gamete Chromosome Numbers in Polyploids {#gamete-chromosome-numbers-in-polyploids}
+### 9.6.4 Gamete Chromosome Numbers in Polyploids {#gamete-chromosome-numbers-in-polyploids}
 
 <div id="polyploid-gametes-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-polyploid-gametes-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -657,7 +772,7 @@ Students interpret karyotypes and chromosome bands, classify chromosome alterati
 
 <section class="problem-set" markdown="1" aria-labelledby="monoploid-and-haploid-numbers-from-chromosome-counts">
 
-### 9.6.2 Monoploid and Haploid Numbers from Chromosome Counts {#monoploid-and-haploid-numbers-from-chromosome-counts}
+### 9.6.5 Monoploid and Haploid Numbers from Chromosome Counts {#monoploid-and-haploid-numbers-from-chromosome-counts}
 
 <div id="polyploid-monoploid_v_haploid-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-polyploid-monoploid_v_haploid-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>

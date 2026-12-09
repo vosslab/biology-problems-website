@@ -71,8 +71,9 @@ different tasks can be poorly summarized by one pair; record that limitation in 
 
 The executable criteria live in
 [../bioproblems_site/bloom_rubric.py](../bioproblems_site/bloom_rubric.py).
-Normal generation and index-only builds classify missing filenames. Existing labels persist,
-including manual edits. Both fields must form a complete valid pair.
+Normal generation and index-only builds use JEV to classify missing filenames. Preserve existing
+labels when renaming a bank. Let JEV assign new labels and decide changes to existing labels.
+Both fields must form a complete valid pair.
 
 - Python banks supply five complete, evenly spread readable generated records by default,
   including response fields and answer keys. This is a starting evidence sample, not a taxonomy rule.
@@ -87,7 +88,7 @@ including manual edits. Both fields must form a complete valid pair.
 - The API key stays in `~/.config/jev/jev-api-key.txt`. Missing credentials or failed requests leave
   existing labels intact and pending banks unclassified. The browser never contacts JEV.
 - Exact credential-free requests and results are retained in `LOCAL_ONLY/bloom_runs/`, outside
-  the published site and Git. The editable filename map is
+  the published site and Git. The filename map of published classifications is
   [../problem_set_bloom.yml](../problem_set_bloom.yml).
 
 The persistent map follows the title-map convention: one filename and one compact value,

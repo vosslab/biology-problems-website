@@ -416,6 +416,9 @@ bbq-chromosome_alterations_visual-which_one-flipped-questions.txt: Chromosome Al
   Diagrams from Names (MC)
 bbq-chromosome_alterations_visual-which_one-questions.txt: Chromosome Alterations
   from Diagrams (MC)
+bbq-chromosome_banding-questions.txt: Homologous Chromosomes from Giemsa Banding (MC)
+bbq-chromosome_false_color_banding-questions.txt: Homologous Chromosomes from Giemsa
+  Banding (False Color, MC)
 bbq-chymotrypsin_substrate-questions.txt: Cleavage Sites for Chymotrypsin Digestion
   of Peptides (MC)
 bbq-circular_digest-length_10-sites_2_selected-questions.txt: Restriction Fragment
@@ -449,16 +452,20 @@ bbq-convert_Haworth_to_Fischer-MC-with_hint-FURAN-5_choices-questions.txt: Furan
   Fischer Projections from Haworth Projections (MC)
 bbq-convert_Haworth_to_Fischer-MC-with_hint-PYRAN-5_choices-questions.txt: Pyranose
   Fischer Projections from Haworth Projections (MC)
-bbq-cytogenetic_notation-aneuploidy-5_choices-questions.txt: Aneuploidy from Cytogenetic
+bbq-cyto_aneuploidy_karyotype-5_choices-questions.txt: Aneuploidy from Cytogenetic
   Notation (MC)
-bbq-cytogenetic_notation-band_order-5_choices-questions.txt: Proximal and Distal Chromosome
-  Bands (MC)
-bbq-cytogenetic_notation-disorders-5_choices-questions.txt: Cytogenetic Notation from
-  Disorder Descriptions (MC)
-bbq-cytogenetic_notation-rearrangements-questions.txt: Chromosome Rearrangements from
-  Cytogenetic Notation (MC)
-bbq-cytogenetic_notation-sub-band_notation-questions.txt: Regions, Bands, and Subdivisions
+bbq-cyto_aneuploidy_vs_polyploidy-questions.txt: Aneuploidy and Polyploidy from Chromosome Counts (MC)
+bbq-cyto_band_label_parts-questions.txt: Regions, Bands, and Subdivisions
   from Cytoband Labels (MC)
+bbq-cyto_band_proximity-5_choices-questions.txt: Proximal and Distal Chromosome
+  Bands (MC)
+bbq-cyto_disorder_karyotypes-5_choices-questions.txt: Cytogenetic Notation from
+  Disorder Descriptions (MC)
+bbq-cyto_gamete_fusion_zygote_count-questions.txt: Zygote Chromosome Counts after Gamete Fusion (MC)
+bbq-cyto_nondisjunction_from_gamete_counts-questions.txt: Meiotic Nondisjunction from Gamete Chromosome
+  Counts (MC)
+bbq-cyto_rearrangement_karyotypes-questions.txt: Chromosome Rearrangements from
+  Cytogenetic Notation (MC)
 bbq-deletion_gene_mapping-12_genes-words-FIB-questions.txt: Gene Order from Deletion
   Maps and Complementation Tests (12 Genes, With Word Hint, FiB)
 bbq-deletion_gene_mapping-EASY-MC-questions.txt: Gene Order from Deletion Maps and

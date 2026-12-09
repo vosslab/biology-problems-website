@@ -249,6 +249,8 @@ bbq-chi2-test_hardy_weinberg-questions.txt,Genetics,MC,Evaluate,Procedural
 bbq-chromosome_alterations_visual-matching-questions.txt,Genetics,Matching,Apply,Conceptual
 bbq-chromosome_alterations_visual-which_one-flipped-questions.txt,Genetics,MC,Apply,Conceptual
 bbq-chromosome_alterations_visual-which_one-questions.txt,Genetics,MC,Apply,Conceptual
+bbq-chromosome_banding-questions.txt,Genetics,MC,,
+bbq-chromosome_false_color_banding-questions.txt,Genetics,MC,,
 bbq-chymotrypsin_substrate-questions.txt,Biochemistry,MC,Apply,Procedural
 bbq-circular_digest-length_10-sites_2_selected-questions.txt,Genetics,MA,Apply,Procedural
 bbq-circular_digest-length_12-sites_3_selected-questions.txt,Genetics,MA,Apply,Procedural
@@ -266,15 +268,18 @@ bbq-convert_Fischer_to_Haworth-MC-with_hint-FURAN-5_choices-questions.txt,Bioche
 bbq-convert_Fischer_to_Haworth-MC-with_hint-PYRAN-5_choices-questions.txt,Biochemistry,MC,Apply,Procedural
 bbq-convert_Haworth_to_Fischer-MC-with_hint-FURAN-5_choices-questions.txt,Biochemistry,MC,Apply,Procedural
 bbq-convert_Haworth_to_Fischer-MC-with_hint-PYRAN-5_choices-questions.txt,Biochemistry,MC,Apply,Procedural
-bbq-cytogenetic_notation-aneuploidy-5_choices-questions.txt,Genetics,MC,Understand,Factual
-bbq-cytogenetic_notation-band_order-5_choices-questions.txt,Genetics,MC,Apply,Factual
-bbq-cytogenetic_notation-disorders-5_choices-questions.txt,Genetics,MC,Apply,Procedural
-bbq-cytogenetic_notation-rearrangements-questions.txt,Genetics,MC,Understand,Factual
-bbq-cytogenetic_notation-sub-band_notation-questions.txt,Genetics,MC,,
-bbq-deletion_mutant_random-04_genes-complementation-MC-questions.txt,Genetics,MC,Analyze,Procedural
-bbq-deletion_mutant_random-06_genes-complementation-MC-questions.txt,Genetics,MC,Analyze,Procedural
-bbq-deletion_mutant_random-12_genes-complementation-FIB-questions.txt,Genetics,FiB,Analyze,Procedural
-bbq-deletion_mutant_words-05-06_genes-complementation-FIB-questions.txt,Genetics,FiB,Analyze,Procedural
+bbq-cyto_aneuploidy_karyotype-5_choices-questions.txt,Genetics,MC,Understand,Factual
+bbq-cyto_aneuploidy_vs_polyploidy-questions.txt,Genetics,MC,,
+bbq-cyto_band_label_parts-questions.txt,Genetics,MC,,
+bbq-cyto_band_proximity-5_choices-questions.txt,Genetics,MC,Apply,Factual
+bbq-cyto_disorder_karyotypes-5_choices-questions.txt,Genetics,MC,Apply,Procedural
+bbq-cyto_gamete_fusion_zygote_count-questions.txt,Genetics,MC,,
+bbq-cyto_nondisjunction_from_gamete_counts-questions.txt,Genetics,MC,,
+bbq-cyto_rearrangement_karyotypes-questions.txt,Genetics,MC,Understand,Factual
+bbq-deletion_gene_mapping-12_genes-words-FIB-questions.txt,Genetics,FiB,,
+bbq-deletion_gene_mapping-EASY-MC-questions.txt,Genetics,MC,,
+bbq-deletion_gene_mapping-MEDIUM-words-FIB-questions.txt,Genetics,FiB,,
+bbq-deletion_gene_mapping-RIGOROUS-MC-questions.txt,Genetics,MC,,
 bbq-delta_g_prime_standard_state-questions.txt,Biochemistry,MC,Remember,Factual
 bbq-descriptive_stats_google_sheet-questions.txt,Biostatistics,MULTI_FIB,Apply,Procedural
 bbq-dihybrid_cross_epistatic_gene_interactions-4_choices-questions.txt,Genetics,MC,Understand,Conceptual
@@ -337,7 +342,8 @@ bbq-hla_genotype-2_markers-black-questions.txt,Genetics,MC,Apply,Conceptual
 bbq-hla_genotype-3_markers-color-questions.txt,Genetics,MC,Apply,Conceptual
 bbq-hypothesis_statement_errors-hypotheses_partner-questions.txt,Biostatistics,MC,Evaluate,Conceptual
 bbq-inverse_pcr_design-len_15-questions.txt,Laboratory; Molecular Biology,MC,Apply,Procedural
-bbq-inversion_meiosis-questions.txt,Genetics,MA,,
+bbq-inversion_meiosis-para-questions.txt,Genetics,MA,,
+bbq-inversion_meiosis-peri-questions.txt,Genetics,MA,,
 bbq-ionic_bond_amino_acids-questions.txt,Biochemistry,MC,Understand,Conceptual
 bbq-isoelectric_one_protein-questions.txt,Biochemistry; Biotechnology,MC,Apply,Conceptual
 bbq-isoelectric_two_proteins-questions.txt,Biochemistry,MC,Apply,Conceptual
@@ -428,6 +434,7 @@ bbq-translate_genetic_code-MC-5_aa-5_choices-questions.txt,Biotechnology,MC,Appl
 bbq-translocation_meiosis_gametes-questions.txt,Genetics,MA,Apply,Conceptual
 bbq-two_gene_dominance_probability-questions.txt,Genetics,MC,,
 bbq-two_gene_selected_offspring_bonus-questions.txt,Genetics,MC,,
+bbq-unequal_crossover_duplication_meiosis-questions.txt,Genetics,MA,,
 bbq-unique_cross_genotypes-genotypes-with_hint-4_genes-questions.txt,Genetics,MC,Apply,Procedural
 bbq-unique_cross_phenotypes-phenotypes-with_hint-4_genes-questions.txt,Genetics,MC,Apply,Procedural
 bbq-unique_gametes-gametes-with_hint-4_genes-parent_1-questions.txt,Genetics,MC,Apply,Procedural

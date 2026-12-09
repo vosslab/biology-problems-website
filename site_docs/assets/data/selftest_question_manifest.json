@@ -2718,35 +2718,70 @@
     },
     {
       "pagePath": "genetics/topic09/index.md",
-      "questionId": "bbq-cytogenetic_notation-aneuploidy-5_choices-questions.txt",
+      "questionId": "bbq-chromosome_banding-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic09",
       "topicTitle": "Chromosomal Disorders"
     },
     {
       "pagePath": "genetics/topic09/index.md",
-      "questionId": "bbq-cytogenetic_notation-band_order-5_choices-questions.txt",
+      "questionId": "bbq-chromosome_false_color_banding-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic09",
       "topicTitle": "Chromosomal Disorders"
     },
     {
       "pagePath": "genetics/topic09/index.md",
-      "questionId": "bbq-cytogenetic_notation-disorders-5_choices-questions.txt",
+      "questionId": "bbq-cyto_aneuploidy_karyotype-5_choices-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic09",
       "topicTitle": "Chromosomal Disorders"
     },
     {
       "pagePath": "genetics/topic09/index.md",
-      "questionId": "bbq-cytogenetic_notation-rearrangements-questions.txt",
+      "questionId": "bbq-cyto_aneuploidy_vs_polyploidy-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic09",
       "topicTitle": "Chromosomal Disorders"
     },
     {
       "pagePath": "genetics/topic09/index.md",
-      "questionId": "bbq-cytogenetic_notation-sub-band_notation-questions.txt",
+      "questionId": "bbq-cyto_band_label_parts-questions.txt",
+      "subjectKey": "genetics",
+      "topicKey": "topic09",
+      "topicTitle": "Chromosomal Disorders"
+    },
+    {
+      "pagePath": "genetics/topic09/index.md",
+      "questionId": "bbq-cyto_band_proximity-5_choices-questions.txt",
+      "subjectKey": "genetics",
+      "topicKey": "topic09",
+      "topicTitle": "Chromosomal Disorders"
+    },
+    {
+      "pagePath": "genetics/topic09/index.md",
+      "questionId": "bbq-cyto_disorder_karyotypes-5_choices-questions.txt",
+      "subjectKey": "genetics",
+      "topicKey": "topic09",
+      "topicTitle": "Chromosomal Disorders"
+    },
+    {
+      "pagePath": "genetics/topic09/index.md",
+      "questionId": "bbq-cyto_gamete_fusion_zygote_count-questions.txt",
+      "subjectKey": "genetics",
+      "topicKey": "topic09",
+      "topicTitle": "Chromosomal Disorders"
+    },
+    {
+      "pagePath": "genetics/topic09/index.md",
+      "questionId": "bbq-cyto_nondisjunction_from_gamete_counts-questions.txt",
+      "subjectKey": "genetics",
+      "topicKey": "topic09",
+      "topicTitle": "Chromosomal Disorders"
+    },
+    {
+      "pagePath": "genetics/topic09/index.md",
+      "questionId": "bbq-cyto_rearrangement_karyotypes-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic09",
       "topicTitle": "Chromosomal Disorders"

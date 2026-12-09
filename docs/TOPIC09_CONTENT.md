@@ -33,9 +33,15 @@ other dictionary anagrams. Deletion intervals and presentation also vary between
 
 ## Other chapter content
 
-- The five cytogenetic tasks cover aneuploidy interpretation, band proximity,
+- The five cytogenetic notation banks cover mixed aneuploidy interpretation, band proximity,
   clinical-description-to-notation, rearrangement notation, and reading the region,
   band, sub-band, and subdivision digits in a cytoband label.
+- Ploidy and Chromosome Number Changes includes separate banks for distinguishing
+  aneuploidy and polyploidy, locating meiotic nondisjunction, and predicting zygote
+  chromosome counts after gamete fusion. Each bank has 50 questions.
+- The adjacent Giemsa homolog-matching banks show the same kind of staining pattern
+  in grayscale and false color, with softly blended boundaries. Each false color
+  represents one staining intensity.
 - Keep both Chromosomal Translocation Outcomes banks. Text and Chromosome Diagrams offer
   different representations of the same orientation problem; titles identify the difference.
 - Keep balanced-translocation segregation and Robertsonian gametes: they assess meiotic

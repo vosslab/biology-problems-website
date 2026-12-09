@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-12-09
+
+### Fixes and Maintenance
+
+- Use the `cyto_` names for the Topic 09 generators and downloads.
+- Use visual Giemsa banding questions with subtly softened band edges.
+- Leave new Bloom classifications to JEV and remove assignments entered by hand for the new Genetics banks.
+
+### Additions and New Features
+
+- Add visual Giemsa homolog matching to Genetics Topic 09.
+- Add a false-color rendition beside grayscale Giemsa banding. Give ploidy,
+  nondisjunction, and gamete fusion their own 50-question practice banks.
+  Keep one mixed bank for aneuploidy.
+
 ## 2026-12-06
 
 ### Additions and New Features

@@ -31,11 +31,12 @@ test("contents and saved links reveal their problem sets", async ({ page }) => {
 
 test("practice opens the next section before advancing", async ({ page }) => {
   // Use real page placements with deterministic bank content for the graded transition.
-  await page.route("**/bbq-chromosome_alterations_visual-which_one-questions.txt", (route) =>
-    route.fulfill({ body: "MC\tSection boundary fixture\tRight\tCorrect\tWrong\tIncorrect\n" }));
   await page.goto(topic);
-  const prior = page.locator(".topic-section-banks").first().locator(".qpm-selftest").last();
+  const prior = page.locator(".topic-section-banks").first().locator(".qpm-selftest[data-bbq]").last();
   const next = page.locator("#chapter-section-cytogenetic-notation + details .qpm-selftest").first();
+  const priorBank = await prior.getAttribute("data-bbq");
+  await page.route(`**/${priorBank}`, (route) =>
+    route.fulfill({ body: "MC\tSection boundary fixture\tRight\tCorrect\tWrong\tIncorrect\n" }));
   await expect(next).toBeHidden();
   await prior.getByRole("button", { name: "Show practice question" }).click();
   await prior.getByRole("radio", { name: "Right" }).check();
