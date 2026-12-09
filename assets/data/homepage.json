@@ -5,6 +5,13 @@
   },
   "new": [
     {
+      "date": "2026-12-07",
+      "name": "Chromatid Products of Unequal Crossing Over in Tandem Repeats",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#unequal_crossover_duplication_meiosis-button-container"
+    },
+    {
       "date": "2026-12-06",
       "name": "Two-Gene Phenotype Probabilities with Incomplete Dominance and Codominance",
       "subject": "Genetics",
@@ -3372,58 +3379,113 @@
     },
     {
       "added": null,
+      "created": "2026-12-08",
+      "family": "d41c5f5d177cad2d56f4b21fc19e9020ff4c93cc:problems/inheritance-problems/chromosome_visuals/chromosome_banding.py",
+      "id": "genetics/topic09/bbq-chromosome_banding-questions.txt",
+      "name": "Homologous Chromosomes from Giemsa Banding",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "updated": "2026-12-09",
+      "url": "genetics/topic09/#chromosome_banding-button-container"
+    },
+    {
+      "added": null,
+      "created": "2026-12-08",
+      "family": "4ffbbefb6f3b9a50151a4db3f951c28092530117:problems/inheritance-problems/chromosome_visuals/chromosome_fish_banding.py",
+      "id": "genetics/topic09/bbq-chromosome_false_color_banding-questions.txt",
+      "name": "Homologous Chromosomes from Giemsa Banding (False Color)",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "updated": "2026-12-09",
+      "url": "genetics/topic09/#chromosome_false_color_banding-button-container"
+    },
+    {
+      "added": null,
       "created": "2024-11-13",
       "family": "a3cf91041beb4fb25655558be0799f0bd2cbd2fd:inheritance-problems/cytogenetic_notation-aneuploidy.py",
-      "id": "genetics/topic09/bbq-cytogenetic_notation-aneuploidy-5_choices-questions.txt",
+      "id": "genetics/topic09/bbq-cyto_aneuploidy_karyotype-5_choices-questions.txt",
       "name": "Aneuploidy from Cytogenetic Notation",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-06",
-      "url": "genetics/topic09/#cytogenetic_notation-aneuploidy-5_choices-button-container"
+      "updated": "2026-12-09",
+      "url": "genetics/topic09/#cyto_aneuploidy_karyotype-5_choices-button-container"
     },
     {
       "added": null,
-      "created": "2026-01-04",
-      "family": "a63736b8ef007761738cec0a713e7516ce6341f4:inheritance-problems/cytogenetic_notation/cytogenetic_notation-band_order.py",
-      "id": "genetics/topic09/bbq-cytogenetic_notation-band_order-5_choices-questions.txt",
-      "name": "Proximal and Distal Chromosome Bands",
+      "created": "2026-12-09",
+      "family": "0a85bb01133faff0807e14e26f1c4122e6ab1bd7:problems/inheritance-problems/cytogenetic_notation/cyto_aneuploidy_vs_polyploidy.py",
+      "id": "genetics/topic09/bbq-cyto_aneuploidy_vs_polyploidy-questions.txt",
+      "name": "Aneuploidy and Polyploidy from Chromosome Counts",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-06",
-      "url": "genetics/topic09/#cytogenetic_notation-band_order-5_choices-button-container"
-    },
-    {
-      "added": null,
-      "created": "2026-01-04",
-      "family": "a63736b8ef007761738cec0a713e7516ce6341f4:inheritance-problems/cytogenetic_notation/cytogenetic_notation-disorders.py",
-      "id": "genetics/topic09/bbq-cytogenetic_notation-disorders-5_choices-questions.txt",
-      "name": "Cytogenetic Notation from Disorder Descriptions",
-      "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "updated": "2026-12-06",
-      "url": "genetics/topic09/#cytogenetic_notation-disorders-5_choices-button-container"
-    },
-    {
-      "added": null,
-      "created": "2024-11-13",
-      "family": "6d485e4796c512baf5416d0838f71adbe8e833a3:inheritance-problems/cytogenetic_notation-rearrangements.py",
-      "id": "genetics/topic09/bbq-cytogenetic_notation-rearrangements-questions.txt",
-      "name": "Chromosome Rearrangements from Cytogenetic Notation",
-      "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "updated": "2026-12-06",
-      "url": "genetics/topic09/#cytogenetic_notation-rearrangements-button-container"
+      "updated": "2026-12-09",
+      "url": "genetics/topic09/#cyto_aneuploidy_vs_polyploidy-button-container"
     },
     {
       "added": null,
       "created": "2024-11-02",
       "family": "450cfb15cfb8ca1f37673129e9182b562d3ff0c9:TEMPLATE.py",
-      "id": "genetics/topic09/bbq-cytogenetic_notation-sub-band_notation-questions.txt",
+      "id": "genetics/topic09/bbq-cyto_band_label_parts-questions.txt",
       "name": "Regions, Bands, and Subdivisions from Cytoband Labels",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-06",
-      "url": "genetics/topic09/#cytogenetic_notation-sub-band_notation-button-container"
+      "updated": "2026-12-09",
+      "url": "genetics/topic09/#cyto_band_label_parts-button-container"
+    },
+    {
+      "added": null,
+      "created": "2026-01-04",
+      "family": "a63736b8ef007761738cec0a713e7516ce6341f4:inheritance-problems/cytogenetic_notation/cytogenetic_notation-band_order.py",
+      "id": "genetics/topic09/bbq-cyto_band_proximity-5_choices-questions.txt",
+      "name": "Proximal and Distal Chromosome Bands",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "updated": "2026-12-09",
+      "url": "genetics/topic09/#cyto_band_proximity-5_choices-button-container"
+    },
+    {
+      "added": null,
+      "created": "2026-01-04",
+      "family": "a63736b8ef007761738cec0a713e7516ce6341f4:inheritance-problems/cytogenetic_notation/cytogenetic_notation-disorders.py",
+      "id": "genetics/topic09/bbq-cyto_disorder_karyotypes-5_choices-questions.txt",
+      "name": "Cytogenetic Notation from Disorder Descriptions",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "updated": "2026-12-09",
+      "url": "genetics/topic09/#cyto_disorder_karyotypes-5_choices-button-container"
+    },
+    {
+      "added": null,
+      "created": "2026-12-09",
+      "family": "0a85bb01133faff0807e14e26f1c4122e6ab1bd7:problems/inheritance-problems/cytogenetic_notation/cyto_gamete_fusion_zygote_count.py",
+      "id": "genetics/topic09/bbq-cyto_gamete_fusion_zygote_count-questions.txt",
+      "name": "Zygote Chromosome Counts after Gamete Fusion",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "updated": "2026-12-09",
+      "url": "genetics/topic09/#cyto_gamete_fusion_zygote_count-button-container"
+    },
+    {
+      "added": null,
+      "created": "2026-12-09",
+      "family": "0a85bb01133faff0807e14e26f1c4122e6ab1bd7:problems/inheritance-problems/cytogenetic_notation/cyto_nondisjunction_from_gamete_counts.py",
+      "id": "genetics/topic09/bbq-cyto_nondisjunction_from_gamete_counts-questions.txt",
+      "name": "Meiotic Nondisjunction from Gamete Chromosome Counts",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "updated": "2026-12-09",
+      "url": "genetics/topic09/#cyto_nondisjunction_from_gamete_counts-button-container"
+    },
+    {
+      "added": null,
+      "created": "2024-11-13",
+      "family": "6d485e4796c512baf5416d0838f71adbe8e833a3:inheritance-problems/cytogenetic_notation-rearrangements.py",
+      "id": "genetics/topic09/bbq-cyto_rearrangement_karyotypes-questions.txt",
+      "name": "Chromosome Rearrangements from Cytogenetic Notation",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "updated": "2026-12-09",
+      "url": "genetics/topic09/#cyto_rearrangement_karyotypes-button-container"
     },
     {
       "added": "2026-12-06",
@@ -3558,7 +3620,7 @@
       "url": "genetics/topic09/#translocation_meiosis_gametes-button-container"
     },
     {
-      "added": null,
+      "added": "2026-12-07",
       "created": "2026-12-07",
       "family": "23c4bf4804ba28c558087952b54586c5252bc8be:problems/inheritance-problems/chromosome_visuals/unequal_crossover_duplication_meiosis.py",
       "id": "genetics/topic09/bbq-unequal_crossover_duplication_meiosis-questions.txt",
@@ -6221,7 +6283,7 @@
     {
       "icon": "\ud83e\udeb0",
       "key": "genetics",
-      "sets": 162,
+      "sets": 167,
       "title": "Genetics",
       "topics": 11,
       "url": "genetics/"
@@ -6268,11 +6330,60 @@
     }
   ],
   "totals": {
-    "sets": 532,
+    "sets": 537,
     "subjects": 7,
     "topics": 57
   },
   "updated": [
+    {
+      "date": "2026-12-09",
+      "name": "Regions, Bands, and Subdivisions from Cytoband Labels",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#cyto_band_label_parts-button-container"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "Proximal and Distal Chromosome Bands",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#cyto_band_proximity-5_choices-button-container"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "Homologous Chromosomes from Giemsa Banding (False Color)",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#chromosome_false_color_banding-button-container"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "Homologous Chromosomes from Giemsa Banding",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#chromosome_banding-button-container"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "Cytogenetic Notation from Disorder Descriptions",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#cyto_disorder_karyotypes-5_choices-button-container"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "Chromosome Rearrangements from Cytogenetic Notation",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#cyto_rearrangement_karyotypes-button-container"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "Aneuploidy from Cytogenetic Notation",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#cyto_aneuploidy_karyotype-5_choices-button-container"
+    },
     {
       "date": "2026-12-07",
       "name": "Intact Gamete Chromosomes after Crossing Over in a Paracentric Inversion",
@@ -6286,13 +6397,6 @@
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
       "url": "genetics/topic09/#deletion_gene_mapping-RIGOROUS-MC-button-container"
-    },
-    {
-      "date": "2026-12-06",
-      "name": "pKa and pKb Using the Henderson-Hasselbalch Equation",
-      "subject": "Biochemistry",
-      "topic": "Water and pH",
-      "url": "biochemistry/topic02/#Henderson-Hasselbalch-pKa_mc-button-container"
     },
     {
       "date": "2026-12-06",
@@ -6363,13 +6467,6 @@
       "subject": "Genetics",
       "topic": "Mendelian Genetics",
       "url": "genetics/topic04/#punnett_choice-button-container"
-    },
-    {
-      "date": "2026-12-06",
-      "name": "Proximal and Distal Chromosome Bands",
-      "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#cytogenetic_notation-band_order-5_choices-button-container"
     },
     {
       "date": "2026-12-06",
@@ -6562,13 +6659,6 @@
     },
     {
       "date": "2026-12-06",
-      "name": "Cytogenetic Notation from Disorder Descriptions",
-      "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#cytogenetic_notation-disorders-5_choices-button-container"
-    },
-    {
-      "date": "2026-12-06",
       "name": "Complementary DNA Sequences (Directionless)",
       "subject": "Biochemistry",
       "topic": "Nucleic Acids",
@@ -6580,13 +6670,6 @@
       "subject": "Genetics",
       "topic": "Chromosomal Inheritance",
       "url": "genetics/topic06/#dominant_and_X-linked_recessive-button-container"
-    },
-    {
-      "date": "2026-12-06",
-      "name": "Chromosome Rearrangements from Cytogenetic Notation",
-      "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#cytogenetic_notation-rearrangements-button-container"
     },
     {
       "date": "2026-12-06",
@@ -6643,13 +6726,6 @@
       "subject": "Genetics",
       "topic": "Chi Square Analysis",
       "url": "genetics/topic07/#progeny_probability_practice-binomial-MC-button-container"
-    },
-    {
-      "date": "2026-12-06",
-      "name": "Aneuploidy from Cytogenetic Notation",
-      "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#cytogenetic_notation-aneuploidy-5_choices-button-container"
     },
     {
       "date": "2026-12-06",
