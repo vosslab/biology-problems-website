@@ -37,8 +37,6 @@ bbq-MATCH-cellular_structures-questions.txt: Cellular Structures from Descriptio
 bbq-MATCH-central_dogma_terms-questions.txt: Central Dogma Stages from Related Terms
   (Matching)
 bbq-MATCH-chi-square_terms-questions.txt: Chi-Square Terms from Definitions (Matching)
-bbq-MATCH-chromosome_alterations-questions.txt: Chromosome Structure Alterations from
-  Descriptions (Matching)
 bbq-MATCH-chromosome_alterations_advanced-questions.txt: Inversion and Translocation
   Subtypes from Descriptions (Matching)
 bbq-MATCH-chromosome_alterations_basic-questions.txt: Chromosome Alteration Types
@@ -248,12 +246,10 @@ bbq-WOMC-cellular_structures-questions.txt: Cellular Structures from Description
 bbq-WOMC-central_dogma_terms-questions.txt: Central Dogma Stages from Related Terms
   (WOMC)
 bbq-WOMC-chi-square_terms-questions.txt: Chi-Square Terms from Definitions (WOMC)
-bbq-WOMC-chromosome_alterations-questions.txt: Chromosome Structure Alterations from
-  Descriptions (WOMC)
 bbq-WOMC-chromosome_alterations_advanced-questions.txt: Inversion and Translocation
   Subtypes from Descriptions (WOMC)
-bbq-WOMC-chromosome_alterations_basic-questions.txt: Chromosome Alteration Types
-  from Descriptions (WOMC)
+bbq-WOMC-chromosome_alterations_basic-questions.txt: Chromosome Alteration Types from
+  Descriptions (WOMC)
 bbq-WOMC-chromosome_shapes-questions.txt: Chromosome Shapes from Descriptions (WOMC)
 bbq-WOMC-clinical_trial_phases-questions.txt: Clinical Trial Phases from Descriptions
   (WOMC)
@@ -462,18 +458,20 @@ bbq-convert_Haworth_to_Fischer-MC-with_hint-PYRAN-5_choices-questions.txt: Pyran
   Fischer Projections from Haworth Projections (MC)
 bbq-cyto_aneuploidy_karyotype-5_choices-questions.txt: Aneuploidy from Cytogenetic
   Notation (MC)
-bbq-cyto_aneuploidy_vs_polyploidy-questions.txt: Aneuploidy and Polyploidy from Chromosome Counts (MC)
-bbq-cyto_band_label_parts-questions.txt: Regions, Bands, and Subdivisions
-  from Cytoband Labels (MC)
-bbq-cyto_band_proximity-5_choices-questions.txt: Proximal and Distal Chromosome
-  Bands (MC)
-bbq-cyto_disorder_karyotypes-5_choices-questions.txt: Cytogenetic Notation from
-  Disorder Descriptions (MC)
-bbq-cyto_gamete_fusion_zygote_count-questions.txt: Zygote Chromosome Counts after Gamete Fusion (MC)
-bbq-cyto_nondisjunction_from_gamete_counts-questions.txt: Meiotic Nondisjunction from Gamete Chromosome
+bbq-cyto_aneuploidy_vs_polyploidy-questions.txt: Aneuploidy and Polyploidy from Chromosome
   Counts (MC)
-bbq-cyto_rearrangement_karyotypes-questions.txt: Chromosome Rearrangements from
-  Cytogenetic Notation (MC)
+bbq-cyto_band_label_parts-questions.txt: Regions, Bands, and Subdivisions from Cytoband
+  Labels (MC)
+bbq-cyto_band_proximity-5_choices-questions.txt: Proximal and Distal Chromosome Bands
+  (MC)
+bbq-cyto_disorder_karyotypes-5_choices-questions.txt: Cytogenetic Notation from Disorder
+  Descriptions (MC)
+bbq-cyto_gamete_fusion_zygote_count-questions.txt: Zygote Chromosome Counts after
+  Gamete Fusion (MC)
+bbq-cyto_nondisjunction_from_gamete_counts-questions.txt: Meiotic Nondisjunction from
+  Gamete Chromosome Counts (MC)
+bbq-cyto_rearrangement_karyotypes-questions.txt: Chromosome Rearrangements from Cytogenetic
+  Notation (MC)
 bbq-deletion_gene_mapping-12_genes-words-FIB-questions.txt: Gene Order from Deletion
   Maps and Complementation Tests (12 Genes, With Word Hint, FiB)
 bbq-deletion_gene_mapping-EASY-MC-questions.txt: Gene Order from Deletion Maps and

@@ -2669,7 +2669,14 @@
     },
     {
       "pagePath": "genetics/topic09/index.md",
-      "questionId": "bbq-MATCH-chromosome_alterations-questions.txt",
+      "questionId": "bbq-MATCH-chromosome_alterations_advanced-questions.txt",
+      "subjectKey": "genetics",
+      "topicKey": "topic09",
+      "topicTitle": "Chromosomal Disorders"
+    },
+    {
+      "pagePath": "genetics/topic09/index.md",
+      "questionId": "bbq-MATCH-chromosome_alterations_basic-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic09",
       "topicTitle": "Chromosomal Disorders"
@@ -2683,7 +2690,14 @@
     },
     {
       "pagePath": "genetics/topic09/index.md",
-      "questionId": "bbq-WOMC-chromosome_alterations-questions.txt",
+      "questionId": "bbq-WOMC-chromosome_alterations_advanced-questions.txt",
+      "subjectKey": "genetics",
+      "topicKey": "topic09",
+      "topicTitle": "Chromosomal Disorders"
+    },
+    {
+      "pagePath": "genetics/topic09/index.md",
+      "questionId": "bbq-WOMC-chromosome_alterations_basic-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic09",
       "topicTitle": "Chromosomal Disorders"

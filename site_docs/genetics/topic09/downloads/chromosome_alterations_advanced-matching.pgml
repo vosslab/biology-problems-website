@@ -1,11 +1,11 @@
 ## DESCRIPTION
-## Match each of the following alterations to chromosome structure with their corresponding descriptions.
+## Match each of the following types of inversions and translocations with their corresponding descriptions.
 ## ENDDESCRIPTION
-## KEYWORDS('alterations to chromosome structure','descriptions')
+## KEYWORDS('types of inversions and translocations','descriptions')
 ## DBsubject('Genetics')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-12-09')
+## Date('2026-12-10')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -26,65 +26,28 @@ our @ALPHABET = ('A' .. 'Z');
 # Full matching data
 # ================================
 %match_data = (
-  'non-disjunction' => [
-    'the failure of sister chromatids to separate properly during cell division',
-    'the failure of homologous chromosomes to separate properly during cell division',
-  ],
-  'deletion' => [
-    'portion of the chromosome is missing',
-    'a sequence of DNA is left out during DNA replication',
-    'a part of a chromosome is left out during DNA replication',
-    'when a chromosome breaks, a part of it is lost',
-    'can result from ectopic recombination where a part of a chromosome is lost',
-    'chromosome that is missing a group of genes',
-  ],
-  'duplications' => [
-    'portion of the chromosome has been copied, resulting in extra genetic material',
-    'portion of the chromosome has been copied, resulting in extra copies of a gene',
-    'can result from ectopic recombination where a part of a chromosome is replicated',
-    'chromosome that has an extra copy of a group of genes',
-  ],
-  'reciprocal translocation' => [
-    'can change a metacentric chromosome into a submetacentric chromosome',
-    'a pair of non-homologous chromosomes swapping genes with each other',
-    'the exchange of broken chromosome segments between two nonhomologous chromosomes',
-    'two detached fragments of two different chromosomes are switched',
-    'the Philadelphia chromosome is formed from this alteration of chromosomes 9 and 22',
-    'segments from two different chromosomes have been exchanged',
-  ],
-  'non-reciprocal translocation' => [
-    'the transferring of a chromosome segment from one chromosome to another non-homologous chromosome',
-    'the one-way transfer of a chromosomal segment from one non-homologous chromosome to another',
-    'a complete chromosome that also has a group of genes from another chromosome',
-  ],
   'paracentric inversion' => [
-    'can change two monocentric chromosomes into an acentric chromosome',
-    'can change two monocentric chromosomes into a dicentric chromosome',
-    'the reversal of the gene order within a chromosome that does NOT include the centromere',
-    'two breaks and reversal of the genes occur on one arm of the chromosome',
-    'does NOT include the centromere and both breaks occur in one arm of the chromosome',
-    'a portion of a single chromosome arm has broken off, turned upside down, and reattached',
-    'a portion of a single chromosome arm has broken off, reversed, and reattached in its original place',
-    'can result from ectopic recombination where a part of a single chromosome arm is reversed',
-    'a group of genes on one arm of the chromosome is the reverse of the normal order',
+    'the reversed segment lies entirely within one chromosome arm',
+    'the two breaks that flank the reversed segment are on the same side of the centromere',
+    'a single crossover within the loop formed by a reversed segment produces one chromatid with two centromeres and one fragment with none',
   ],
   'pericentric inversion' => [
-    'a pair of homologous chromosomes that both have duplicated genes and missing genes',
-    'the reversal of the gene order in a chromosome that includes the centromere',
-    'two breaks and reversal of the genes occur on both arms or sides of the centromere',
-    'centromere is included in the reversed loop that is formed during synapsis',
-    'reversal of the genes that includes both arms of the chromosome',
-    'includes the centromere and there is a break point in each arm',
-    'a portion of a chromosome that includes both arms has broken off, turned upside down, and reattached',
-    'a portion of a chromosome that includes both arms has broken off, reversed, and reattached',
-    'a group of genes including the centromere is the reverse of the normal order',
+    'the reversed segment spans the centromere',
+    'the two breaks that flank the reversed segment are on opposite sides of the centromere',
+    'a single crossover within the loop formed by a reversed segment produces two recombinant chromatids that each have a centromere, a duplicated segment, and a missing segment',
+  ],
+  'reciprocal translocation' => [
+    'two nonhomologous chromosomes swap segments',
+    'a segment from each chromosome is attached to the other nonhomologous chromosome',
+    'chromosomes 9 and 22 exchange segments to form the Philadelphia chromosome and its partner',
+  ],
+  'non-reciprocal translocation' => [
+    'a segment from within one chromosome arm moves to a nonhomologous chromosome in a one-way transfer',
+    'one chromosome loses a segment from within an arm and a nonhomologous chromosome gains it while keeping all of its original segments',
   ],
   'Robertsonian translocation' => [
-    'can change two acrocentric chromosomes into a metacentric chromosome',
-    'fusion of two chromosomes that have short p arms',
-    'caused by breaks at or near the centromeres of two acrocentric chromosomes',
-    'in humans, these alterations only occur with chromosomes 13, 14, 15, 21, and 22',
-    'entire chromosome has attached to another at the centromere',
+    'the long arms of two acrocentric chromosomes fuse near their centromeres',
+    'two acrocentric chromosomes form one chromosome carrying both long arms',
   ],
 );
 
@@ -138,13 +101,10 @@ push(@answers, (map { $_->[1] } @q_and_a));
 # HTML-safe answer labels
 # -------------------------------
 %answer_html = (
-  'non-disjunction' => '<span style="color: #a719db; font-weight:700;">non-disjunction</span>',
-  'deletion' => '<span style="color: #c80085; font-weight:700;">deletion</span>',
-  'duplications' => '<span style="color: #cc0066; font-weight:700;">duplications</span>',
-  'reciprocal translocation' => '<span style="color: #d40000; font-weight:700;">reciprocal translocation</span>',
-  'non-reciprocal translocation' => '<span style="color: #b74300; font-weight:700;">non-reciprocal translocation</span>',
   'paracentric inversion' => '<span style="color: #935d00; font-weight:700;">paracentric inversion</span>',
   'pericentric inversion' => '<span style="color: #6c6c00; font-weight:700;">pericentric inversion</span>',
+  'reciprocal translocation' => '<span style="color: #d40000; font-weight:700;">reciprocal translocation</span>',
+  'non-reciprocal translocation' => '<span style="color: #b74300; font-weight:700;">non-reciprocal translocation</span>',
   'Robertsonian translocation' => '<span style="color: #3b7600; font-weight:700;">Robertsonian translocation</span>',
 );
 
@@ -190,7 +150,7 @@ HEADER_TEXT(<<END_STYLE);
 </style>
 END_STYLE
 
-$question_text = 'Match each of the following alterations to chromosome structure with their corresponding descriptions.';
+$question_text = 'Match each of the following types of inversions and translocations with their corresponding descriptions.';
 $note_text = 'Note: Each choice will be used exactly once.';
 
 BEGIN_PGML
