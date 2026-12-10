@@ -5,6 +5,55 @@
   },
   "new": [
     {
+      "date": "2026-12-10",
+      "name": "Inversion and Translocation Subtypes from Descriptions",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#MATCH-chromosome_alterations_advanced-button-container"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "Chromosome Alteration Types from Descriptions",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#MATCH-chromosome_alterations_basic-button-container"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "Zygote Chromosome Counts after Gamete Fusion",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#cyto_gamete_fusion_zygote_count-button-container"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "Meiotic Nondisjunction from Gamete Chromosome Counts",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#cyto_nondisjunction_from_gamete_counts-button-container"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "Homologous Chromosomes from Giemsa Banding (False Color)",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#chromosome_false_color_banding-button-container"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "Homologous Chromosomes from Giemsa Banding",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#chromosome_banding-button-container"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "Aneuploidy and Polyploidy from Chromosome Counts",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#cyto_aneuploidy_vs_polyploidy-button-container"
+    },
+    {
       "date": "2026-12-07",
       "name": "Chromatid Products of Unequal Crossing Over in Tandem Repeats",
       "subject": "Genetics",
@@ -3301,15 +3350,26 @@
       "url": "genetics/topic08/#tetrad_unordered_4_gene-distances_plus-button-container"
     },
     {
-      "added": null,
-      "created": "2022-11-29",
-      "family": "0bf36f22439a2c6bf7e6e786ec7a680c9457de71:matching_sets/chromosome_alterations.yml",
-      "id": "genetics/topic09/bbq-MATCH-chromosome_alterations-questions.txt",
-      "name": "Chromosome Structure Alterations from Descriptions",
+      "added": "2026-12-10",
+      "created": "2026-12-10",
+      "family": "d022fcd08fa6095a6709e28931d10e5c09cb6bd3:problems/matching_sets/inheritance/chromosome_alterations_advanced.yml",
+      "id": "genetics/topic09/bbq-MATCH-chromosome_alterations_advanced-questions.txt",
+      "name": "Inversion and Translocation Subtypes from Descriptions",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-11-09",
-      "url": "genetics/topic09/#MATCH-chromosome_alterations-button-container"
+      "updated": "2026-12-10",
+      "url": "genetics/topic09/#MATCH-chromosome_alterations_advanced-button-container"
+    },
+    {
+      "added": "2026-12-10",
+      "created": "2026-12-10",
+      "family": "d022fcd08fa6095a6709e28931d10e5c09cb6bd3:problems/matching_sets/inheritance/chromosome_alterations_basic.yml",
+      "id": "genetics/topic09/bbq-MATCH-chromosome_alterations_basic-questions.txt",
+      "name": "Chromosome Alteration Types from Descriptions",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "updated": "2026-12-10",
+      "url": "genetics/topic09/#MATCH-chromosome_alterations_basic-button-container"
     },
     {
       "added": null,
@@ -3323,15 +3383,26 @@
       "url": "genetics/topic09/#MATCH-chromosome_shapes-button-container"
     },
     {
-      "added": null,
-      "created": "2022-11-29",
-      "family": "0bf36f22439a2c6bf7e6e786ec7a680c9457de71:matching_sets/chromosome_alterations.yml",
-      "id": "genetics/topic09/bbq-WOMC-chromosome_alterations-questions.txt",
-      "name": "Chromosome Structure Alterations from Descriptions",
+      "added": "2026-12-10",
+      "created": "2026-12-10",
+      "family": "d022fcd08fa6095a6709e28931d10e5c09cb6bd3:problems/matching_sets/inheritance/chromosome_alterations_advanced.yml",
+      "id": "genetics/topic09/bbq-WOMC-chromosome_alterations_advanced-questions.txt",
+      "name": "Inversion and Translocation Subtypes from Descriptions",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-11-09",
-      "url": "genetics/topic09/#WOMC-chromosome_alterations-button-container"
+      "updated": "2026-12-10",
+      "url": "genetics/topic09/#WOMC-chromosome_alterations_advanced-button-container"
+    },
+    {
+      "added": "2026-12-10",
+      "created": "2026-12-10",
+      "family": "d022fcd08fa6095a6709e28931d10e5c09cb6bd3:problems/matching_sets/inheritance/chromosome_alterations_basic.yml",
+      "id": "genetics/topic09/bbq-WOMC-chromosome_alterations_basic-questions.txt",
+      "name": "Chromosome Alteration Types from Descriptions",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "updated": "2026-12-10",
+      "url": "genetics/topic09/#WOMC-chromosome_alterations_basic-button-container"
     },
     {
       "added": null,
@@ -3352,7 +3423,7 @@
       "name": "Chromosome Alterations from Diagrams",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-06",
+      "updated": "2026-12-10",
       "url": "genetics/topic09/#chromosome_alterations_visual-matching-button-container"
     },
     {
@@ -3363,7 +3434,7 @@
       "name": "Chromosome Alteration Diagrams from Names",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-06",
+      "updated": "2026-12-10",
       "url": "genetics/topic09/#chromosome_alterations_visual-which_one-flipped-button-container"
     },
     {
@@ -3374,11 +3445,11 @@
       "name": "Chromosome Alterations from Diagrams",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-06",
+      "updated": "2026-12-10",
       "url": "genetics/topic09/#chromosome_alterations_visual-which_one-button-container"
     },
     {
-      "added": null,
+      "added": "2026-12-09",
       "created": "2026-12-08",
       "family": "d41c5f5d177cad2d56f4b21fc19e9020ff4c93cc:problems/inheritance-problems/chromosome_visuals/chromosome_banding.py",
       "id": "genetics/topic09/bbq-chromosome_banding-questions.txt",
@@ -3389,7 +3460,7 @@
       "url": "genetics/topic09/#chromosome_banding-button-container"
     },
     {
-      "added": null,
+      "added": "2026-12-09",
       "created": "2026-12-08",
       "family": "4ffbbefb6f3b9a50151a4db3f951c28092530117:problems/inheritance-problems/chromosome_visuals/chromosome_fish_banding.py",
       "id": "genetics/topic09/bbq-chromosome_false_color_banding-questions.txt",
@@ -3411,7 +3482,7 @@
       "url": "genetics/topic09/#cyto_aneuploidy_karyotype-5_choices-button-container"
     },
     {
-      "added": null,
+      "added": "2026-12-09",
       "created": "2026-12-09",
       "family": "0a85bb01133faff0807e14e26f1c4122e6ab1bd7:problems/inheritance-problems/cytogenetic_notation/cyto_aneuploidy_vs_polyploidy.py",
       "id": "genetics/topic09/bbq-cyto_aneuploidy_vs_polyploidy-questions.txt",
@@ -3455,7 +3526,7 @@
       "url": "genetics/topic09/#cyto_disorder_karyotypes-5_choices-button-container"
     },
     {
-      "added": null,
+      "added": "2026-12-09",
       "created": "2026-12-09",
       "family": "0a85bb01133faff0807e14e26f1c4122e6ab1bd7:problems/inheritance-problems/cytogenetic_notation/cyto_gamete_fusion_zygote_count.py",
       "id": "genetics/topic09/bbq-cyto_gamete_fusion_zygote_count-questions.txt",
@@ -3466,7 +3537,7 @@
       "url": "genetics/topic09/#cyto_gamete_fusion_zygote_count-button-container"
     },
     {
-      "added": null,
+      "added": "2026-12-09",
       "created": "2026-12-09",
       "family": "0a85bb01133faff0807e14e26f1c4122e6ab1bd7:problems/inheritance-problems/cytogenetic_notation/cyto_nondisjunction_from_gamete_counts.py",
       "id": "genetics/topic09/bbq-cyto_nondisjunction_from_gamete_counts-questions.txt",
@@ -3572,7 +3643,7 @@
       "name": "Chromosomal Translocation Outcomes (Chromosome Diagrams)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-06",
+      "updated": "2026-12-10",
       "url": "genetics/topic09/#letter_translocation_visual-button-container"
     },
     {
@@ -3594,7 +3665,7 @@
       "name": "Monoploid and Haploid Numbers from Chromosome Counts",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-06",
+      "updated": "2026-12-10",
       "url": "genetics/topic09/#polyploid-monoploid_v_haploid-button-container"
     },
     {
@@ -3605,7 +3676,7 @@
       "name": "Gametes from Robertsonian Translocation",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-06",
+      "updated": "2026-12-10",
       "url": "genetics/topic09/#robertsonian_gametes-button-container"
     },
     {
@@ -3616,7 +3687,7 @@
       "name": "Gametes from Balanced Translocation Segregation",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-06",
+      "updated": "2026-12-10",
       "url": "genetics/topic09/#translocation_meiosis_gametes-button-container"
     },
     {
@@ -6283,7 +6354,7 @@
     {
       "icon": "\ud83e\udeb0",
       "key": "genetics",
-      "sets": 167,
+      "sets": 169,
       "title": "Genetics",
       "topics": 11,
       "url": "genetics/"
@@ -6330,11 +6401,46 @@
     }
   ],
   "totals": {
-    "sets": 537,
+    "sets": 539,
     "subjects": 7,
     "topics": 57
   },
   "updated": [
+    {
+      "date": "2026-12-10",
+      "name": "Monoploid and Haploid Numbers from Chromosome Counts",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#polyploid-monoploid_v_haploid-button-container"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "Gametes from Robertsonian Translocation",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#robertsonian_gametes-button-container"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "Gametes from Balanced Translocation Segregation",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#translocation_meiosis_gametes-button-container"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "Chromosome Alterations from Diagrams",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#chromosome_alterations_visual-matching-button-container"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "Chromosomal Translocation Outcomes (Chromosome Diagrams)",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#letter_translocation_visual-button-container"
+    },
     {
       "date": "2026-12-09",
       "name": "Regions, Bands, and Subdivisions from Cytoband Labels",
@@ -6554,13 +6660,6 @@
     },
     {
       "date": "2026-12-06",
-      "name": "Monoploid and Haploid Numbers from Chromosome Counts",
-      "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#polyploid-monoploid_v_haploid-button-container"
-    },
-    {
-      "date": "2026-12-06",
       "name": "Metabolic Pathway Precursor Order from Mutant Growth Data (4 Metabolites)",
       "subject": "Molecular Biology",
       "topic": "Historical Experiments",
@@ -6607,20 +6706,6 @@
       "subject": "Laboratory",
       "topic": "PCR and Electrophoresis",
       "url": "laboratory/topic11/#RT-qPCR-button-container"
-    },
-    {
-      "date": "2026-12-06",
-      "name": "Gametes from Robertsonian Translocation",
-      "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#robertsonian_gametes-button-container"
-    },
-    {
-      "date": "2026-12-06",
-      "name": "Gametes from Balanced Translocation Segregation",
-      "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#translocation_meiosis_gametes-button-container"
     },
     {
       "date": "2026-12-06",
@@ -6673,24 +6758,10 @@
     },
     {
       "date": "2026-12-06",
-      "name": "Chromosome Alterations from Diagrams",
-      "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#chromosome_alterations_visual-matching-button-container"
-    },
-    {
-      "date": "2026-12-06",
       "name": "Chromosomal Translocation Outcomes (Text)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
       "url": "genetics/topic09/#letter_translocation_color-button-container"
-    },
-    {
-      "date": "2026-12-06",
-      "name": "Chromosomal Translocation Outcomes (Chromosome Diagrams)",
-      "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#letter_translocation_visual-button-container"
     },
     {
       "date": "2026-12-06",
@@ -7188,13 +7259,6 @@
       "subject": "Biochemistry",
       "topic": "Enzyme Inhibition",
       "url": "biochemistry/topic08/#TFMS-chymotrypsin-button-container"
-    },
-    {
-      "date": "2026-11-09",
-      "name": "Chromosome Structure Alterations from Descriptions",
-      "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#MATCH-chromosome_alterations-button-container"
     },
     {
       "date": "2026-11-09",
