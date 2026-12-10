@@ -5672,13 +5672,13 @@
     },
     {
       "added": null,
-      "created": "2022-10-07",
-      "family": "3f3ed46bac1f2f313cd59707f0c833e538094f39:matching_sets/stem_cell_potency.yml",
+      "created": null,
+      "family": null,
       "id": "biotechnology/topic05/bbq-MATCH-stem_cell_potency-questions.txt",
       "name": "Stem Cell Potency Levels from Definitions",
       "subject": "Biotechnology",
       "topic": "Medicinal Biotechnology",
-      "updated": "2026-11-17",
+      "updated": null,
       "url": "biotechnology/topic05/#MATCH-stem_cell_potency-button-container"
     },
     {
@@ -5793,13 +5793,13 @@
     },
     {
       "added": null,
-      "created": "2022-10-07",
-      "family": "3f3ed46bac1f2f313cd59707f0c833e538094f39:matching_sets/stem_cell_potency.yml",
+      "created": null,
+      "family": null,
       "id": "biotechnology/topic05/bbq-WOMC-stem_cell_potency-questions.txt",
       "name": "Stem Cell Potency Levels from Definitions",
       "subject": "Biotechnology",
       "topic": "Medicinal Biotechnology",
-      "updated": "2026-11-17",
+      "updated": null,
       "url": "biotechnology/topic05/#WOMC-stem_cell_potency-button-container"
     },
     {
@@ -6079,13 +6079,13 @@
     },
     {
       "added": null,
-      "created": "2022-10-07",
-      "family": "3f3ed46bac1f2f313cd59707f0c833e538094f39:matching_sets/stem_cell_potency.yml",
+      "created": null,
+      "family": null,
       "id": "other/topic01/bbq-MATCH-stem_cell_potency-questions.txt",
       "name": "Stem Cell Potency Levels from Definitions",
       "subject": "Other",
       "topic": "Cell Biology",
-      "updated": "2026-11-17",
+      "updated": null,
       "url": "other/topic01/#MATCH-stem_cell_potency-button-container"
     },
     {
@@ -6277,13 +6277,13 @@
     },
     {
       "added": null,
-      "created": "2022-10-07",
-      "family": "3f3ed46bac1f2f313cd59707f0c833e538094f39:matching_sets/stem_cell_potency.yml",
+      "created": null,
+      "family": null,
       "id": "other/topic01/bbq-WOMC-stem_cell_potency-questions.txt",
       "name": "Stem Cell Potency Levels from Definitions",
       "subject": "Other",
       "topic": "Cell Biology",
-      "updated": "2026-11-17",
+      "updated": null,
       "url": "other/topic01/#WOMC-stem_cell_potency-button-container"
     },
     {
@@ -6818,13 +6818,6 @@
       "subject": "Biotechnology",
       "topic": "Regulation in Biotechnology",
       "url": "biotechnology/topic06/#MATCH-intellectual_property-button-container"
-    },
-    {
-      "date": "2026-11-17",
-      "name": "Stem Cell Potency Levels from Definitions",
-      "subject": "Biotechnology",
-      "topic": "Medicinal Biotechnology",
-      "url": "biotechnology/topic05/#MATCH-stem_cell_potency-button-container"
     },
     {
       "date": "2026-11-17",
