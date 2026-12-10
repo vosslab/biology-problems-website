@@ -41,6 +41,7 @@ SUBJECT_KEY_RE = re.compile(r"^[a-z_]+$")
 TOPIC_KEY_RE = re.compile(r"^topic\d{2}$")
 TOPIC_ALIAS_RE = re.compile(r"^[a-z0-9_]+$")
 SECTION_ID_RE = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+BANK_FILENAME_RE = re.compile(r"bbq-[^/\\]+-questions\.txt")
 OTHER_SECTION_ID = "other-problem-sets"
 LIBRETEXTS_PREFIX = "https://bio.libretexts.org/"
 
@@ -65,6 +66,13 @@ class LibreTextsLink:
 
 
 @dataclasses.dataclass(frozen=True)
+class TopicSection:
+	key: str
+	title: str
+	bank_order: tuple[str, ...] = ()
+
+
+@dataclasses.dataclass(frozen=True)
 class Topic:
 	key: str
 	title: str
@@ -75,7 +83,7 @@ class Topic:
 	# (CSV task files and former page-only CLI filters). None when no
 	# alias has been assigned. Charset [a-z0-9_]; unique per subject.
 	alias: "str | None"
-	sections: tuple[tuple[str, str], ...] = ()
+	sections: tuple[TopicSection, ...] = ()
 
 
 @dataclasses.dataclass(frozen=True)
@@ -118,22 +126,33 @@ def _validate_libretexts(payload: dict, topic_key: str) -> "LibreTextsLink | Non
 	return LibreTextsLink(url=url, unit=unit, chapter=chapter)
 
 
-def _validate_sections(topic_key: str, payload: object) -> tuple[tuple[str, str], ...]:
+def _validate_sections(topic_key: str, payload: object) -> tuple[TopicSection, ...]:
 	if not isinstance(payload, list):
 		raise MetadataError(f"{topic_key}: sections must be a list")
-	sections: dict[str, str] = {}
+	sections: dict[str, TopicSection] = {}
 	for entry in payload:
-		if not isinstance(entry, dict) or entry.keys() != {"id", "title"}:
+		if not isinstance(entry, dict) or not {"id", "title"} <= entry.keys():
 			raise MetadataError(f"{topic_key}: each section requires an id and title")
 		key, title = entry["id"], entry["title"]
 		if not isinstance(key, str) or not SECTION_ID_RE.fullmatch(key):
 			raise MetadataError(f"{topic_key}: invalid section id {key!r}")
+		unknown = entry.keys() - {"id", "title", "bank_order"}
+		if unknown:
+			raise MetadataError(f"{topic_key}: section {key!r} has unknown keys {sorted(unknown)}")
 		if key in sections or key == OTHER_SECTION_ID:
 			raise MetadataError(f"{topic_key}: duplicate or reserved section id {key!r}")
 		if not isinstance(title, str) or not title.strip() or len(title.splitlines()) != 1:
 			raise MetadataError(f"{topic_key}: section {key!r} requires a single-line title")
-		sections[key] = title.strip()
-	return tuple(sections.items())
+		bank_order = entry.get("bank_order", [])
+		if not isinstance(bank_order, list) or any(
+			not isinstance(name, str) or not BANK_FILENAME_RE.fullmatch(name)
+			for name in bank_order
+		):
+			raise MetadataError(f"{topic_key}: section {key!r} bank_order must list BBQ filenames")
+		if len(set(bank_order)) != len(bank_order):
+			raise MetadataError(f"{topic_key}: section {key!r} bank_order has duplicate filenames")
+		sections[key] = TopicSection(key, title.strip(), tuple(bank_order))
+	return tuple(sections.values())
 
 
 #============================================

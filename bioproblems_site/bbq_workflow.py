@@ -241,7 +241,7 @@ def _load_scoped_task_rows(scope: BuildScope) -> list[list[dict[str, object]]]:
 			)
 	alias_map = metadata_module.build_topic_alias_map(subjects)
 	topic_sections = {
-		(subject.key, topic.key): dict(topic.sections)
+		(subject.key, topic.key): {section.key for section in topic.sections}
 		for subject in subjects.values() for topic in subject.topics
 	}
 	if scope.tasks_csv:

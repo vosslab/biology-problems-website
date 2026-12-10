@@ -60,10 +60,16 @@ Each `sections` entry has an `id` and `title`. Use lowercase letters, digits, an
 single hyphens in IDs. Keep an ID when renaming its displayed title so links keep
 working. The ID `other-problem-sets` is reserved for unassigned banks.
 
+Use the optional `bank_order` list to place selected BBQ filenames first in a
+section. The remaining banks follow in filename order. Assign banks to sections
+through their task rows.
+
 ```yaml
 sections:
   - id: deletion-mapping
-    title: Deletion Mapping
+    title: Deletion Mapping and Complementation
+    bank_order:
+      - bbq-deletion_gene_mapping-EASY-MC-questions.txt
 ```
 
 The `libretexts` block (when present) requires `url` (must start with

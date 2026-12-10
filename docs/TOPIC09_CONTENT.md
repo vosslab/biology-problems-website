@@ -33,26 +33,27 @@ other dictionary anagrams. Deletion intervals and presentation also vary between
 
 ## Other chapter content
 
-- The five cytogenetic notation banks cover mixed aneuploidy interpretation, band proximity,
-  clinical-description-to-notation, rearrangement notation, and reading the region,
-  band, sub-band, and subdivision digits in a cytoband label.
-- Ploidy and Chromosome Number Changes includes separate banks for distinguishing
-  aneuploidy and polyploidy, locating meiotic nondisjunction, and predicting zygote
-  chromosome counts after gamete fusion. Each bank has 50 questions.
-- The adjacent Giemsa homolog-matching banks show the same kind of staining pattern
-  in grayscale and false color, with softly blended boundaries. Each false color
-  represents one staining intensity.
+- Chromosome Anatomy and Banding covers centromere position, Giemsa homolog matching
+  in grayscale and false color, cytoband labels, and proximal and distal bands.
+- Karyotype Notation covers writing notation from disorder descriptions and reading
+  rearrangement notation.
+- Polyploidy follows karyotype notation, as in Lecture 10. Students distinguish
+  monoploid and haploid numbers and calculate gamete chromosome counts in polyploid
+  plants. The banks vary their scenarios.
+- Aneuploidy and Nondisjunction opens with a comparison of aneuploidy and polyploidy.
+  Students then interpret aneuploid karyotypes, locate the meiotic nondisjunction
+  event, and predict zygote chromosome counts after gamete fusion.
+- Duplications and Unequal Crossing Over follows deletion mapping. It uses the
+  tandem-repeat crossover problem worked in Lecture 12D.
 - Keep both Chromosomal Translocation Outcomes banks. Text and Chromosome Diagrams offer
   different representations of the same orientation problem; titles identify the difference.
 - Keep balanced-translocation segregation and Robertsonian gametes: they assess meiotic
   products rather than fragment orientation.
-- Keep both polyploid banks: gamete chromosome counts and the distinction between monoploid
-  and haploid numbers. Website tasks select their scenarios randomly.
-- Keep the existing Matching/WOMC pairs and the three visual chromosome-alteration formats.
-  Their registrations and assessment behavior are preserved.
+- Chromosome Rearrangements includes the basic Matching/WOMC pair and three visual
+  chromosome-alteration formats. Inversion and Translocation Review uses the advanced pair.
   The visual formats use full alteration names with consistent text colors and gene-order
   descriptions that identify centromeres and breaks.
-- Include one inversion meiosis bank with both paracentric and pericentric inversions.
+- Separate the paracentric and pericentric inversion meiosis banks.
   Students select direct crossover products or chromosomes that can reach a gamete intact.
 
 ## Missing question bank

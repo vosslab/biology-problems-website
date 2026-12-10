@@ -1,30 +1,30 @@
 subject,topic,script,flags,input,notes,section
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/chromosome_banding.py,,,,chromosome-structure
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/chromosome_false_color_banding.py,,,,chromosome-structure
-genetics,chromosomal_disorders,{bp_root}/inheritance-problems/cytogenetic_notation/cyto_aneuploidy_vs_polyploidy.py,,,,polyploidy
-genetics,chromosomal_disorders,{bp_root}/inheritance-problems/cytogenetic_notation/cyto_nondisjunction_from_gamete_counts.py,,,,polyploidy
-genetics,chromosomal_disorders,{bp_root}/inheritance-problems/cytogenetic_notation/cyto_gamete_fusion_zygote_count.py,,,,polyploidy
-genetics,chromosomal_disorders,{bp_root}/inheritance-problems/cytogenetic_notation/cyto_aneuploidy_karyotype.py,--scenario mixed,,,cytogenetic-notation
-genetics,chromosomal_disorders,{bp_root}/inheritance-problems/cytogenetic_notation/cyto_band_proximity.py,,,,cytogenetic-notation
+genetics,chromosomal_disorders,{bp_root}/inheritance-problems/cytogenetic_notation/cyto_aneuploidy_vs_polyploidy.py,,,,aneuploidy
+genetics,chromosomal_disorders,{bp_root}/inheritance-problems/cytogenetic_notation/cyto_nondisjunction_from_gamete_counts.py,,,,aneuploidy
+genetics,chromosomal_disorders,{bp_root}/inheritance-problems/cytogenetic_notation/cyto_gamete_fusion_zygote_count.py,,,,aneuploidy
+genetics,chromosomal_disorders,{bp_root}/inheritance-problems/cytogenetic_notation/cyto_aneuploidy_karyotype.py,--scenario mixed,,,aneuploidy
+genetics,chromosomal_disorders,{bp_root}/inheritance-problems/cytogenetic_notation/cyto_band_proximity.py,,,,chromosome-structure
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/cytogenetic_notation/cyto_disorder_karyotypes.py,,,,cytogenetic-notation
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/cytogenetic_notation/cyto_rearrangement_karyotypes.py,,,,cytogenetic-notation
-genetics,chromosomal_disorders,{bp_root}/inheritance-problems/cytogenetic_notation/cyto_band_label_parts.py,,,,cytogenetic-notation
+genetics,chromosomal_disorders,{bp_root}/inheritance-problems/cytogenetic_notation/cyto_band_label_parts.py,,,,chromosome-structure
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py,--easy,,,deletion-mapping
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py,--words --fib,,,deletion-mapping
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py,--rigorous,,,deletion-mapping
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py,--num-genes 12 --fib,,,deletion-mapping
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/letter_translocation_color.py,,,,translocations
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/letter_translocation_visual.py,,,,translocations
-genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/chromosome_alterations_visual.py,--matching,,,chromosome-structure
-genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/chromosome_alterations_visual.py,--mc,,,chromosome-structure
-genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/chromosome_alterations_visual.py,--mc --flip,,,chromosome-structure
-genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/unequal_crossover_duplication_meiosis.py,,,,chromosome-structure
+genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/chromosome_alterations_visual.py,--matching,,,rearrangements
+genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/chromosome_alterations_visual.py,--mc,,,rearrangements
+genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/chromosome_alterations_visual.py,--mc --flip,,,rearrangements
+genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/unequal_crossover_duplication_meiosis.py,,,,duplications
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/inversion_meiosis.py,--peri-only,,,inversions
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/inversion_meiosis.py,--para-only,,,inversions
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/robertsonian_gametes.py,,,,translocations
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/translocation_meiosis_gametes.py,,,,translocations
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/polyploid/polyploid-gametes.py,,,,polyploidy
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/polyploid/polyploid-monoploid_v_haploid.py,--scenario-select random,,,polyploidy
-genetics,chromosomal_disorders,YMATCH,,{bp_match}/inheritance/chromosome_alterations_basic.yml,,chromosome-structure
+genetics,chromosomal_disorders,YMATCH,,{bp_match}/inheritance/chromosome_alterations_basic.yml,,rearrangements
 genetics,chromosomal_disorders,YMATCH,,{bp_match}/inheritance/chromosome_shapes.yml,,chromosome-structure
 genetics,chromosomal_disorders,YMATCH,,{bp_match}/inheritance/chromosome_alterations_advanced.yml,,chapter-review

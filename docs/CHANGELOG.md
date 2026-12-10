@@ -2,6 +2,10 @@
 
 ## 2026-12-10
 
+- Put Polyploidy before Aneuploidy and Nondisjunction in Genetics Topic 09, following Lecture 10.
+  Give Duplications and Unequal Crossing Over its own section and group banding, karyotype notation,
+  and rearrangement practice by task.
+- Allow topic sections to list banks in teaching order while preserving their existing links.
 - Place the basic chromosome alteration bank in the opening section of
   Chromosomal Disorders and the advanced bank in the final Chapter Review section.
 - Add catalog titles for the Matching and WOMC versions of both chromosome alteration banks.

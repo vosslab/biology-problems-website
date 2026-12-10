@@ -92,7 +92,7 @@ def get_libretexts_link(topic_folder: str) -> dict | None:
 	return _get_topic_entry(topic_folder).get("libretexts")
 
 
-def get_topic_sections(topic_folder: str) -> tuple[tuple[str, str], ...]:
+def get_topic_sections(topic_folder: str) -> tuple[metadata.TopicSection, ...]:
 	return _get_topic_entry(topic_folder)["sections"]
 
 

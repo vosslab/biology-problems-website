@@ -331,19 +331,35 @@ genetics:
         and the products of inversions and translocations.
       sections:
         - id: chromosome-structure
-          title: Chromosome Structure and Alterations
+          title: Chromosome Anatomy and Banding
         - id: cytogenetic-notation
-          title: Cytogenetic Notation
+          title: Karyotype Notation
+        - id: polyploidy
+          title: Polyploidy
+          bank_order:
+            - bbq-polyploid-monoploid_v_haploid-questions.txt
+        - id: aneuploidy
+          title: Aneuploidy and Nondisjunction
+          bank_order:
+            - bbq-cyto_aneuploidy_vs_polyploidy-questions.txt
+            - bbq-cyto_aneuploidy_karyotype-5_choices-questions.txt
+            - bbq-cyto_nondisjunction_from_gamete_counts-questions.txt
+        - id: rearrangements
+          title: Chromosome Rearrangements
         - id: deletion-mapping
-          title: Deletion Mapping
+          title: Deletion Mapping and Complementation
+          bank_order:
+            - bbq-deletion_gene_mapping-EASY-MC-questions.txt
+            - bbq-deletion_gene_mapping-MEDIUM-words-FIB-questions.txt
+            - bbq-deletion_gene_mapping-RIGOROUS-MC-questions.txt
+        - id: duplications
+          title: Duplications and Unequal Crossing Over
         - id: inversions
           title: Chromosomal Inversions
         - id: translocations
           title: Chromosomal Translocations
-        - id: polyploidy
-          title: Ploidy and Chromosome Number Changes
         - id: chapter-review
-          title: Chapter Review
+          title: Inversion and Translocation Review
       libretexts:
         url: "https://bio.libretexts.org/Courses/Roosevelt_University/Advanced_Genetics:_Mechanisms_of_Inheritance_and_Analysis/09:_Chromosomal_Disorders"
         chapter: 9

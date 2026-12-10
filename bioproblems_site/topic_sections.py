@@ -44,7 +44,15 @@ def group_banks(topic_folder: str, bbq_files: list[str]) -> list[tuple[str, str,
 
 	if not any(groups):
 		return [("", "", bbq_files)]
-	result = [(key, title, groups[key]) for key, title in sections if key in groups]
+	result = []
+	for section in sections:
+		section_banks = groups.get(section.key)
+		if not section_banks:
+			continue
+		if section.bank_order:
+			positions = {name: position for position, name in enumerate(section.bank_order)}
+			section_banks.sort(key=lambda bank: positions.get(Path(bank).name, len(positions)))
+		result.append((section.key, section.title, section_banks))
 	if "" in groups:
 		result.append((metadata.OTHER_SECTION_ID, "Other Problem Sets", groups[""]))
 	return result
