@@ -342,6 +342,8 @@ genetics:
           title: Chromosomal Translocations
         - id: polyploidy
           title: Ploidy and Chromosome Number Changes
+        - id: chapter-review
+          title: Chapter Review
       libretexts:
         url: "https://bio.libretexts.org/Courses/Roosevelt_University/Advanced_Genetics:_Mechanisms_of_Inheritance_and_Analysis/09:_Chromosomal_Disorders"
         chapter: 9

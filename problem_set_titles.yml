@@ -39,6 +39,10 @@ bbq-MATCH-central_dogma_terms-questions.txt: Central Dogma Stages from Related T
 bbq-MATCH-chi-square_terms-questions.txt: Chi-Square Terms from Definitions (Matching)
 bbq-MATCH-chromosome_alterations-questions.txt: Chromosome Structure Alterations from
   Descriptions (Matching)
+bbq-MATCH-chromosome_alterations_advanced-questions.txt: Inversion and Translocation
+  Subtypes from Descriptions (Matching)
+bbq-MATCH-chromosome_alterations_basic-questions.txt: Chromosome Alteration Types
+  from Descriptions (Matching)
 bbq-MATCH-chromosome_shapes-questions.txt: Chromosome Shapes from Descriptions (Matching)
 bbq-MATCH-clinical_trial_phases-questions.txt: Clinical Trial Phases from Descriptions
   (Matching)
@@ -246,6 +250,10 @@ bbq-WOMC-central_dogma_terms-questions.txt: Central Dogma Stages from Related Te
 bbq-WOMC-chi-square_terms-questions.txt: Chi-Square Terms from Definitions (WOMC)
 bbq-WOMC-chromosome_alterations-questions.txt: Chromosome Structure Alterations from
   Descriptions (WOMC)
+bbq-WOMC-chromosome_alterations_advanced-questions.txt: Inversion and Translocation
+  Subtypes from Descriptions (WOMC)
+bbq-WOMC-chromosome_alterations_basic-questions.txt: Chromosome Alteration Types
+  from Descriptions (WOMC)
 bbq-WOMC-chromosome_shapes-questions.txt: Chromosome Shapes from Descriptions (WOMC)
 bbq-WOMC-clinical_trial_phases-questions.txt: Clinical Trial Phases from Descriptions
   (WOMC)

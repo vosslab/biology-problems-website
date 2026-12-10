@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-10
+
+- Place the basic chromosome alteration bank in the opening section of
+  Chromosomal Disorders and the advanced bank in the final Chapter Review section.
+- Add catalog titles for the Matching and WOMC versions of both chromosome alteration banks.
+
 ## 2026-12-09
 
 ### Fixes and Maintenance

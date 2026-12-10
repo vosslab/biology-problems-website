@@ -25,5 +25,6 @@ genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/translocation_meiosis_gametes.py,,,,translocations
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/polyploid/polyploid-gametes.py,,,,polyploidy
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/polyploid/polyploid-monoploid_v_haploid.py,--scenario-select random,,,polyploidy
-genetics,chromosomal_disorders,YMATCH,,{bp_match}/inheritance/chromosome_alterations.yml,,chromosome-structure
+genetics,chromosomal_disorders,YMATCH,,{bp_match}/inheritance/chromosome_alterations_basic.yml,,chromosome-structure
 genetics,chromosomal_disorders,YMATCH,,{bp_match}/inheritance/chromosome_shapes.yml,,chromosome-structure
+genetics,chromosomal_disorders,YMATCH,,{bp_match}/inheritance/chromosome_alterations_advanced.yml,,chapter-review
