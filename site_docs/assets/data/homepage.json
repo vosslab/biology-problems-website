@@ -6057,17 +6057,6 @@
     },
     {
       "added": null,
-      "created": null,
-      "family": null,
-      "id": "other/topic01/bbq-MATCH-stem_cell_potency-questions.txt",
-      "name": "Stem Cell Potency Levels from Definitions",
-      "subject": "Other",
-      "topic": "Cell Biology",
-      "updated": null,
-      "url": "other/topic01/#MATCH-stem_cell_potency-button-container"
-    },
-    {
-      "added": null,
       "created": "2023-02-10",
       "family": "4b693767528a855b13e0463f3b903728a61bb087:matching_sets/trophic_classes.yml",
       "id": "other/topic01/bbq-MATCH-trophic_classes-questions.txt",
@@ -6255,17 +6244,6 @@
     },
     {
       "added": null,
-      "created": null,
-      "family": null,
-      "id": "other/topic01/bbq-WOMC-stem_cell_potency-questions.txt",
-      "name": "Stem Cell Potency Levels from Definitions",
-      "subject": "Other",
-      "topic": "Cell Biology",
-      "updated": null,
-      "url": "other/topic01/#WOMC-stem_cell_potency-button-container"
-    },
-    {
-      "added": null,
       "created": "2023-02-10",
       "family": "4b693767528a855b13e0463f3b903728a61bb087:matching_sets/trophic_classes.yml",
       "id": "other/topic01/bbq-WOMC-trophic_classes-questions.txt",
@@ -6372,14 +6350,14 @@
     {
       "icon": "\ud83d\udcda",
       "key": "other",
-      "sets": 30,
+      "sets": 28,
       "title": "Other",
       "topics": 2,
       "url": "other/"
     }
   ],
   "totals": {
-    "sets": 537,
+    "sets": 535,
     "subjects": 7,
     "topics": 57
   },

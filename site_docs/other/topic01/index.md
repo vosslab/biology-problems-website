@@ -344,36 +344,11 @@ Students analyze cell structure and function, calculate surface-to-volume ratios
 ## 1.3 Cell Division and Stem Cell Potency {#chapter-section-growth-and-development tabindex=-1}
 
 <details class="topic-section-banks" markdown="1" open>
-<summary aria-label="1.3 Cell Division and Stem Cell Potency, 3 problem sets">3 problem sets</summary>
-
-<section class="problem-set" markdown="1" aria-labelledby="stem-cell-potency-levels-from-definitions">
-
-### 1.3.1 Stem Cell Potency Levels from Definitions {#stem-cell-potency-levels-from-definitions}
-
-<div id="MATCH-stem_cell_potency-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-MATCH-stem_cell_potency-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-MATCH-stem_cell_potency-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-MATCH-stem_cell_potency.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-MATCH-stem_cell_potency-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-MATCH-stem_cell_potency.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-MATCH-stem_cell_potency-questions.txt" data-format="human_readable" data-filename="human_readable-MATCH-stem_cell_potency.html" aria-label="Generate Human-Readable">Human-Readable</button>
-<a class="md-button custom-button webwork_pgml" href="downloads/stem_cell_potency-matching.pgml" download aria-label="Download WeBWorK PGML">WeBWorK PGML</a>
-<span class="qpm-package-status" role="status" aria-live="polite"></span>
-<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
-</div>
-
-<div class="qpm-selftest" data-bbq="bbq-MATCH-stem_cell_potency-questions.txt">
-<div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-matching" title="Matching">Matching</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Remember" title="Retrieve relevant knowledge from memory by recognizing or recalling.">Remember <span class="bloom-level">&#10112;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Conceptual" title="Knowledge of categories, principles, theories, models, and how they relate.">Conceptual <span class="bloom-level">&#10113;</span></span></span>
-</div>
-  <div class="selftest-reroll-content"></div>
-</div>
-
-
-</section>
+<summary aria-label="1.3 Cell Division and Stem Cell Potency, 1 problem set">1 problem set</summary>
 
 <section class="problem-set" markdown="1" aria-labelledby="mitosis-and-meiosis">
 
-### 1.3.2 Mitosis and Meiosis {#mitosis-and-meiosis}
+### 1.3.1 Mitosis and Meiosis {#mitosis-and-meiosis}
 
 <div id="TFMS-mitosis_and_meiosis-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-TFMS-mitosis_and_meiosis-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -388,31 +363,6 @@ Students analyze cell structure and function, calculate surface-to-volume ratios
 <div class="qpm-selftest" data-bbq="bbq-TFMS-mitosis_and_meiosis-questions.txt">
 <div class="selftest-question-header selftest-question-placeholder">
 <span class="question-type-badges"><abbr class="question-type question-type-tfms" title="True/False Statements (Multiple Choice)">T/F Statements (MC)</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Remember" title="Retrieve relevant knowledge from memory by recognizing or recalling.">Remember <span class="bloom-level">&#10112;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Conceptual" title="Knowledge of categories, principles, theories, models, and how they relate.">Conceptual <span class="bloom-level">&#10113;</span></span></span>
-</div>
-  <div class="selftest-reroll-content"></div>
-</div>
-
-
-</section>
-
-<section class="problem-set" markdown="1" aria-labelledby="stem-cell-potency-levels-from-definitions_1">
-
-### 1.3.3 Stem Cell Potency Levels from Definitions {#stem-cell-potency-levels-from-definitions_1}
-
-<div id="WOMC-stem_cell_potency-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-WOMC-stem_cell_potency-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-WOMC-stem_cell_potency-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-WOMC-stem_cell_potency.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-WOMC-stem_cell_potency-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-WOMC-stem_cell_potency.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-WOMC-stem_cell_potency-questions.txt" data-format="human_readable" data-filename="human_readable-WOMC-stem_cell_potency.html" aria-label="Generate Human-Readable">Human-Readable</button>
-<a class="md-button custom-button webwork_pgml" href="downloads/stem_cell_potency-which_one.pgml" download aria-label="Download WeBWorK PGML">WeBWorK PGML</a>
-<span class="qpm-package-status" role="status" aria-live="polite"></span>
-<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
-</div>
-
-<div class="qpm-selftest" data-bbq="bbq-WOMC-stem_cell_potency-questions.txt">
-<div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-womc" title="Which One Multiple Choice (from matching content)">WOMC</abbr></span>
 <span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Remember" title="Retrieve relevant knowledge from memory by recognizing or recalling.">Remember <span class="bloom-level">&#10112;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Conceptual" title="Knowledge of categories, principles, theories, models, and how they relate.">Conceptual <span class="bloom-level">&#10113;</span></span></span>
 </div>
   <div class="selftest-reroll-content"></div>

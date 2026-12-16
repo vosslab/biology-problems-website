@@ -8,7 +8,7 @@ Questions ask students to work with concepts that cross traditional subject boun
 
 ## Topics
 
-1. [Cell Biology](topic01/index.md) <span class='topic-count' title='28 question sets'>28 question sets</span>
+1. [Cell Biology](topic01/index.md) <span class='topic-count' title='26 question sets'>26 question sets</span>
     - Students analyze cell structure and function, calculate surface-to-volume ratios for different cell shapes, compare prokaryotic and eukaryotic organelles, and interpret membrane transport mechanisms.
 
 2. [Biophysics](topic02/index.md) <span class='topic-count' title='2 question sets'>2 question sets</span>

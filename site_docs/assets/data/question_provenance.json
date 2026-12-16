@@ -4368,7 +4368,7 @@
     "source_updated": "2026-12-06"
   },
   "other/topic01/bbq-MATCH-cell_receptors-questions.txt": {
-    "output_fingerprint": "03ebd39dcce1e79c7a9a9efaaf571126284a4042c0e16477e7a3b1fb08f359d5",
+    "output_fingerprint": "fa33c2e1f90e46f0c20369f542f4f6f5ad3da5a2876d418e4777f7c44c316208",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "90f3fb1751a6ad9c9ab2440f8ad64fda2e6d74d779f654d3ecbc8c2c158d959c",
     "source_id": "bbc4cdab476f087aa9a15aa6426a1415e54ffca7:matching_sets/cell_receptors.yml",
@@ -4376,7 +4376,7 @@
     "source_updated": "2026-11-09"
   },
   "other/topic01/bbq-MATCH-cellular_structures-questions.txt": {
-    "output_fingerprint": "925c18aa66a9161f7e41715b85e36930196f59c9a61d2dbc3b9d21d820440efc",
+    "output_fingerprint": "15a81ece64e9d4db113af0ef5af8a4d8ed2d12babdf4d6023cce4261cb6ae8a5",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "b9f2f23b9b4b8d1937a4bb4386e7f0ce5eb4d4bdac48a3045ffedc4904976223",
     "source_id": "4b693767528a855b13e0463f3b903728a61bb087:matching_sets/cellular_structures.yml",
@@ -4384,7 +4384,7 @@
     "source_updated": "2026-11-09"
   },
   "other/topic01/bbq-MATCH-intercellular_junctions-questions.txt": {
-    "output_fingerprint": "b16914a47caa53194810ad33baae2de2a5d277019b021124ce50b9686f9678de",
+    "output_fingerprint": "a5b2d84edad5bce181690a45010e642e7c14aa692d53f2cbcdeba56ae4376070",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "0976aa30ce3c81695cbec7f276f30cc4d1e3fc1af86619daaffa55e85193f8d7",
     "source_id": "dc972975f6909cef088f82788923b5d4235c5ddf:matching_sets/intercellular_junctions.yml",
@@ -4392,7 +4392,7 @@
     "source_updated": "2026-11-09"
   },
   "other/topic01/bbq-MATCH-senses_receptor_types_by_modality-questions.txt": {
-    "output_fingerprint": "a885e06d504ce155366f68123332526275119139fff4e2b7083b922495bd3563",
+    "output_fingerprint": "954f7dcf829e10e98eab4d35b3df81265f9941f3fe16b4e1dbbc5beb20fca6a8",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "064df98f863995d943eb77645264c258e426c647b6c9355a11b669aa74baba2a",
     "source_id": "95873ca5481bb735dbca062c8e9975944b3a2c5e:problems/matching_sets/senses_receptor_types_by_modality.yml",
@@ -4400,7 +4400,7 @@
     "source_updated": "2026-11-09"
   },
   "other/topic01/bbq-MATCH-senses_signal_transduction_matching_set-questions.txt": {
-    "output_fingerprint": "a53ea4ca5d85d157b684c21188d47c082e729a3e3b2048949863b2c5bf939ba8",
+    "output_fingerprint": "3ef93cc0aa5d5881613b124bdec2ff8ab94504e610e7553e1be9772aa9597de5",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "7ef0d9c415543b5af974df7271aa279d44d23130d6a9f381dedd04e5289faf2e",
     "source_id": "95873ca5481bb735dbca062c8e9975944b3a2c5e:problems/matching_sets/senses_signal_transduction_matching_set.yml",
@@ -4408,7 +4408,7 @@
     "source_updated": "2026-11-09"
   },
   "other/topic01/bbq-MATCH-senses_taste_quality_to_stimulus-questions.txt": {
-    "output_fingerprint": "c6af3175db6bd7d420e123e2e18a0f72326a7d3e31f037966cbf3e5135d34059",
+    "output_fingerprint": "293fd41d52af366d672c61102e03ab780ea823b66b889b8c6139701b4a30358f",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "3175c54d8c6feabb678a923bf6647b2c6b40089b89756ab759c8e823acbe0c21",
     "source_id": "5d0854644273d5faa92b088eb0dba82fd23e18df:problems/matching_sets/senses_taste_quality_to_stimulus.yml",
@@ -4424,7 +4424,7 @@
     "source_updated": "2026-11-17"
   },
   "other/topic01/bbq-MATCH-trophic_classes-questions.txt": {
-    "output_fingerprint": "92ab82ef85fd7b225d815edc68c002a2972ba0b2dfcc6f81bafb20035b969ddb",
+    "output_fingerprint": "bbe1109fdbe5bb147f6433a33e0fb9f535ec5ff903690bc44782cf162dde0dea",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "f05870f8802a7db1810dbbe160ffb92300a5ac45ecd8dcddeac62123bb919534",
     "source_id": "4b693767528a855b13e0463f3b903728a61bb087:matching_sets/trophic_classes.yml",
@@ -4432,7 +4432,7 @@
     "source_updated": "2026-11-09"
   },
   "other/topic01/bbq-MATCH-trophic_organisms-questions.txt": {
-    "output_fingerprint": "5e0187e8e6e07be3dd13811c31835c42d12f3eaf221d23bfb1c3fc766cc0f9bc",
+    "output_fingerprint": "8fa467c321729fd318591d1459ea54544f6e12dad39daa10efa6feb470b5f1ad",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "0358f417d38b2238f32242afeb1ee15c758fdf4c581f0d01d32b827a8f919410",
     "source_id": "4b693767528a855b13e0463f3b903728a61bb087:matching_sets/trophic_organisms.yml",
@@ -4440,7 +4440,7 @@
     "source_updated": "2026-11-09"
   },
   "other/topic01/bbq-TFMS-cell_theory-questions.txt": {
-    "output_fingerprint": "213fa4f0c4577435a4d48c0f9af194d5de8b857d3a89e0c33957074ed2165311",
+    "output_fingerprint": "895d5c61354f547e8c48bc363d12087b79a09ed3c8fe1bce69a75ab8155d9b14",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "51775d2de0811a33f296c94f31faf1352398c42a1a6249af7149225bcd76b279",
     "source_id": "dc972975f6909cef088f82788923b5d4235c5ddf:multiple_choice_statements/cell_theory.yml",
@@ -4448,7 +4448,7 @@
     "source_updated": "2026-11-09"
   },
   "other/topic01/bbq-TFMS-fluid_mosaic_model-questions.txt": {
-    "output_fingerprint": "8654c12c174bc7e7b2990cda88cc9223db240fde7d7ca8ed2599f1b963f73404",
+    "output_fingerprint": "d04b2c3e5a1e9d2926336a146c6b37fe6045ccedd09873828919997530c19793",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "8f7b2748fc3f991f6db62ffe1f931a68a1fb46125b147a982f03b9f5dbfa80ee",
     "source_id": "4b693767528a855b13e0463f3b903728a61bb087:multiple_choice_statements/fluid_mosaic_model.yml",
@@ -4456,7 +4456,7 @@
     "source_updated": "2026-11-09"
   },
   "other/topic01/bbq-TFMS-membrane_diffusion-questions.txt": {
-    "output_fingerprint": "1012a9ff7a1381fa24fa292f9073a8e2cff719fe23b04341904e05f2ea8ff45e",
+    "output_fingerprint": "03ab5948ca5be59f434252b206a98e0ba21ce8cac33d6b19a025af01365a6e87",
     "source_commit": "1c1d6e7ec6739470031e1f7fabde529685a43e80",
     "source_fingerprint": "0c6a85969841da4625d7e46d167411af95728dc7455e1b7dda61f7deda61f8f4",
     "source_id": "f82d122ec6b6186817eca315791527635b204c48:multiple_choice_statements/membrane_diffusion.yml",
@@ -4464,7 +4464,7 @@
     "source_updated": "2026-07-12"
   },
   "other/topic01/bbq-TFMS-membrane_protein_functions-questions.txt": {
-    "output_fingerprint": "7ce3619fb11791d042aca1c0daf68f7cb5f7a2f8c24440e5ee1cd3062641802e",
+    "output_fingerprint": "1592f489235514b888a0aefcc14a711476edb3072a2a27beca602a213db97461",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "3704ec1e110457f1aeb86cac80b21932d0c91cc7820370d98d5cb41fde6612a6",
     "source_id": "4b693767528a855b13e0463f3b903728a61bb087:multiple_choice_statements/membrane_protein_functions.yml",
@@ -4472,7 +4472,7 @@
     "source_updated": "2026-11-09"
   },
   "other/topic01/bbq-TFMS-mitosis_and_meiosis-questions.txt": {
-    "output_fingerprint": "9008aa0b559682092675194ddd242b27a25efaef18c7b9fb94399a2130f49180",
+    "output_fingerprint": "0cc7772975bb47b11248d0ea7345ccbe39d77d9017aad39c966b83dce8111988",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "c2e1413f298a862e0f1f71c4bd0b021c59395e0d589ad288ee618c2f43bb7a05",
     "source_id": "8edd6dd8f2ccdc87e2613e08a82c0c44550d96ad:multiple_choice_statements/mitosis_and_meiosis.yml",
@@ -4480,7 +4480,7 @@
     "source_updated": "2026-11-09"
   },
   "other/topic01/bbq-TFMS-secondary_messenger-questions.txt": {
-    "output_fingerprint": "6d260e3778270249ccd49317e5946c6b6f1a9474d37e182a5b8fb6fcc3f283bc",
+    "output_fingerprint": "7b91c408940c1969c6da1941a55de6431fedc1555d3214852327e260e094483b",
     "source_commit": "b661440d82a389dc8c126a24e3adf0cc7435be5e",
     "source_fingerprint": "7455a4f46c711f3e6a1f1d9bfaa02c61cf33bbf3b6f91a2dc5aac89e0e1df844",
     "source_id": "f5fae70b9e601efae8ffd05cb484155fdcf7222b:multiple_choice_statements/secondary_messenger.yml",
@@ -4488,7 +4488,7 @@
     "source_updated": "2026-08-19"
   },
   "other/topic01/bbq-TFMS-senses_chemosensation_smell_taste-questions.txt": {
-    "output_fingerprint": "94768ec767fd0a01685d39f15acebf18614a898cfd0b5b6022265c425cc0ad89",
+    "output_fingerprint": "99b014047e59e51bc1b6c60fb598c5b9426f589024907c65aa32b90455e2f36b",
     "source_commit": "cea153c7c63f6a0fe3f513b8c2fc64d19093dd85",
     "source_fingerprint": "f18a2af3a98bdc7987418c4ed015f8e8056070068ed0c0c586c2a82737fd5be9",
     "source_id": "95873ca5481bb735dbca062c8e9975944b3a2c5e:problems/multiple_choice_statements/senses_chemosensation_smell_taste.yml",
@@ -4496,7 +4496,7 @@
     "source_updated": "2026-10-06"
   },
   "other/topic01/bbq-TFMS-senses_smell_vs_taste-questions.txt": {
-    "output_fingerprint": "1ad82386236487d327334b84248011b93d7096fbeb8127be4861b1cac058e5d9",
+    "output_fingerprint": "77e0a5eaa7f0f8b4ee1d8eddc11be07464f33dfc43cc46781d2b8d5b0ecd258a",
     "source_commit": "37b159a85e3857afc98bf085e1cf3f85b824e472",
     "source_fingerprint": "cbc680944321af4bd871236de6fae3a271d0e0666c3b1d965096b21c4f8f4bc6",
     "source_id": "95873ca5481bb735dbca062c8e9975944b3a2c5e:problems/multiple_choice_statements/senses_smell_vs_taste.yml",
@@ -4504,7 +4504,7 @@
     "source_updated": "2026-01-23"
   },
   "other/topic01/bbq-TFMS-senses_vision_hearing-questions.txt": {
-    "output_fingerprint": "55b439c730c5e713a843202704d90089a93d730602173882d62037dc0ad8815f",
+    "output_fingerprint": "797d99b9e7b174ce4ce829452a03681e8320d8301fd1b7b4dcfb99e230ac74bf",
     "source_commit": "37b159a85e3857afc98bf085e1cf3f85b824e472",
     "source_fingerprint": "096cf3042b885855d4e3bbb98b051df593bc71ffe498b855eb3fbd5d18686a9e",
     "source_id": "95873ca5481bb735dbca062c8e9975944b3a2c5e:problems/multiple_choice_statements/senses_vision_hearing.yml",
@@ -4512,7 +4512,7 @@
     "source_updated": "2026-01-23"
   },
   "other/topic01/bbq-WOMC-cell_receptors-questions.txt": {
-    "output_fingerprint": "7f3c5e03f403b12c406716b1bbd1bcf70b4d482a48d64f5b2a5a6138bf053c1c",
+    "output_fingerprint": "307fee75ad46e88813246b7bc291b72e9b3af4186c618ae2992d10fe409ac908",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "90f3fb1751a6ad9c9ab2440f8ad64fda2e6d74d779f654d3ecbc8c2c158d959c",
     "source_id": "bbc4cdab476f087aa9a15aa6426a1415e54ffca7:matching_sets/cell_receptors.yml",
@@ -4520,7 +4520,7 @@
     "source_updated": "2026-11-09"
   },
   "other/topic01/bbq-WOMC-cellular_structures-questions.txt": {
-    "output_fingerprint": "765434dc24595a772ed6e4b46b060d0bc044ec43e56fc4f994a44e476a757727",
+    "output_fingerprint": "b4ce897b9532499f4030a60af3274cdf6b89033ce79e4da5736c3bb794fff3f8",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "b9f2f23b9b4b8d1937a4bb4386e7f0ce5eb4d4bdac48a3045ffedc4904976223",
     "source_id": "4b693767528a855b13e0463f3b903728a61bb087:matching_sets/cellular_structures.yml",
@@ -4528,7 +4528,7 @@
     "source_updated": "2026-11-09"
   },
   "other/topic01/bbq-WOMC-intercellular_junctions-questions.txt": {
-    "output_fingerprint": "12d0daacc048c1e663047e9cc9630edb6c10e943ed18163a9f48863d92095f04",
+    "output_fingerprint": "1a8b18b41cc941c8604a1c6b0030406007260e845aa5cac587ba6617c7967f2a",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "0976aa30ce3c81695cbec7f276f30cc4d1e3fc1af86619daaffa55e85193f8d7",
     "source_id": "dc972975f6909cef088f82788923b5d4235c5ddf:matching_sets/intercellular_junctions.yml",
@@ -4536,7 +4536,7 @@
     "source_updated": "2026-11-09"
   },
   "other/topic01/bbq-WOMC-senses_receptor_types_by_modality-questions.txt": {
-    "output_fingerprint": "f72695c247a60d939f778681cae3f7021401fb228c50ae9ed6baeab84be613c3",
+    "output_fingerprint": "5cc657b76c2dfb175260676635a2850cb89485cbd62abdf5cf07bca2bbb7d701",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "064df98f863995d943eb77645264c258e426c647b6c9355a11b669aa74baba2a",
     "source_id": "95873ca5481bb735dbca062c8e9975944b3a2c5e:problems/matching_sets/senses_receptor_types_by_modality.yml",
@@ -4544,7 +4544,7 @@
     "source_updated": "2026-11-09"
   },
   "other/topic01/bbq-WOMC-senses_signal_transduction_matching_set-questions.txt": {
-    "output_fingerprint": "4d3ab648d7610a087c29c7586dfd7343952304116266ac0397bd80c50225a6e5",
+    "output_fingerprint": "33925c1ee28799e18efb331d6511b2488008a265dbcdaf60f5b667364f185f84",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "7ef0d9c415543b5af974df7271aa279d44d23130d6a9f381dedd04e5289faf2e",
     "source_id": "95873ca5481bb735dbca062c8e9975944b3a2c5e:problems/matching_sets/senses_signal_transduction_matching_set.yml",
@@ -4552,7 +4552,7 @@
     "source_updated": "2026-11-09"
   },
   "other/topic01/bbq-WOMC-senses_taste_quality_to_stimulus-questions.txt": {
-    "output_fingerprint": "f059e467a3bd624ddc0323016c70bed80c39f83ecfe971fa267d0f27e190f541",
+    "output_fingerprint": "8b4a8a4fe68b187c70388d81e8d00cb202c1cd3483016619b21c0ca0bef45fd4",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "3175c54d8c6feabb678a923bf6647b2c6b40089b89756ab759c8e823acbe0c21",
     "source_id": "5d0854644273d5faa92b088eb0dba82fd23e18df:problems/matching_sets/senses_taste_quality_to_stimulus.yml",
@@ -4568,7 +4568,7 @@
     "source_updated": "2026-11-17"
   },
   "other/topic01/bbq-WOMC-trophic_classes-questions.txt": {
-    "output_fingerprint": "4ba9c8f2b437fd2526bff919617021f809bdcd23122e9e57ca76ead33c3370ba",
+    "output_fingerprint": "6152c1ec541e62e01ec2efdf40a69917d14edd9c42bd658b720f98a2abbfbf62",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "f05870f8802a7db1810dbbe160ffb92300a5ac45ecd8dcddeac62123bb919534",
     "source_id": "4b693767528a855b13e0463f3b903728a61bb087:matching_sets/trophic_classes.yml",
@@ -4576,7 +4576,7 @@
     "source_updated": "2026-11-09"
   },
   "other/topic01/bbq-WOMC-trophic_organisms-questions.txt": {
-    "output_fingerprint": "3bf40ebc49ceaa9fc7df00f5289f28119701193fe55c5d904aa021478d8900b5",
+    "output_fingerprint": "0f49ccc3e58e3606681be1e02a34ddd83eab1da5fb029a81f8f6bb32339019bb",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "0358f417d38b2238f32242afeb1ee15c758fdf4c581f0d01d32b827a8f919410",
     "source_id": "4b693767528a855b13e0463f3b903728a61bb087:matching_sets/trophic_organisms.yml",
@@ -4584,7 +4584,7 @@
     "source_updated": "2026-11-09"
   },
   "other/topic01/bbq-cell_surf-to-vol_ratio-questions.txt": {
-    "output_fingerprint": "67b90507def2ed14e5307356b446114744e816c3503ee5c7dfa486cd0a7c8978",
+    "output_fingerprint": "8080ebfbf7917efa31d07336bad04bf534073c06575ab0ce06d8f2fd96021aaa",
     "source_commit": "b3107fada391e20de5d407f24d0994bfd39b3476",
     "source_fingerprint": "3c93b00a03278e9e9498e84d2667b12e2c85649afbccec68f795e2b7d0d8f587",
     "source_id": "406b9be8bc9deb08bcdfe532503f4fb8cfa8f36f:cell_biology-problems/cell_surf-to-vol_ratio.py",
@@ -4592,7 +4592,7 @@
     "source_updated": "2026-12-06"
   },
   "other/topic02/bbq-fret_overlap_colors-questions.txt": {
-    "output_fingerprint": "5ff7feb17b876a35be2daef529417d69422fbaac5b9b543ddd013c377aa7e5ff",
+    "output_fingerprint": "ee451a9639420b37641ecaa52e0fb4fb88e2532baebed0792baa197167b2312b",
     "source_commit": "b43f71cb79fb501b7f268eedd4bc7e1d7b12933d",
     "source_fingerprint": "895cd82b0f6755b04b7564c8aa43e51587daaeac10ff889cdbd2a91545694b4f",
     "source_id": "ac34b61348523301c49eeb40cb71efc914fc8537:fret_overlap.py",
@@ -4600,7 +4600,7 @@
     "source_updated": "2025-12-27"
   },
   "other/topic02/bbq-fret_permute_colors-questions.txt": {
-    "output_fingerprint": "16992aa376dda9f8f20135feda9a4120feeb3d32a1cebb9a7c03cade542fd903",
+    "output_fingerprint": "3c566f32ee5b28cc534ed946b39e82282c24621e4aa9758149d08753cf8aed33",
     "source_commit": "6c513cc834dd2a352c94bde086e1a6389e2aaf58",
     "source_fingerprint": "d2d0fc44d8b7baf3c3535c5552f9281fb023004af1fae1ee0b873b27e6c3d166",
     "source_id": "ac34b61348523301c49eeb40cb71efc914fc8537:fret_overlap.py",

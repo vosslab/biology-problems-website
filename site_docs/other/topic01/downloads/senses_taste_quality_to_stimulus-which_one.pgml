@@ -5,7 +5,7 @@
 ## DBsubject('Cell Biology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-12-06')
+## Date('2026-12-16')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -34,8 +34,8 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'stimulus',
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Sweet</span>',
-      '<span style="color: #007a00; font-weight:700;">Umami</span>',
       '<span style="color: #076dad; font-weight:700;">Sour</span>',
+      '<span style="color: #a719db; font-weight:700;">Salty</span>',
       '<span style="color: #c80085; font-weight:700;">Bitter</span>',
     ],
     'correct' => '<span style="color: #935d00; font-weight:700;">Sweet</span>',
@@ -47,7 +47,7 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Sweet</span>',
       '<span style="color: #007a00; font-weight:700;">Umami</span>',
-      '<span style="color: #a719db; font-weight:700;">Salty</span>',
+      '<span style="color: #076dad; font-weight:700;">Sour</span>',
       '<span style="color: #c80085; font-weight:700;">Bitter</span>',
     ],
     'correct' => '<span style="color: #935d00; font-weight:700;">Sweet</span>',
@@ -71,7 +71,7 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Sweet</span>',
       '<span style="color: #007a00; font-weight:700;">Umami</span>',
-      '<span style="color: #a719db; font-weight:700;">Salty</span>',
+      '<span style="color: #076dad; font-weight:700;">Sour</span>',
       '<span style="color: #c80085; font-weight:700;">Bitter</span>',
     ],
     'correct' => '<span style="color: #935d00; font-weight:700;">Sweet</span>',
@@ -82,8 +82,8 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'stimulus',
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Sweet</span>',
+      '<span style="color: #007a00; font-weight:700;">Umami</span>',
       '<span style="color: #076dad; font-weight:700;">Sour</span>',
-      '<span style="color: #a719db; font-weight:700;">Salty</span>',
       '<span style="color: #c80085; font-weight:700;">Bitter</span>',
     ],
     'correct' => '<span style="color: #935d00; font-weight:700;">Sweet</span>',
@@ -94,9 +94,9 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'stimulus',
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Sweet</span>',
+      '<span style="color: #007a00; font-weight:700;">Umami</span>',
       '<span style="color: #076dad; font-weight:700;">Sour</span>',
       '<span style="color: #a719db; font-weight:700;">Salty</span>',
-      '<span style="color: #c80085; font-weight:700;">Bitter</span>',
     ],
     'correct' => '<span style="color: #935d00; font-weight:700;">Sweet</span>',
   },
@@ -108,7 +108,7 @@ $showPartialCorrectAnswers = 0;
       '<span style="color: #935d00; font-weight:700;">Sweet</span>',
       '<span style="color: #007a00; font-weight:700;">Umami</span>',
       '<span style="color: #076dad; font-weight:700;">Sour</span>',
-      '<span style="color: #c80085; font-weight:700;">Bitter</span>',
+      '<span style="color: #a719db; font-weight:700;">Salty</span>',
     ],
     'correct' => '<span style="color: #935d00; font-weight:700;">Sweet</span>',
   },
@@ -117,8 +117,8 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'taste qualities',
     'singular_item' => 'stimulus',
     'choices' => [
-      '<span style="color: #935d00; font-weight:700;">Sweet</span>',
       '<span style="color: #007a00; font-weight:700;">Umami</span>',
+      '<span style="color: #076dad; font-weight:700;">Sour</span>',
       '<span style="color: #a719db; font-weight:700;">Salty</span>',
       '<span style="color: #c80085; font-weight:700;">Bitter</span>',
     ],
@@ -129,8 +129,8 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'taste qualities',
     'singular_item' => 'stimulus',
     'choices' => [
-      '<span style="color: #935d00; font-weight:700;">Sweet</span>',
       '<span style="color: #007a00; font-weight:700;">Umami</span>',
+      '<span style="color: #076dad; font-weight:700;">Sour</span>',
       '<span style="color: #a719db; font-weight:700;">Salty</span>',
       '<span style="color: #c80085; font-weight:700;">Bitter</span>',
     ],
@@ -143,7 +143,7 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Sweet</span>',
       '<span style="color: #007a00; font-weight:700;">Umami</span>',
-      '<span style="color: #076dad; font-weight:700;">Sour</span>',
+      '<span style="color: #a719db; font-weight:700;">Salty</span>',
       '<span style="color: #c80085; font-weight:700;">Bitter</span>',
     ],
     'correct' => '<span style="color: #007a00; font-weight:700;">Umami</span>',
@@ -165,10 +165,10 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'taste qualities',
     'singular_item' => 'stimulus',
     'choices' => [
-      '<span style="color: #935d00; font-weight:700;">Sweet</span>',
       '<span style="color: #007a00; font-weight:700;">Umami</span>',
       '<span style="color: #076dad; font-weight:700;">Sour</span>',
       '<span style="color: #a719db; font-weight:700;">Salty</span>',
+      '<span style="color: #c80085; font-weight:700;">Bitter</span>',
     ],
     'correct' => '<span style="color: #007a00; font-weight:700;">Umami</span>',
   },
@@ -177,9 +177,9 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'taste qualities',
     'singular_item' => 'stimulus',
     'choices' => [
+      '<span style="color: #935d00; font-weight:700;">Sweet</span>',
       '<span style="color: #007a00; font-weight:700;">Umami</span>',
       '<span style="color: #076dad; font-weight:700;">Sour</span>',
-      '<span style="color: #a719db; font-weight:700;">Salty</span>',
       '<span style="color: #c80085; font-weight:700;">Bitter</span>',
     ],
     'correct' => '<span style="color: #007a00; font-weight:700;">Umami</span>',
@@ -214,8 +214,8 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'stimulus',
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Sweet</span>',
-      '<span style="color: #007a00; font-weight:700;">Umami</span>',
       '<span style="color: #076dad; font-weight:700;">Sour</span>',
+      '<span style="color: #a719db; font-weight:700;">Salty</span>',
       '<span style="color: #c80085; font-weight:700;">Bitter</span>',
     ],
     'correct' => '<span style="color: #076dad; font-weight:700;">Sour</span>',
@@ -225,7 +225,7 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'taste qualities',
     'singular_item' => 'stimulus',
     'choices' => [
-      '<span style="color: #935d00; font-weight:700;">Sweet</span>',
+      '<span style="color: #007a00; font-weight:700;">Umami</span>',
       '<span style="color: #076dad; font-weight:700;">Sour</span>',
       '<span style="color: #a719db; font-weight:700;">Salty</span>',
       '<span style="color: #c80085; font-weight:700;">Bitter</span>',
@@ -237,9 +237,9 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'taste qualities',
     'singular_item' => 'stimulus',
     'choices' => [
+      '<span style="color: #935d00; font-weight:700;">Sweet</span>',
       '<span style="color: #007a00; font-weight:700;">Umami</span>',
       '<span style="color: #076dad; font-weight:700;">Sour</span>',
-      '<span style="color: #a719db; font-weight:700;">Salty</span>',
       '<span style="color: #c80085; font-weight:700;">Bitter</span>',
     ],
     'correct' => '<span style="color: #076dad; font-weight:700;">Sour</span>',
@@ -249,9 +249,9 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'taste qualities',
     'singular_item' => 'stimulus',
     'choices' => [
-      '<span style="color: #935d00; font-weight:700;">Sweet</span>',
       '<span style="color: #007a00; font-weight:700;">Umami</span>',
       '<span style="color: #076dad; font-weight:700;">Sour</span>',
+      '<span style="color: #a719db; font-weight:700;">Salty</span>',
       '<span style="color: #c80085; font-weight:700;">Bitter</span>',
     ],
     'correct' => '<span style="color: #076dad; font-weight:700;">Sour</span>',
@@ -262,9 +262,9 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'stimulus',
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Sweet</span>',
-      '<span style="color: #007a00; font-weight:700;">Umami</span>',
       '<span style="color: #076dad; font-weight:700;">Sour</span>',
       '<span style="color: #a719db; font-weight:700;">Salty</span>',
+      '<span style="color: #c80085; font-weight:700;">Bitter</span>',
     ],
     'correct' => '<span style="color: #a719db; font-weight:700;">Salty</span>',
   },
@@ -273,7 +273,7 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'taste qualities',
     'singular_item' => 'stimulus',
     'choices' => [
-      '<span style="color: #007a00; font-weight:700;">Umami</span>',
+      '<span style="color: #935d00; font-weight:700;">Sweet</span>',
       '<span style="color: #076dad; font-weight:700;">Sour</span>',
       '<span style="color: #a719db; font-weight:700;">Salty</span>',
       '<span style="color: #c80085; font-weight:700;">Bitter</span>',
@@ -287,8 +287,8 @@ $showPartialCorrectAnswers = 0;
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Sweet</span>',
       '<span style="color: #007a00; font-weight:700;">Umami</span>',
+      '<span style="color: #076dad; font-weight:700;">Sour</span>',
       '<span style="color: #a719db; font-weight:700;">Salty</span>',
-      '<span style="color: #c80085; font-weight:700;">Bitter</span>',
     ],
     'correct' => '<span style="color: #a719db; font-weight:700;">Salty</span>',
   },
@@ -297,10 +297,10 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'taste qualities',
     'singular_item' => 'stimulus',
     'choices' => [
-      '<span style="color: #935d00; font-weight:700;">Sweet</span>',
       '<span style="color: #007a00; font-weight:700;">Umami</span>',
       '<span style="color: #076dad; font-weight:700;">Sour</span>',
       '<span style="color: #a719db; font-weight:700;">Salty</span>',
+      '<span style="color: #c80085; font-weight:700;">Bitter</span>',
     ],
     'correct' => '<span style="color: #a719db; font-weight:700;">Salty</span>',
   },
@@ -334,8 +334,8 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'stimulus',
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Sweet</span>',
+      '<span style="color: #007a00; font-weight:700;">Umami</span>',
       '<span style="color: #076dad; font-weight:700;">Sour</span>',
-      '<span style="color: #a719db; font-weight:700;">Salty</span>',
       '<span style="color: #c80085; font-weight:700;">Bitter</span>',
     ],
     'correct' => '<span style="color: #c80085; font-weight:700;">Bitter</span>',
@@ -346,7 +346,7 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'stimulus',
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Sweet</span>',
-      '<span style="color: #007a00; font-weight:700;">Umami</span>',
+      '<span style="color: #076dad; font-weight:700;">Sour</span>',
       '<span style="color: #a719db; font-weight:700;">Salty</span>',
       '<span style="color: #c80085; font-weight:700;">Bitter</span>',
     ],
@@ -370,7 +370,7 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'stimulus',
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Sweet</span>',
-      '<span style="color: #007a00; font-weight:700;">Umami</span>',
+      '<span style="color: #076dad; font-weight:700;">Sour</span>',
       '<span style="color: #a719db; font-weight:700;">Salty</span>',
       '<span style="color: #c80085; font-weight:700;">Bitter</span>',
     ],
@@ -394,8 +394,8 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'stimulus',
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Sweet</span>',
-      '<span style="color: #007a00; font-weight:700;">Umami</span>',
       '<span style="color: #076dad; font-weight:700;">Sour</span>',
+      '<span style="color: #a719db; font-weight:700;">Salty</span>',
       '<span style="color: #c80085; font-weight:700;">Bitter</span>',
     ],
     'correct' => '<span style="color: #c80085; font-weight:700;">Bitter</span>',

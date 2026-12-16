@@ -17,7 +17,6 @@ other,cell_biology,YMCS,,{bp_mcs}/cell_biology/senses_vision_hearing.yml,,sensor
 other,cell_biology,YMATCH,,{bp_match}/cell_biology/senses_receptor_types_by_modality.yml,,sensory-transduction
 other,cell_biology,YMATCH,,{bp_match}/cell_biology/senses_signal_transduction_matching_set.yml,,sensory-transduction
 other,cell_biology,YMATCH,,{bp_match}/cell_biology/senses_taste_quality_to_stimulus.yml,,sensory-transduction
-other,cell_biology,YMATCH,,{bp_match}/cell_biology/stem_cell_potency.yml,,growth-and-development
 ,,,,,,
 other,biophysics,{bp_root}/biophysics-problems/fret_overlap_colors.py,,,,
 other,biophysics,{bp_root}/biophysics-problems/fret_permute_colors.py,,,,

@@ -3593,13 +3593,6 @@
     },
     {
       "pagePath": "other/topic01/index.md",
-      "questionId": "bbq-MATCH-stem_cell_potency-questions.txt",
-      "subjectKey": "other",
-      "topicKey": "topic01",
-      "topicTitle": "Cell Biology"
-    },
-    {
-      "pagePath": "other/topic01/index.md",
       "questionId": "bbq-MATCH-trophic_classes-questions.txt",
       "subjectKey": "other",
       "topicKey": "topic01",
@@ -3713,13 +3706,6 @@
     {
       "pagePath": "other/topic01/index.md",
       "questionId": "bbq-WOMC-senses_taste_quality_to_stimulus-questions.txt",
-      "subjectKey": "other",
-      "topicKey": "topic01",
-      "topicTitle": "Cell Biology"
-    },
-    {
-      "pagePath": "other/topic01/index.md",
-      "questionId": "bbq-WOMC-stem_cell_potency-questions.txt",
       "subjectKey": "other",
       "topicKey": "topic01",
       "topicTitle": "Cell Biology"
