@@ -6,7 +6,7 @@
 ## DBsubject('')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-12-06')
+## Date('2026-12-16')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -161,9 +161,6 @@ $showPartialCorrectAnswers = 1;
   ],
   [
     'suns',
-  ],
-  [
-    'wog',
   ],
 );
 
