@@ -1,11 +1,11 @@
 ## DESCRIPTION
-## Select the cancer treatment that corresponds to the given description.
+## Select the cancer treatment that corresponds to the given description of a treatment mechanism.
 ## ENDDESCRIPTION
-## KEYWORDS('cancer treatments','cancer treatments','descriptions','which one','multiple choice')
+## KEYWORDS('cancer treatments','cancer treatments','descriptions of treatment mechanisms','which one','multiple choice')
 ## DBsubject('Biotechnology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-12-06')
+## Date('2026-12-16')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -31,7 +31,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>are T cells given a new receptor that recognizes a marker on tumor cells</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',
@@ -43,7 +43,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>use an added receptor to find a chosen marker on the surface of a cell</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',
@@ -55,7 +55,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>are given a receptor in the lab so they can recognize tumor cells</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',
@@ -67,7 +67,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>use a new receptor to change which cells they recognize</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',
@@ -79,7 +79,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can recognize CD19 through a receptor added in the lab</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',
@@ -91,7 +91,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can be given a receptor that recognizes BCMA on myeloma cells</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',
@@ -103,7 +103,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can target B cells by using an added receptor that binds to CD19</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',
@@ -115,7 +115,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>blocks signals that slow down T cells</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',
@@ -127,7 +127,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>blocks a stop signal so T cells that already respond can stay active</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',
@@ -139,7 +139,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>blocks signals such as PD-1 and PD-L1 that can slow down immune cells</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',
@@ -151,7 +151,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>helps T cells keep attacking a tumor even when it sends a stop signal</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',
@@ -163,7 +163,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>lets T cells stay active by blocking a signal from the tumor</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',
@@ -175,7 +175,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can block the signal sent when PD-L1 binds PD-1 on a T cell</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',
@@ -187,7 +187,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>uses a virus that makes more copies of itself in tumor cells and kills them</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',
@@ -199,7 +199,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can break open infected tumor cells and release material the immune system can recognize</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',
@@ -211,7 +211,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>uses a virus that infects and kills cancer cells</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',
@@ -223,7 +223,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can release tumor antigens when infected cancer cells break open</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',
@@ -235,7 +235,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>uses a virus that makes copies of itself more easily in cancer cells than in healthy cells</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',
@@ -247,7 +247,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>gives tumor cells a gene for an enzyme that turns a drug into a poison</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',
@@ -259,7 +259,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>makes treated cells produce an enzyme that turns on a drug given later</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',
@@ -271,7 +271,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>the cells make a new enzyme first, then the patient gets the drug it activates</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',
@@ -283,7 +283,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>uses a drug that becomes toxic where tumor cells make the new enzyme</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',
@@ -295,7 +295,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>lets a tumor cell turn an inactive drug into a form that kills the cell</strong>',
     'plural_choice' => 'cancer treatments',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment mechanism',
     'choices' => [
       '<span style="color: #00775f; font-weight:700;">CAR-T cells</span>',
       '<span style="color: #003fff; font-weight:700;">checkpoint blockade</span>',

@@ -1,11 +1,11 @@
 ## DESCRIPTION
-## Select the potency of stem cells that corresponds to the given description.
+## Select the potency of stem cells that corresponds to the given description of a range of cell types.
 ## ENDDESCRIPTION
-## KEYWORDS('potencies of stem cells','descriptions','which one','multiple choice')
+## KEYWORDS('potencies of stem cells','descriptions of ranges of cell types','which one','multiple choice')
 ## DBsubject('Cell Biology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-12-06')
+## Date('2026-12-16')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -31,7 +31,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can make just one kind of cell, as some stem cells in the outer layer of skin do</strong>',
     'plural_choice' => 'potencies of stem cells',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a range of cell types',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">unipotent</span>',
       '<span style="color: #3b7600; font-weight:700;">oligopotent</span>',
@@ -44,7 +44,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can make only one kind of specialized cell, as stem cells that make sperm do</strong>',
     'plural_choice' => 'potencies of stem cells',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a range of cell types',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">unipotent</span>',
       '<span style="color: #3b7600; font-weight:700;">oligopotent</span>',
@@ -57,7 +57,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can give rise to only one cell type, as in a stem cell that makes a single kind of skin cell</strong>',
     'plural_choice' => 'potencies of stem cells',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a range of cell types',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">unipotent</span>',
       '<span style="color: #3b7600; font-weight:700;">oligopotent</span>',
@@ -70,7 +70,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can follow only one path as it develops, such as the path that leads to sperm</strong>',
     'plural_choice' => 'potencies of stem cells',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a range of cell types',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">unipotent</span>',
       '<span style="color: #3b7600; font-weight:700;">oligopotent</span>',
@@ -83,7 +83,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>has the smallest range and makes only one kind of specialized cell</strong>',
     'plural_choice' => 'potencies of stem cells',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a range of cell types',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">unipotent</span>',
       '<span style="color: #3b7600; font-weight:700;">oligopotent</span>',
@@ -96,7 +96,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can make only a few related kinds of cells, as some early blood cells do</strong>',
     'plural_choice' => 'potencies of stem cells',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a range of cell types',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">unipotent</span>',
       '<span style="color: #3b7600; font-weight:700;">oligopotent</span>',
@@ -109,7 +109,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can make B cells, T cells, and NK cells, as an early cell in the lymphoid line can</strong>',
     'plural_choice' => 'potencies of stem cells',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a range of cell types',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">unipotent</span>',
       '<span style="color: #3b7600; font-weight:700;">oligopotent</span>',
@@ -122,7 +122,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can make a few closely related cell types, such as a myeloid precursor making neutrophils and eosinophils</strong>',
     'plural_choice' => 'potencies of stem cells',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a range of cell types',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">unipotent</span>',
       '<span style="color: #3b7600; font-weight:700;">oligopotent</span>',
@@ -135,7 +135,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can make many related cell types, as blood stem cells do in bone marrow or cord blood</strong>',
     'plural_choice' => 'potencies of stem cells',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a range of cell types',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">unipotent</span>',
       '<span style="color: #3b7600; font-weight:700;">oligopotent</span>',
@@ -148,7 +148,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can make a range of related cell types, as mesenchymal stem cells do when they make bone, cartilage, or fat cells</strong>',
     'plural_choice' => 'potencies of stem cells',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a range of cell types',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">unipotent</span>',
       '<span style="color: #3b7600; font-weight:700;">oligopotent</span>',
@@ -161,7 +161,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can make cells that form different tissues, such as bone, cartilage, and fat</strong>',
     'plural_choice' => 'potencies of stem cells',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a range of cell types',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">unipotent</span>',
       '<span style="color: #3b7600; font-weight:700;">oligopotent</span>',
@@ -174,7 +174,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can make many related cell types to replace old or damaged cells in one tissue</strong>',
     'plural_choice' => 'potencies of stem cells',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a range of cell types',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">unipotent</span>',
       '<span style="color: #3b7600; font-weight:700;">oligopotent</span>',
@@ -187,7 +187,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can give rise to many related types of specialized cells within a tissue or organ</strong>',
     'plural_choice' => 'potencies of stem cells',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a range of cell types',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">unipotent</span>',
       '<span style="color: #3b7600; font-weight:700;">oligopotent</span>',
@@ -200,7 +200,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can make cells from all three germ layers, as embryonic stem cells do</strong>',
     'plural_choice' => 'potencies of stem cells',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a range of cell types',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">unipotent</span>',
       '<span style="color: #3b7600; font-weight:700;">oligopotent</span>',
@@ -213,7 +213,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can give rise to cell types from across the body, including nerve, muscle, and gut cells</strong>',
     'plural_choice' => 'potencies of stem cells',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a range of cell types',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">unipotent</span>',
       '<span style="color: #3b7600; font-weight:700;">oligopotent</span>',
@@ -226,7 +226,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can stay unspecialized in the lab and later make cell types from all three germ layers</strong>',
     'plural_choice' => 'potencies of stem cells',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a range of cell types',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">unipotent</span>',
       '<span style="color: #3b7600; font-weight:700;">oligopotent</span>',
@@ -239,7 +239,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can make all the cell types of the body and the placenta, as a fertilized egg can</strong>',
     'plural_choice' => 'potencies of stem cells',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a range of cell types',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">unipotent</span>',
       '<span style="color: #3b7600; font-weight:700;">oligopotent</span>',
@@ -252,7 +252,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can form every kind of body cell plus the cells that help support the embryo</strong>',
     'plural_choice' => 'potencies of stem cells',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a range of cell types',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">unipotent</span>',
       '<span style="color: #3b7600; font-weight:700;">oligopotent</span>',
@@ -265,7 +265,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can give rise to all the cells in an embryo as well as those in the placenta</strong>',
     'plural_choice' => 'potencies of stem cells',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a range of cell types',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">unipotent</span>',
       '<span style="color: #3b7600; font-weight:700;">oligopotent</span>',
@@ -278,7 +278,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can make a whole embryo and the extra tissues it needs to grow</strong>',
     'plural_choice' => 'potencies of stem cells',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a range of cell types',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">unipotent</span>',
       '<span style="color: #3b7600; font-weight:700;">oligopotent</span>',

@@ -1,11 +1,11 @@
 ## DESCRIPTION
-## Select the stem-cell source that corresponds to the given description.
+## Select the stem-cell source that corresponds to the given description of a cell source.
 ## ENDDESCRIPTION
-## KEYWORDS('stem-cell sources','stem-cell sources','descriptions','which one','multiple choice')
+## KEYWORDS('stem-cell sources','stem-cell sources','descriptions of cell sources','which one','multiple choice')
 ## DBsubject('Biotechnology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-12-06')
+## Date('2026-12-16')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -31,7 +31,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>come from the inner cell mass of an early embryo</strong>',
     'plural_choice' => 'stem-cell sources',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a cell source',
     'choices' => [
       '<span style="color: #0067cc; font-weight:700;">embryonic stem cells</span>',
       '<span style="color: #3b7600; font-weight:700;">adult stem cells</span>',
@@ -42,7 +42,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>come from an early embryo and can form cell types from all three germ layers</strong>',
     'plural_choice' => 'stem-cell sources',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a cell source',
     'choices' => [
       '<span style="color: #0067cc; font-weight:700;">embryonic stem cells</span>',
       '<span style="color: #3b7600; font-weight:700;">adult stem cells</span>',
@@ -53,7 +53,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>come from the inner group of cells in a blastocyst</strong>',
     'plural_choice' => 'stem-cell sources',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a cell source',
     'choices' => [
       '<span style="color: #0067cc; font-weight:700;">embryonic stem cells</span>',
       '<span style="color: #3b7600; font-weight:700;">adult stem cells</span>',
@@ -64,7 +64,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>are grown in the lab from cells taken from an early embryo</strong>',
     'plural_choice' => 'stem-cell sources',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a cell source',
     'choices' => [
       '<span style="color: #0067cc; font-weight:700;">embryonic stem cells</span>',
       '<span style="color: #3b7600; font-weight:700;">adult stem cells</span>',
@@ -75,7 +75,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>start as cells from an embryo at an early stage of development</strong>',
     'plural_choice' => 'stem-cell sources',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a cell source',
     'choices' => [
       '<span style="color: #0067cc; font-weight:700;">embryonic stem cells</span>',
       '<span style="color: #3b7600; font-weight:700;">adult stem cells</span>',
@@ -86,7 +86,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>are found in tissues like bone marrow and help replace old cells</strong>',
     'plural_choice' => 'stem-cell sources',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a cell source',
     'choices' => [
       '<span style="color: #0067cc; font-weight:700;">embryonic stem cells</span>',
       '<span style="color: #3b7600; font-weight:700;">adult stem cells</span>',
@@ -97,7 +97,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>come from a tissue and usually make related cell types for that tissue</strong>',
     'plural_choice' => 'stem-cell sources',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a cell source',
     'choices' => [
       '<span style="color: #0067cc; font-weight:700;">embryonic stem cells</span>',
       '<span style="color: #3b7600; font-weight:700;">adult stem cells</span>',
@@ -108,7 +108,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>include cells in bone marrow that make new blood cells</strong>',
     'plural_choice' => 'stem-cell sources',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a cell source',
     'choices' => [
       '<span style="color: #0067cc; font-weight:700;">embryonic stem cells</span>',
       '<span style="color: #3b7600; font-weight:700;">adult stem cells</span>',
@@ -119,7 +119,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>are found in tissues like skin or intestine, where they help replace lost cells</strong>',
     'plural_choice' => 'stem-cell sources',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a cell source',
     'choices' => [
       '<span style="color: #0067cc; font-weight:700;">embryonic stem cells</span>',
       '<span style="color: #3b7600; font-weight:700;">adult stem cells</span>',
@@ -130,7 +130,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>live in a tissue and make new cells to help keep it working</strong>',
     'plural_choice' => 'stem-cell sources',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a cell source',
     'choices' => [
       '<span style="color: #0067cc; font-weight:700;">embryonic stem cells</span>',
       '<span style="color: #3b7600; font-weight:700;">adult stem cells</span>',
@@ -141,7 +141,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => q{<strong>include stem cells that keep making new blood cells throughout a person's life</strong>},
     'plural_choice' => 'stem-cell sources',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a cell source',
     'choices' => [
       '<span style="color: #0067cc; font-weight:700;">embryonic stem cells</span>',
       '<span style="color: #3b7600; font-weight:700;">adult stem cells</span>',
@@ -152,7 +152,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>are made by resetting specialized cells so they can form cell types from all three germ layers</strong>',
     'plural_choice' => 'stem-cell sources',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a cell source',
     'choices' => [
       '<span style="color: #0067cc; font-weight:700;">embryonic stem cells</span>',
       '<span style="color: #3b7600; font-weight:700;">adult stem cells</span>',
@@ -163,7 +163,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>come from specialized cells that are changed in the lab so they can make many cell types</strong>',
     'plural_choice' => 'stem-cell sources',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a cell source',
     'choices' => [
       '<span style="color: #0067cc; font-weight:700;">embryonic stem cells</span>',
       '<span style="color: #3b7600; font-weight:700;">adult stem cells</span>',
@@ -174,7 +174,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can start as skin cells that are reset so they can make many kinds of cells</strong>',
     'plural_choice' => 'stem-cell sources',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a cell source',
     'choices' => [
       '<span style="color: #0067cc; font-weight:700;">embryonic stem cells</span>',
       '<span style="color: #3b7600; font-weight:700;">adult stem cells</span>',
@@ -185,7 +185,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>give researchers a way to make pluripotent cells without using an embryo</strong>',
     'plural_choice' => 'stem-cell sources',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a cell source',
     'choices' => [
       '<span style="color: #0067cc; font-weight:700;">embryonic stem cells</span>',
       '<span style="color: #3b7600; font-weight:700;">adult stem cells</span>',
@@ -196,7 +196,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>start as specialized cells, then scientists change which genes are active to reset them</strong>',
     'plural_choice' => 'stem-cell sources',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a cell source',
     'choices' => [
       '<span style="color: #0067cc; font-weight:700;">embryonic stem cells</span>',
       '<span style="color: #3b7600; font-weight:700;">adult stem cells</span>',
@@ -207,7 +207,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can start as a skin cell and, after a reset in the lab, give rise to heart or nerve cells</strong>',
     'plural_choice' => 'stem-cell sources',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a cell source',
     'choices' => [
       '<span style="color: #0067cc; font-weight:700;">embryonic stem cells</span>',
       '<span style="color: #3b7600; font-weight:700;">adult stem cells</span>',

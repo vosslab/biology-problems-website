@@ -1,11 +1,11 @@
 ## DESCRIPTION
-## Match each of the following nucleic-acid medicines with their corresponding descriptions.
+## Match each of the following nucleic-acid medicines with their corresponding descriptions of medicine functions.
 ## ENDDESCRIPTION
-## KEYWORDS('nucleic-acid medicines','nucleic-acid medicines','descriptions')
+## KEYWORDS('nucleic-acid medicines','nucleic-acid medicines','descriptions of medicine functions')
 ## DBsubject('Biotechnology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-12-06')
+## Date('2026-12-16')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -163,7 +163,7 @@ HEADER_TEXT(<<END_STYLE);
 </style>
 END_STYLE
 
-$question_text = 'Match each nucleic acid medicine with what it does.';
+$question_text = 'Match each of the following nucleic-acid medicines with their corresponding descriptions of medicine functions.';
 $note_text = 'Note: Each choice will be used exactly once.';
 
 BEGIN_PGML

@@ -1,11 +1,11 @@
 ## DESCRIPTION
-## Select the genetic treatment strategy that corresponds to the given description.
+## Select the genetic treatment strategy that corresponds to the given description of a treatment approach.
 ## ENDDESCRIPTION
-## KEYWORDS('genetic treatment strategies','descriptions','which one','multiple choice')
+## KEYWORDS('genetic treatment strategies','descriptions of treatment approaches','which one','multiple choice')
 ## DBsubject('Biotechnology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-12-06')
+## Date('2026-12-16')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -31,7 +31,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>giving airway cells a working copy of CFTR while leaving the old copy in place</strong>',
     'plural_choice' => 'genetic treatment strategies',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment approach',
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">gene&nbsp;addition</span>',
       '<span style="color: #b74300; font-weight:700;">genome&nbsp;editing</span>',
@@ -41,7 +41,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>giving tumor cells a gene for a protein that helps kill the cells</strong>',
     'plural_choice' => 'genetic treatment strategies',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment approach',
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">gene&nbsp;addition</span>',
       '<span style="color: #b74300; font-weight:700;">genome&nbsp;editing</span>',
@@ -51,7 +51,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>giving cells a working copy of the beta-globin gene for thalassemia while leaving the inherited copy in place</strong>',
     'plural_choice' => 'genetic treatment strategies',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment approach',
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">gene&nbsp;addition</span>',
       '<span style="color: #b74300; font-weight:700;">genome&nbsp;editing</span>',
@@ -61,7 +61,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => q{<strong>giving a patient's cells a working ADA gene in the lab</strong>},
     'plural_choice' => 'genetic treatment strategies',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment approach',
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">gene&nbsp;addition</span>',
       '<span style="color: #b74300; font-weight:700;">genome&nbsp;editing</span>',
@@ -71,7 +71,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>using CRISPR to change one DNA letter at a chosen spot</strong>',
     'plural_choice' => 'genetic treatment strategies',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment approach',
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">gene&nbsp;addition</span>',
       '<span style="color: #b74300; font-weight:700;">genome&nbsp;editing</span>',
@@ -81,7 +81,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => q{<strong>removing HIV DNA that had become part of a cell's chromosome</strong>},
     'plural_choice' => 'genetic treatment strategies',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment approach',
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">gene&nbsp;addition</span>',
       '<span style="color: #b74300; font-weight:700;">genome&nbsp;editing</span>',
@@ -91,7 +91,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>fixing a change in a chromosome that causes disease</strong>',
     'plural_choice' => 'genetic treatment strategies',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment approach',
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">gene&nbsp;addition</span>',
       '<span style="color: #b74300; font-weight:700;">genome&nbsp;editing</span>',
@@ -101,7 +101,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>using a zinc-finger nuclease to change a chosen stretch of DNA</strong>',
     'plural_choice' => 'genetic treatment strategies',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment approach',
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">gene&nbsp;addition</span>',
       '<span style="color: #b74300; font-weight:700;">genome&nbsp;editing</span>',
@@ -111,7 +111,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>using a TALEN to fix a mutation at a chosen spot in a chromosome</strong>',
     'plural_choice' => 'genetic treatment strategies',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment approach',
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">gene&nbsp;addition</span>',
       '<span style="color: #b74300; font-weight:700;">genome&nbsp;editing</span>',
@@ -121,7 +121,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>using CRISPR to put a working gene at a chosen spot in a chromosome</strong>',
     'plural_choice' => 'genetic treatment strategies',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a treatment approach',
     'choices' => [
       '<span style="color: #d40000; font-weight:700;">gene&nbsp;addition</span>',
       '<span style="color: #b74300; font-weight:700;">genome&nbsp;editing</span>',

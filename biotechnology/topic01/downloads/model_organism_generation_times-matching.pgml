@@ -5,7 +5,7 @@
 ## DBsubject('Biotechnology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-12-06')
+## Date('2026-12-16')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -174,7 +174,7 @@ HEADER_TEXT(<<END_STYLE);
 </style>
 END_STYLE
 
-$question_text = 'Match each model organism to its approximate generation time.';
+$question_text = 'Match each of the following model organisms with their corresponding approximate generation times.';
 $note_text = 'Note: Each choice will be used exactly once.';
 
 BEGIN_PGML
