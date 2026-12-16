@@ -24,7 +24,7 @@ Students answer questions about DNA composition, base pairing rules, nucleotide 
 ## 2.1 DNA Composition and Base Pairing {#chapter-section-dna-composition tabindex=-1}
 
 <details class="topic-section-banks" markdown="1" open>
-<summary aria-label="2.1 DNA Composition and Base Pairing, 6 problem sets">6 problem sets</summary>
+<summary aria-label="2.1 DNA Composition and Base Pairing, 7 problem sets">7 problem sets</summary>
 
 <section class="problem-set" markdown="1" aria-labelledby="dna-structure-core-set">
 
@@ -149,23 +149,45 @@ Students answer questions about DNA composition, base pairing rules, nucleotide 
 
 </section>
 
-<section class="problem-set" markdown="1" aria-labelledby="complementary-dna-sequences-53-labels">
+<section class="problem-set" markdown="1" aria-labelledby="complementary-dna-sequences-aligned-strands">
 
-### 2.1.6 Complementary DNA Sequences (5&#x27;/3&#x27; Labels) {#complementary-dna-sequences-53-labels}
+### 2.1.6 Complementary DNA Sequences (Aligned Strands) {#complementary-dna-sequences-aligned-strands}
 
-<div id="complementary_sequences-mc-prime-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-complementary_sequences-mc-prime-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-complementary_sequences-mc-prime-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-complementary_sequences-mc-prime.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-complementary_sequences-mc-prime-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-complementary_sequences-mc-prime.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-complementary_sequences-mc-prime-questions.txt" data-format="human_readable" data-filename="human_readable-complementary_sequences-mc-prime.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<div id="complementary_sequences-mc-prime-aligned-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-complementary_sequences-mc-prime-aligned-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-complementary_sequences-mc-prime-aligned-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-complementary_sequences-mc-prime-aligned.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-complementary_sequences-mc-prime-aligned-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-complementary_sequences-mc-prime-aligned.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-complementary_sequences-mc-prime-aligned-questions.txt" data-format="human_readable" data-filename="human_readable-complementary_sequences-mc-prime-aligned.html" aria-label="Generate Human-Readable">Human-Readable</button>
 <span class="qpm-package-status" role="status" aria-live="polite"></span>
 <progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
 </div>
 
-<div class="qpm-selftest" data-bbq="bbq-complementary_sequences-mc-prime-questions.txt">
+<div class="qpm-selftest" data-bbq="bbq-complementary_sequences-mc-prime-aligned-questions.txt">
 <div class="selftest-question-header selftest-question-placeholder">
 <span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Apply" title="Carry out or use a procedure in a given situation.">Apply <span class="bloom-level">&#10114;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Procedural" title="Knowledge of subject-specific skills, algorithms, techniques, methods, and when to use them.">Procedural <span class="bloom-level">&#10114;</span></span></span>
+</div>
+  <div class="selftest-reroll-content"></div>
+</div>
+
+
+</section>
+
+<section class="problem-set" markdown="1" aria-labelledby="reverse-complement-dna-sequences-53-labels">
+
+### 2.1.7 Reverse Complement DNA Sequences (5&#x27;/3&#x27; Labels) {#reverse-complement-dna-sequences-53-labels}
+
+<div id="complementary_sequences-mc-prime-not-aligned-button-container" class="button-container">
+<a class="md-button custom-button bb_text" href="bbq-complementary_sequences-mc-prime-not-aligned-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
+<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-complementary_sequences-mc-prime-not-aligned-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-complementary_sequences-mc-prime-not-aligned.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
+<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-complementary_sequences-mc-prime-not-aligned-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-complementary_sequences-mc-prime-not-aligned.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
+<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-complementary_sequences-mc-prime-not-aligned-questions.txt" data-format="human_readable" data-filename="human_readable-complementary_sequences-mc-prime-not-aligned.html" aria-label="Generate Human-Readable">Human-Readable</button>
+<span class="qpm-package-status" role="status" aria-live="polite"></span>
+<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
+</div>
+
+<div class="qpm-selftest" data-bbq="bbq-complementary_sequences-mc-prime-not-aligned-questions.txt">
+<div class="selftest-question-header selftest-question-placeholder">
+<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
 </div>
   <div class="selftest-reroll-content"></div>
 </div>

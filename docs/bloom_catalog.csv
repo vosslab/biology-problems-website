@@ -22,7 +22,8 @@ bbq-MATCH-cell_receptors-questions.txt,Other,Matching,Remember,Factual
 bbq-MATCH-cellular_structures-questions.txt,Other,Matching,Remember,Factual
 bbq-MATCH-central_dogma_terms-questions.txt,Molecular Biology,Matching,Remember,Factual
 bbq-MATCH-chi-square_terms-questions.txt,Biostatistics; Genetics,Matching,Remember,Factual
-bbq-MATCH-chromosome_alterations-questions.txt,Genetics,Matching,Remember,Factual
+bbq-MATCH-chromosome_alterations_advanced-questions.txt,Genetics,Matching,,
+bbq-MATCH-chromosome_alterations_basic-questions.txt,Genetics,Matching,,
 bbq-MATCH-chromosome_shapes-questions.txt,Genetics,Matching,Remember,Factual
 bbq-MATCH-clinical_trial_phases-questions.txt,Biotechnology,Matching,Remember,Conceptual
 bbq-MATCH-column_chromatography-questions.txt,Biochemistry,Matching,Remember,Conceptual
@@ -156,7 +157,8 @@ bbq-WOMC-cell_receptors-questions.txt,Other,WOMC,Remember,Conceptual
 bbq-WOMC-cellular_structures-questions.txt,Other,WOMC,Remember,Factual
 bbq-WOMC-central_dogma_terms-questions.txt,Molecular Biology,WOMC,Remember,Factual
 bbq-WOMC-chi-square_terms-questions.txt,Biostatistics; Genetics,WOMC,Remember,Factual
-bbq-WOMC-chromosome_alterations-questions.txt,Genetics,WOMC,Remember,Factual
+bbq-WOMC-chromosome_alterations_advanced-questions.txt,Genetics,WOMC,,
+bbq-WOMC-chromosome_alterations_basic-questions.txt,Genetics,WOMC,,
 bbq-WOMC-chromosome_shapes-questions.txt,Genetics,WOMC,Remember,Factual
 bbq-WOMC-clinical_trial_phases-questions.txt,Biotechnology,WOMC,Remember,Conceptual
 bbq-WOMC-column_chromatography-questions.txt,Biochemistry,WOMC,Remember,Conceptual
@@ -454,13 +456,8 @@ bbq-write_pattern_to_pedigree-easy-autosomal-questions.txt,Genetics,MC,Understan
 bbq-write_pattern_to_pedigree-easy-questions.txt,Genetics,MC,Understand,Conceptual
 bbq-write_pedigree_pattern_matching-easy-autosomal-questions.txt,Genetics,Matching,Understand,Conceptual
 bbq-write_pedigree_pattern_matching-easy-questions.txt,Genetics,Matching,Understand,Conceptual
-bbq-write_pedigree_to_pattern-bonus-autosomal-questions.txt,Genetics,MC,Understand,Conceptual
-bbq-write_pedigree_to_pattern-bonus-questions.txt,Genetics,MC,Understand,Conceptual
 bbq-write_pedigree_to_pattern-easy-autosomal-questions.txt,Genetics,MC,Understand,Conceptual
 bbq-write_pedigree_to_pattern-easy-questions.txt,Genetics,MC,Understand,Conceptual
-bbq-write_pedigree_to_pattern-medium-autosomal-questions.txt,Genetics,MC,Understand,Conceptual
-bbq-write_pedigree_to_pattern-medium-questions.txt,Genetics,MC,Understand,Conceptual
-bbq-write_pedigree_to_pattern-rigorous-autosomal-questions.txt,Genetics,MC,Understand,Conceptual
 bbq-write_pedigree_to_pattern-rigorous-questions.txt,Genetics,MC,Understand,Conceptual
 bbq-x_linked_reciprocal_cross-questions.txt,Genetics,MC,Apply,Conceptual
 bbq-x_linked_tortoiseshell-questions.txt,Genetics,MC,Apply,Procedural

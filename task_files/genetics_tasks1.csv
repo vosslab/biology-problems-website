@@ -6,8 +6,9 @@ genetics,dna_structure,YMCS,,{bp_mcs}/biochemistry/dna_structure-biol_351.yml,,d
 genetics,dna_structure,YMCS,,{bp_mcs}/biochemistry/nucleotide_components.yml,,dna-composition
 genetics,dna_structure,YMCS,,{bp_mcs}/biochemistry/rna_v_dna.yml,,dna-composition
 genetics,dna_structure,{bp_root}/molecular_biology-problems/chargaff_dna_percent.py,,,,dna-composition
-genetics,dna_structure,{bp_root}/molecular_biology-problems/complementary_sequences.py,,,,dna-composition
-genetics,dna_structure,{bp_root}/molecular_biology-problems/complementary_sequences.py,--mc --prime,,,dna-composition
+genetics,dna_structure,{bp_root}/molecular_biology-problems/complementary_sequences.py,--mc --directionless,,,dna-composition
+genetics,dna_structure,{bp_root}/molecular_biology-problems/complementary_sequences.py,--mc --prime --aligned,,,dna-composition
+genetics,dna_structure,{bp_root}/molecular_biology-problems/complementary_sequences.py,--mc --prime --not-aligned,,,dna-composition
 genetics,dna_structure,YMCS,,{bp_mcs}/english_palindromes.yml,,palindromes
 genetics,dna_structure,{bp_root}/molecular_biology-problems/palindrome_sequence_match.py,,,,palindromes
 genetics,dna_structure,{bp_root}/molecular_biology-problems/restriction_enzymes/overhang_sequence.py,--mc -c 6,,,restriction-cuts
@@ -60,16 +61,11 @@ genetics,gene_interactions,{bp_root}/inheritance-problems/epistasis/epistasis_te
 genetics,gene_interactions,{bp_root}/inheritance-problems/epistasis/epistasis_test_cross.py,--forward,,,epistasis
 ,,,,,,
 genetics,gene_interactions,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--easy --random-color --autosomal,,,autosomal-pedigrees
-genetics,gene_interactions,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--medium --random-color --autosomal,,,autosomal-pedigrees
-genetics,gene_interactions,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--rigorous --random-color --autosomal,,,autosomal-pedigrees
-genetics,gene_interactions,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--bonus --random-color --autosomal,,,autosomal-pedigrees
 genetics,gene_interactions,{bp_root}/inheritance-problems/pedigrees/write_pattern_to_pedigree.py,--easy --random-color --autosomal,,,autosomal-pedigrees
 genetics,gene_interactions,{bp_root}/inheritance-problems/pedigrees/write_pedigree_pattern_matching.py,--easy --random-color --autosomal,,,autosomal-pedigrees
 ,,,,,,
 genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--easy --random-color,,,pedigrees
-genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--medium --random-color,,,pedigrees
 genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--rigorous --random-color,,,pedigrees
-genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/pedigrees/write_pedigree_to_pattern.py,--bonus --random-color,,,pedigrees
 genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/pedigrees/write_pattern_to_pedigree.py,--easy --random-color,,,pedigrees
 genetics,chromosomal_inheritance,{bp_root}/inheritance-problems/pedigrees/write_pedigree_pattern_matching.py,--easy --random-color,,,pedigrees
 ,,,,,,

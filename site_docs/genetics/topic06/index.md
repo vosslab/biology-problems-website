@@ -341,7 +341,7 @@ Students trace inheritance of X-linked genes through meiosis, predict progeny ou
 ## 6.3 Pedigree Analysis {#chapter-section-pedigrees tabindex=-1}
 
 <details class="topic-section-banks" markdown="1" open>
-<summary aria-label="6.3 Pedigree Analysis, 6 problem sets">6 problem sets</summary>
+<summary aria-label="6.3 Pedigree Analysis, 4 problem sets">4 problem sets</summary>
 
 <section class="problem-set" markdown="1" aria-labelledby="pedigree-identification-from-inheritance-patterns-easy">
 
@@ -391,33 +391,9 @@ Students trace inheritance of X-linked genes through meiosis, predict progeny ou
 
 </section>
 
-<section class="problem-set" markdown="1" aria-labelledby="inheritance-patterns-from-pedigrees-bonus">
-
-### 6.3.3 Inheritance Patterns from Pedigrees (Bonus) {#inheritance-patterns-from-pedigrees-bonus}
-
-<div id="write_pedigree_to_pattern-bonus-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-write_pedigree_to_pattern-bonus-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-write_pedigree_to_pattern-bonus-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-write_pedigree_to_pattern-bonus.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-write_pedigree_to_pattern-bonus-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-write_pedigree_to_pattern-bonus.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-write_pedigree_to_pattern-bonus-questions.txt" data-format="human_readable" data-filename="human_readable-write_pedigree_to_pattern-bonus.html" aria-label="Generate Human-Readable">Human-Readable</button>
-<span class="qpm-package-status" role="status" aria-live="polite"></span>
-<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
-</div>
-
-<div class="qpm-selftest" data-bbq="bbq-write_pedigree_to_pattern-bonus-questions.txt">
-<div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Understand" title="Construct meaning by interpreting, classifying, summarizing, comparing, or explaining.">Understand <span class="bloom-level">&#10113;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Conceptual" title="Knowledge of categories, principles, theories, models, and how they relate.">Conceptual <span class="bloom-level">&#10113;</span></span></span>
-</div>
-  <div class="selftest-reroll-content"></div>
-</div>
-
-
-</section>
-
 <section class="problem-set" markdown="1" aria-labelledby="inheritance-patterns-from-pedigrees-easy_1">
 
-### 6.3.4 Inheritance Patterns from Pedigrees (Easy) {#inheritance-patterns-from-pedigrees-easy_1}
+### 6.3.3 Inheritance Patterns from Pedigrees (Easy) {#inheritance-patterns-from-pedigrees-easy_1}
 
 <div id="write_pedigree_to_pattern-easy-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-write_pedigree_to_pattern-easy-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -439,33 +415,9 @@ Students trace inheritance of X-linked genes through meiosis, predict progeny ou
 
 </section>
 
-<section class="problem-set" markdown="1" aria-labelledby="inheritance-patterns-from-pedigrees-medium">
-
-### 6.3.5 Inheritance Patterns from Pedigrees (Medium) {#inheritance-patterns-from-pedigrees-medium}
-
-<div id="write_pedigree_to_pattern-medium-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-write_pedigree_to_pattern-medium-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-write_pedigree_to_pattern-medium-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-write_pedigree_to_pattern-medium.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-write_pedigree_to_pattern-medium-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-write_pedigree_to_pattern-medium.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-write_pedigree_to_pattern-medium-questions.txt" data-format="human_readable" data-filename="human_readable-write_pedigree_to_pattern-medium.html" aria-label="Generate Human-Readable">Human-Readable</button>
-<span class="qpm-package-status" role="status" aria-live="polite"></span>
-<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
-</div>
-
-<div class="qpm-selftest" data-bbq="bbq-write_pedigree_to_pattern-medium-questions.txt">
-<div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Understand" title="Construct meaning by interpreting, classifying, summarizing, comparing, or explaining.">Understand <span class="bloom-level">&#10113;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Conceptual" title="Knowledge of categories, principles, theories, models, and how they relate.">Conceptual <span class="bloom-level">&#10113;</span></span></span>
-</div>
-  <div class="selftest-reroll-content"></div>
-</div>
-
-
-</section>
-
 <section class="problem-set" markdown="1" aria-labelledby="inheritance-patterns-from-pedigrees-rigorous">
 
-### 6.3.6 Inheritance Patterns from Pedigrees (Rigorous) {#inheritance-patterns-from-pedigrees-rigorous}
+### 6.3.4 Inheritance Patterns from Pedigrees (Rigorous) {#inheritance-patterns-from-pedigrees-rigorous}
 
 <div id="write_pedigree_to_pattern-rigorous-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-write_pedigree_to_pattern-rigorous-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>

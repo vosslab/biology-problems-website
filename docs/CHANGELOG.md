@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-16
+
+### Additions and New Features
+
+- Split Genetics 5'/3' complementary sequence practice into aligned-strand and
+  reverse-complement banks.
+- Add a medium-difficulty multiple-choice deletion mapping practice bank.
+- Add a practice bank for reading disorder karyotypes.
+
+### Behavior or Interface Changes
+
+- Keep one pedigree bank per question format in each Genetics chapter, plus a rigorous
+  identification bank in Chromosomal Inheritance.
+
 ## 2026-12-10
 
 - Put Polyploidy before Aneuploidy and Nondisjunction in Genetics Topic 09, following Lecture 10.

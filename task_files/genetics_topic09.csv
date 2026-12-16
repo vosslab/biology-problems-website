@@ -7,10 +7,12 @@ genetics,chromosomal_disorders,{bp_root}/inheritance-problems/cytogenetic_notati
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/cytogenetic_notation/cyto_aneuploidy_karyotype.py,--scenario mixed,,,aneuploidy
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/cytogenetic_notation/cyto_band_proximity.py,,,,chromosome-structure
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/cytogenetic_notation/cyto_disorder_karyotypes.py,,,,cytogenetic-notation
+genetics,chromosomal_disorders,{bp_root}/inheritance-problems/cytogenetic_notation/cyto_disorder_karyotypes.py,--notation-to-description,,,cytogenetic-notation
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/cytogenetic_notation/cyto_rearrangement_karyotypes.py,,,,cytogenetic-notation
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/cytogenetic_notation/cyto_band_label_parts.py,,,,chromosome-structure
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py,--easy,,,deletion-mapping
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py,--words --fib,,,deletion-mapping
+genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py,--medium --random --mc,,,deletion-mapping
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py,--rigorous,,,deletion-mapping
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py,--num-genes 12 --fib,,,deletion-mapping
 genetics,chromosomal_disorders,{bp_root}/inheritance-problems/chromosome_visuals/letter_translocation_color.py,,,,translocations

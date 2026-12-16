@@ -350,6 +350,7 @@ genetics:
           title: Deletion Mapping and Complementation
           bank_order:
             - bbq-deletion_gene_mapping-EASY-MC-questions.txt
+            - bbq-deletion_gene_mapping-MEDIUM-MC-questions.txt
             - bbq-deletion_gene_mapping-MEDIUM-words-FIB-questions.txt
             - bbq-deletion_gene_mapping-RIGOROUS-MC-questions.txt
         - id: duplications

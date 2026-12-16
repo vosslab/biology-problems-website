@@ -39,7 +39,7 @@ biotechnology,environmental_biotech,YMCS,,{bp_mcs}/biotechnology/bloodless_gluco
 biotechnology,environmental_biotech,YMCS,,{bp_mcs}/biotechnology/plant_gene_methods.yml,,plant-and-synthetic-biology
 ,,,,,,
 biotechnology,medicinal_biotech,YMATCH,,{bp_match}/biotechnology/gene_therapy_v_edit.yml,,genetic-medicines
-biotechnology,medicinal_biotech,YMATCH,,{bp_match}/cell_biology/stem_cell_potency.yml,,stem-cells-and-cloning
+biotechnology,medicinal_biotech,YMATCH,,{bp_match}/biotechnology/stem_cell_potency.yml,,stem-cells-and-cloning
 biotechnology,medicinal_biotech,YMATCH,,{bp_match}/biotechnology/gene_delivery_vectors.yml,,gene-delivery
 biotechnology,medicinal_biotech,YMATCH,,{bp_match}/biotechnology/rna_medicines.yml,,genetic-medicines
 biotechnology,medicinal_biotech,YMATCH,,{bp_match}/biotechnology/genome_editing_tools.yml,,genetic-medicines

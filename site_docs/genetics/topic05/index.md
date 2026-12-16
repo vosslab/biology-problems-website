@@ -345,7 +345,7 @@ Students determine how multiple genes interact to produce phenotypes, including 
 ## 5.4 Autosomal Pedigrees {#chapter-section-autosomal-pedigrees tabindex=-1}
 
 <details class="topic-section-banks" markdown="1" open>
-<summary aria-label="5.4 Autosomal Pedigrees, 6 problem sets">6 problem sets</summary>
+<summary aria-label="5.4 Autosomal Pedigrees, 3 problem sets">3 problem sets</summary>
 
 <section class="problem-set" markdown="1" aria-labelledby="pedigrees-from-autosomal-inheritance-patterns-easy">
 
@@ -395,33 +395,9 @@ Students determine how multiple genes interact to produce phenotypes, including 
 
 </section>
 
-<section class="problem-set" markdown="1" aria-labelledby="autosomal-inheritance-patterns-from-pedigrees-bonus">
-
-### 5.4.3 Autosomal Inheritance Patterns from Pedigrees (Bonus) {#autosomal-inheritance-patterns-from-pedigrees-bonus}
-
-<div id="write_pedigree_to_pattern-bonus-autosomal-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-write_pedigree_to_pattern-bonus-autosomal-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-write_pedigree_to_pattern-bonus-autosomal-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-write_pedigree_to_pattern-bonus-autosomal.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-write_pedigree_to_pattern-bonus-autosomal-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-write_pedigree_to_pattern-bonus-autosomal.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-write_pedigree_to_pattern-bonus-autosomal-questions.txt" data-format="human_readable" data-filename="human_readable-write_pedigree_to_pattern-bonus-autosomal.html" aria-label="Generate Human-Readable">Human-Readable</button>
-<span class="qpm-package-status" role="status" aria-live="polite"></span>
-<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
-</div>
-
-<div class="qpm-selftest" data-bbq="bbq-write_pedigree_to_pattern-bonus-autosomal-questions.txt">
-<div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Understand" title="Construct meaning by interpreting, classifying, summarizing, comparing, or explaining.">Understand <span class="bloom-level">&#10113;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Conceptual" title="Knowledge of categories, principles, theories, models, and how they relate.">Conceptual <span class="bloom-level">&#10113;</span></span></span>
-</div>
-  <div class="selftest-reroll-content"></div>
-</div>
-
-
-</section>
-
 <section class="problem-set" markdown="1" aria-labelledby="autosomal-inheritance-patterns-from-pedigrees-easy_1">
 
-### 5.4.4 Autosomal Inheritance Patterns from Pedigrees (Easy) {#autosomal-inheritance-patterns-from-pedigrees-easy_1}
+### 5.4.3 Autosomal Inheritance Patterns from Pedigrees (Easy) {#autosomal-inheritance-patterns-from-pedigrees-easy_1}
 
 <div id="write_pedigree_to_pattern-easy-autosomal-button-container" class="button-container">
 <a class="md-button custom-button bb_text" href="bbq-write_pedigree_to_pattern-easy-autosomal-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
@@ -433,54 +409,6 @@ Students determine how multiple genes interact to produce phenotypes, including 
 </div>
 
 <div class="qpm-selftest" data-bbq="bbq-write_pedigree_to_pattern-easy-autosomal-questions.txt">
-<div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Understand" title="Construct meaning by interpreting, classifying, summarizing, comparing, or explaining.">Understand <span class="bloom-level">&#10113;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Conceptual" title="Knowledge of categories, principles, theories, models, and how they relate.">Conceptual <span class="bloom-level">&#10113;</span></span></span>
-</div>
-  <div class="selftest-reroll-content"></div>
-</div>
-
-
-</section>
-
-<section class="problem-set" markdown="1" aria-labelledby="autosomal-inheritance-patterns-from-pedigrees-medium">
-
-### 5.4.5 Autosomal Inheritance Patterns from Pedigrees (Medium) {#autosomal-inheritance-patterns-from-pedigrees-medium}
-
-<div id="write_pedigree_to_pattern-medium-autosomal-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-write_pedigree_to_pattern-medium-autosomal-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-write_pedigree_to_pattern-medium-autosomal-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-write_pedigree_to_pattern-medium-autosomal.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-write_pedigree_to_pattern-medium-autosomal-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-write_pedigree_to_pattern-medium-autosomal.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-write_pedigree_to_pattern-medium-autosomal-questions.txt" data-format="human_readable" data-filename="human_readable-write_pedigree_to_pattern-medium-autosomal.html" aria-label="Generate Human-Readable">Human-Readable</button>
-<span class="qpm-package-status" role="status" aria-live="polite"></span>
-<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
-</div>
-
-<div class="qpm-selftest" data-bbq="bbq-write_pedigree_to_pattern-medium-autosomal-questions.txt">
-<div class="selftest-question-header selftest-question-placeholder">
-<span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
-<span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Understand" title="Construct meaning by interpreting, classifying, summarizing, comparing, or explaining.">Understand <span class="bloom-level">&#10113;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Conceptual" title="Knowledge of categories, principles, theories, models, and how they relate.">Conceptual <span class="bloom-level">&#10113;</span></span></span>
-</div>
-  <div class="selftest-reroll-content"></div>
-</div>
-
-
-</section>
-
-<section class="problem-set" markdown="1" aria-labelledby="autosomal-inheritance-patterns-from-pedigrees-rigorous">
-
-### 5.4.6 Autosomal Inheritance Patterns from Pedigrees (Rigorous) {#autosomal-inheritance-patterns-from-pedigrees-rigorous}
-
-<div id="write_pedigree_to_pattern-rigorous-autosomal-button-container" class="button-container">
-<a class="md-button custom-button bb_text" href="bbq-write_pedigree_to_pattern-rigorous-autosomal-questions.txt" download aria-label="Download BBQ Text">BBQ Text</a>
-<button type="button" class="md-button custom-button bb_export qpm-package-download" data-bbq="bbq-write_pedigree_to_pattern-rigorous-autosomal-questions.txt" data-format="blackboard_export_zip" data-filename="blackboard_export_zip-write_pedigree_to_pattern-rigorous-autosomal.zip" aria-label="Generate Blackboard Ultra pool-export ZIP">Blackboard Ultra ZIP</button>
-<button type="button" class="md-button custom-button canvas_qti qpm-package-download" data-bbq="bbq-write_pedigree_to_pattern-rigorous-autosomal-questions.txt" data-format="canvas_qti_v1_2" data-filename="canvas_qti_v1_2-write_pedigree_to_pattern-rigorous-autosomal.zip" aria-label="Generate Canvas/ADAPT QTI v1.2">Canvas/ADAPT QTI v1.2</button>
-<button type="button" class="md-button custom-button human_read qpm-package-download" data-bbq="bbq-write_pedigree_to_pattern-rigorous-autosomal-questions.txt" data-format="human_readable" data-filename="human_readable-write_pedigree_to_pattern-rigorous-autosomal.html" aria-label="Generate Human-Readable">Human-Readable</button>
-<span class="qpm-package-status" role="status" aria-live="polite"></span>
-<progress class="qpm-package-progress" max="1" value="0" hidden aria-label="Package generation progress"></progress>
-</div>
-
-<div class="qpm-selftest" data-bbq="bbq-write_pedigree_to_pattern-rigorous-autosomal-questions.txt">
 <div class="selftest-question-header selftest-question-placeholder">
 <span class="question-type-badges"><abbr class="question-type question-type-mc" title="Multiple Choice">MC</abbr></span>
 <span class="bloom-classification bloom-ribbon" aria-label="Estimated Bloom labels for this bank"><span class="bloom-badge bloom-cognitive" data-bloom="Understand" title="Construct meaning by interpreting, classifying, summarizing, comparing, or explaining.">Understand <span class="bloom-level">&#10113;</span></span><span class="bloom-badge bloom-knowledge" data-bloom="Conceptual" title="Knowledge of categories, principles, theories, models, and how they relate.">Conceptual <span class="bloom-level">&#10113;</span></span></span>

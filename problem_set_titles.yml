@@ -439,6 +439,10 @@ bbq-classify_Haworth-MA-with_hint-PYRAN-questions.txt: Pyranose Monosaccharide C
   from Haworth Projections (MA)
 bbq-complementary_sequences-mc-directionless-questions.txt: Complementary DNA Sequences
   (Directionless, MC)
+bbq-complementary_sequences-mc-prime-aligned-questions.txt: Complementary DNA Sequences
+  (Aligned Strands, MC)
+bbq-complementary_sequences-mc-prime-not-aligned-questions.txt: Reverse Complement
+  DNA Sequences (5'/3' Labels, MC)
 bbq-complementary_sequences-mc-prime-questions.txt: Complementary DNA Sequences (5'/3'
   Labels, MC)
 bbq-consensus_sequence_FIB-arbitrary_code-questions.txt: Degenerate Primer Codes from
@@ -466,6 +470,8 @@ bbq-cyto_band_proximity-5_choices-questions.txt: Proximal and Distal Chromosome 
   (MC)
 bbq-cyto_disorder_karyotypes-5_choices-questions.txt: Cytogenetic Notation from Disorder
   Descriptions (MC)
+bbq-cyto_disorder_karyotypes-notation-to-description-5_choices-questions.txt: Disorder
+  Descriptions from Cytogenetic Notation (MC)
 bbq-cyto_gamete_fusion_zygote_count-questions.txt: Zygote Chromosome Counts after
   Gamete Fusion (MC)
 bbq-cyto_nondisjunction_from_gamete_counts-questions.txt: Meiotic Nondisjunction from
@@ -476,6 +482,8 @@ bbq-deletion_gene_mapping-12_genes-words-FIB-questions.txt: Gene Order from Dele
   Maps and Complementation Tests (12 Genes, With Word Hint, FiB)
 bbq-deletion_gene_mapping-EASY-MC-questions.txt: Gene Order from Deletion Maps and
   Complementation Tables (Easy, 4 Genes, MC)
+bbq-deletion_gene_mapping-MEDIUM-MC-questions.txt: Gene Order from Deletion Maps and
+  Complementation Tables (Medium, 6 Genes, MC)
 bbq-deletion_gene_mapping-MEDIUM-words-FIB-questions.txt: Gene Order from Deletion
   Maps and Complementation Tests (Medium, 5 Genes, With Word Hint, FiB)
 bbq-deletion_gene_mapping-RIGOROUS-MC-questions.txt: Gene Order from Deletion Maps
@@ -809,20 +817,10 @@ bbq-write_pedigree_pattern_matching-easy-autosomal-questions.txt: Autosomal Inhe
   Patterns from Pedigrees (Easy, Matching)
 bbq-write_pedigree_pattern_matching-easy-questions.txt: Inheritance Patterns from
   Pedigrees (Easy, Matching)
-bbq-write_pedigree_to_pattern-bonus-autosomal-questions.txt: Autosomal Inheritance
-  Patterns from Pedigrees (Bonus, MC)
-bbq-write_pedigree_to_pattern-bonus-questions.txt: Inheritance Patterns from Pedigrees
-  (Bonus, MC)
 bbq-write_pedigree_to_pattern-easy-autosomal-questions.txt: Autosomal Inheritance
   Patterns from Pedigrees (Easy, MC)
 bbq-write_pedigree_to_pattern-easy-questions.txt: Inheritance Patterns from Pedigrees
   (Easy, MC)
-bbq-write_pedigree_to_pattern-medium-autosomal-questions.txt: Autosomal Inheritance
-  Patterns from Pedigrees (Medium, MC)
-bbq-write_pedigree_to_pattern-medium-questions.txt: Inheritance Patterns from Pedigrees
-  (Medium, MC)
-bbq-write_pedigree_to_pattern-rigorous-autosomal-questions.txt: Autosomal Inheritance
-  Patterns from Pedigrees (Rigorous, MC)
 bbq-write_pedigree_to_pattern-rigorous-questions.txt: Inheritance Patterns from Pedigrees
   (Rigorous, MC)
 bbq-x_linked_reciprocal_cross-questions.txt: X-Linked Eye Color Inheritance (MC)

@@ -13,14 +13,14 @@ Rubric versions: {}.
 
 ## Overall
 
-Classified: 451; unavailable: 16.
+Classified: 444; unavailable: 20.
 
 | Cognitive process | Factual | Conceptual | Procedural | Metacognitive |
 | --- | --- | --- | --- | --- |
-| Remember | 113 (25.1%) | 63 (14.0%) | 3 (0.7%) | 0 (0.0%) |
-| Understand | 8 (1.8%) | 57 (12.6%) | 1 (0.2%) | 0 (0.0%) |
-| Apply | 5 (1.1%) | 41 (9.1%) | 128 (28.4%) | 0 (0.0%) |
-| Analyze | 0 (0.0%) | 11 (2.4%) | 17 (3.8%) | 0 (0.0%) |
+| Remember | 111 (25.0%) | 63 (14.2%) | 3 (0.7%) | 0 (0.0%) |
+| Understand | 8 (1.8%) | 52 (11.7%) | 1 (0.2%) | 0 (0.0%) |
+| Apply | 5 (1.1%) | 41 (9.2%) | 128 (28.8%) | 0 (0.0%) |
+| Analyze | 0 (0.0%) | 11 (2.5%) | 17 (3.8%) | 0 (0.0%) |
 | Evaluate | 0 (0.0%) | 1 (0.2%) | 3 (0.7%) | 0 (0.0%) |
 | Create | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
 
@@ -39,12 +39,12 @@ Classified: 145; unavailable: 0.
 
 ## Question type: Matching
 
-Classified: 78; unavailable: 0.
+Classified: 77; unavailable: 2.
 
 | Cognitive process | Factual | Conceptual | Procedural | Metacognitive |
 | --- | --- | --- | --- | --- |
-| Remember | 50 (64.1%) | 17 (21.8%) | 0 (0.0%) | 0 (0.0%) |
-| Understand | 0 (0.0%) | 7 (9.0%) | 1 (1.3%) | 0 (0.0%) |
+| Remember | 49 (63.6%) | 17 (22.1%) | 0 (0.0%) | 0 (0.0%) |
+| Understand | 0 (0.0%) | 7 (9.1%) | 1 (1.3%) | 0 (0.0%) |
 | Apply | 0 (0.0%) | 2 (2.6%) | 1 (1.3%) | 0 (0.0%) |
 | Analyze | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
 | Evaluate | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
@@ -52,27 +52,27 @@ Classified: 78; unavailable: 0.
 
 ## Question type: WOMC
 
-Classified: 69; unavailable: 0.
+Classified: 68; unavailable: 2.
 
 | Cognitive process | Factual | Conceptual | Procedural | Metacognitive |
 | --- | --- | --- | --- | --- |
-| Remember | 41 (59.4%) | 18 (26.1%) | 0 (0.0%) | 0 (0.0%) |
-| Understand | 1 (1.4%) | 7 (10.1%) | 0 (0.0%) | 0 (0.0%) |
-| Apply | 0 (0.0%) | 1 (1.4%) | 1 (1.4%) | 0 (0.0%) |
+| Remember | 40 (58.8%) | 18 (26.5%) | 0 (0.0%) | 0 (0.0%) |
+| Understand | 1 (1.5%) | 7 (10.3%) | 0 (0.0%) | 0 (0.0%) |
+| Apply | 0 (0.0%) | 1 (1.5%) | 1 (1.5%) | 0 (0.0%) |
 | Analyze | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
 | Evaluate | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
 | Create | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
 
 ## Question type: MC
 
-Classified: 170; unavailable: 10.
+Classified: 165; unavailable: 10.
 
 | Cognitive process | Factual | Conceptual | Procedural | Metacognitive |
 | --- | --- | --- | --- | --- |
-| Remember | 2 (1.2%) | 5 (2.9%) | 0 (0.0%) | 0 (0.0%) |
-| Understand | 5 (2.9%) | 29 (17.1%) | 0 (0.0%) | 0 (0.0%) |
-| Apply | 4 (2.4%) | 29 (17.1%) | 73 (42.9%) | 0 (0.0%) |
-| Analyze | 0 (0.0%) | 7 (4.1%) | 12 (7.1%) | 0 (0.0%) |
+| Remember | 2 (1.2%) | 5 (3.0%) | 0 (0.0%) | 0 (0.0%) |
+| Understand | 5 (3.0%) | 24 (14.5%) | 0 (0.0%) | 0 (0.0%) |
+| Apply | 4 (2.4%) | 29 (17.6%) | 73 (44.2%) | 0 (0.0%) |
+| Analyze | 0 (0.0%) | 7 (4.2%) | 12 (7.3%) | 0 (0.0%) |
 | Evaluate | 0 (0.0%) | 1 (0.6%) | 3 (1.8%) | 0 (0.0%) |
 | Create | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
 
@@ -156,15 +156,15 @@ Classified: 4; unavailable: 0.
 
 ## Subject: Genetics
 
-Classified: 151; unavailable: 16.
+Classified: 144; unavailable: 20.
 
 | Cognitive process | Factual | Conceptual | Procedural | Metacognitive |
 | --- | --- | --- | --- | --- |
-| Remember | 23 (15.2%) | 8 (5.3%) | 1 (0.7%) | 0 (0.0%) |
-| Understand | 3 (2.0%) | 20 (13.2%) | 0 (0.0%) | 0 (0.0%) |
-| Apply | 2 (1.3%) | 20 (13.2%) | 55 (36.4%) | 0 (0.0%) |
-| Analyze | 0 (0.0%) | 4 (2.6%) | 13 (8.6%) | 0 (0.0%) |
-| Evaluate | 0 (0.0%) | 0 (0.0%) | 2 (1.3%) | 0 (0.0%) |
+| Remember | 21 (14.6%) | 8 (5.6%) | 1 (0.7%) | 0 (0.0%) |
+| Understand | 3 (2.1%) | 15 (10.4%) | 0 (0.0%) | 0 (0.0%) |
+| Apply | 2 (1.4%) | 20 (13.9%) | 55 (38.2%) | 0 (0.0%) |
+| Analyze | 0 (0.0%) | 4 (2.8%) | 13 (9.0%) | 0 (0.0%) |
+| Evaluate | 0 (0.0%) | 0 (0.0%) | 2 (1.4%) | 0 (0.0%) |
 | Create | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) | 0 (0.0%) |
 
 ## Question type: MULTI_FIB
@@ -249,11 +249,11 @@ Classified: 30; unavailable: 0.
 
 Examples are filenames, not additional counts or reference labels.
 
-- Remember / Factual (113): `bbq-Henderson-Hasselbalch-equation-questions.txt`, `bbq-MATCH-amino_acids_properties-long_tables-questions.txt`
+- Remember / Factual (111): `bbq-Henderson-Hasselbalch-equation-questions.txt`, `bbq-MATCH-amino_acids_properties-long_tables-questions.txt`
 - Remember / Conceptual (63): `bbq-MATCH-cancer_treatment_mechanisms-questions.txt`, `bbq-MATCH-catalytic_strategies-questions.txt`
 - Remember / Procedural (3): `bbq-TFMS-chi-square-questions.txt`, `bbq-TFMS-pcr_primers-questions.txt`
 - Understand / Factual (8): `bbq-TFMS-english_palindromes-questions.txt`, `bbq-WOMC-protein_v_dna_gels-questions.txt`
-- Understand / Conceptual (57): `bbq-MATCH-biotech_vs_improved-questions.txt`, `bbq-MATCH-bond_types-questions.txt`
+- Understand / Conceptual (52): `bbq-MATCH-biotech_vs_improved-questions.txt`, `bbq-MATCH-bond_types-questions.txt`
 - Understand / Procedural (1): `bbq-MATCH-selecting_statistical_tests-questions.txt`
 - Apply / Factual (5): `bbq-blood_type_agglutination_test-questions.txt`, `bbq-cyto_band_proximity-5_choices-questions.txt`
 - Apply / Conceptual (41): `bbq-MATCH-monohybrid_cross_genotype-questions.txt`, `bbq-WOMC-monohybrid_cross_genotype-questions.txt`
@@ -265,6 +265,10 @@ Examples are filenames, not additional counts or reference labels.
 
 ## Unavailable classifications
 
+- `bbq-MATCH-chromosome_alterations_advanced-questions.txt`
+- `bbq-MATCH-chromosome_alterations_basic-questions.txt`
+- `bbq-WOMC-chromosome_alterations_advanced-questions.txt`
+- `bbq-WOMC-chromosome_alterations_basic-questions.txt`
 - `bbq-chromosome_banding-questions.txt`
 - `bbq-chromosome_false_color_banding-questions.txt`
 - `bbq-cyto_aneuploidy_vs_polyploidy-questions.txt`
