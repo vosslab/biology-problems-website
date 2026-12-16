@@ -1899,7 +1899,14 @@
     },
     {
       "pagePath": "genetics/topic02/index.md",
-      "questionId": "bbq-complementary_sequences-mc-prime-questions.txt",
+      "questionId": "bbq-complementary_sequences-mc-prime-aligned-questions.txt",
+      "subjectKey": "genetics",
+      "topicKey": "topic02",
+      "topicTitle": "DNA Structure"
+    },
+    {
+      "pagePath": "genetics/topic02/index.md",
+      "questionId": "bbq-complementary_sequences-mc-prime-not-aligned-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic02",
       "topicTitle": "DNA Structure"
@@ -2249,28 +2256,7 @@
     },
     {
       "pagePath": "genetics/topic05/index.md",
-      "questionId": "bbq-write_pedigree_to_pattern-bonus-autosomal-questions.txt",
-      "subjectKey": "genetics",
-      "topicKey": "topic05",
-      "topicTitle": "Gene Interactions"
-    },
-    {
-      "pagePath": "genetics/topic05/index.md",
       "questionId": "bbq-write_pedigree_to_pattern-easy-autosomal-questions.txt",
-      "subjectKey": "genetics",
-      "topicKey": "topic05",
-      "topicTitle": "Gene Interactions"
-    },
-    {
-      "pagePath": "genetics/topic05/index.md",
-      "questionId": "bbq-write_pedigree_to_pattern-medium-autosomal-questions.txt",
-      "subjectKey": "genetics",
-      "topicKey": "topic05",
-      "topicTitle": "Gene Interactions"
-    },
-    {
-      "pagePath": "genetics/topic05/index.md",
-      "questionId": "bbq-write_pedigree_to_pattern-rigorous-autosomal-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic05",
       "topicTitle": "Gene Interactions"
@@ -2361,21 +2347,7 @@
     },
     {
       "pagePath": "genetics/topic06/index.md",
-      "questionId": "bbq-write_pedigree_to_pattern-bonus-questions.txt",
-      "subjectKey": "genetics",
-      "topicKey": "topic06",
-      "topicTitle": "Chromosomal Inheritance"
-    },
-    {
-      "pagePath": "genetics/topic06/index.md",
       "questionId": "bbq-write_pedigree_to_pattern-easy-questions.txt",
-      "subjectKey": "genetics",
-      "topicKey": "topic06",
-      "topicTitle": "Chromosomal Inheritance"
-    },
-    {
-      "pagePath": "genetics/topic06/index.md",
-      "questionId": "bbq-write_pedigree_to_pattern-medium-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic06",
       "topicTitle": "Chromosomal Inheritance"
@@ -2781,6 +2753,13 @@
     },
     {
       "pagePath": "genetics/topic09/index.md",
+      "questionId": "bbq-cyto_disorder_karyotypes-notation-to-description-5_choices-questions.txt",
+      "subjectKey": "genetics",
+      "topicKey": "topic09",
+      "topicTitle": "Chromosomal Disorders"
+    },
+    {
+      "pagePath": "genetics/topic09/index.md",
       "questionId": "bbq-cyto_gamete_fusion_zygote_count-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic09",
@@ -2810,6 +2789,13 @@
     {
       "pagePath": "genetics/topic09/index.md",
       "questionId": "bbq-deletion_gene_mapping-EASY-MC-questions.txt",
+      "subjectKey": "genetics",
+      "topicKey": "topic09",
+      "topicTitle": "Chromosomal Disorders"
+    },
+    {
+      "pagePath": "genetics/topic09/index.md",
+      "questionId": "bbq-deletion_gene_mapping-MEDIUM-MC-questions.txt",
       "subjectKey": "genetics",
       "topicKey": "topic09",
       "topicTitle": "Chromosomal Disorders"

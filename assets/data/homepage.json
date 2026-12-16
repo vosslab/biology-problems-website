@@ -2143,12 +2143,23 @@
       "added": null,
       "created": "2023-10-31",
       "family": "198f957169e96c57c82dc847ec2e336464bdca61:molecular_biology-problems/complementary_sequences.py",
-      "id": "genetics/topic02/bbq-complementary_sequences-mc-prime-questions.txt",
-      "name": "Complementary DNA Sequences (5'/3' Labels)",
+      "id": "genetics/topic02/bbq-complementary_sequences-mc-prime-aligned-questions.txt",
+      "name": "Complementary DNA Sequences (Aligned Strands)",
       "subject": "Genetics",
       "topic": "DNA Structure",
       "updated": "2026-12-15",
-      "url": "genetics/topic02/#complementary_sequences-mc-prime-button-container"
+      "url": "genetics/topic02/#complementary_sequences-mc-prime-aligned-button-container"
+    },
+    {
+      "added": null,
+      "created": "2023-10-31",
+      "family": "198f957169e96c57c82dc847ec2e336464bdca61:molecular_biology-problems/complementary_sequences.py",
+      "id": "genetics/topic02/bbq-complementary_sequences-mc-prime-not-aligned-questions.txt",
+      "name": "Reverse Complement DNA Sequences (5'/3' Labels)",
+      "subject": "Genetics",
+      "topic": "DNA Structure",
+      "updated": "2026-12-15",
+      "url": "genetics/topic02/#complementary_sequences-mc-prime-not-aligned-button-container"
     },
     {
       "added": null,
@@ -2693,45 +2704,12 @@
       "added": "2026-10-01",
       "created": "2026-10-01",
       "family": "b0cc5d52e0c80622457b5505980284e61be9041a:problems/inheritance-problems/pedigrees/write_pedigree_to_pattern.py",
-      "id": "genetics/topic05/bbq-write_pedigree_to_pattern-bonus-autosomal-questions.txt",
-      "name": "Autosomal Inheritance Patterns from Pedigrees (Bonus)",
-      "subject": "Genetics",
-      "topic": "Gene Interactions",
-      "updated": "2026-10-01",
-      "url": "genetics/topic05/#write_pedigree_to_pattern-bonus-autosomal-button-container"
-    },
-    {
-      "added": "2026-10-01",
-      "created": "2026-10-01",
-      "family": "b0cc5d52e0c80622457b5505980284e61be9041a:problems/inheritance-problems/pedigrees/write_pedigree_to_pattern.py",
       "id": "genetics/topic05/bbq-write_pedigree_to_pattern-easy-autosomal-questions.txt",
       "name": "Autosomal Inheritance Patterns from Pedigrees (Easy)",
       "subject": "Genetics",
       "topic": "Gene Interactions",
       "updated": "2026-10-01",
       "url": "genetics/topic05/#write_pedigree_to_pattern-easy-autosomal-button-container"
-    },
-    {
-      "added": "2026-10-01",
-      "created": "2026-10-01",
-      "family": "b0cc5d52e0c80622457b5505980284e61be9041a:problems/inheritance-problems/pedigrees/write_pedigree_to_pattern.py",
-      "id": "genetics/topic05/bbq-write_pedigree_to_pattern-medium-autosomal-questions.txt",
-      "name": "Autosomal Inheritance Patterns from Pedigrees (Medium)",
-      "subject": "Genetics",
-      "topic": "Gene Interactions",
-      "updated": "2026-10-01",
-      "url": "genetics/topic05/#write_pedigree_to_pattern-medium-autosomal-button-container"
-    },
-    {
-      "added": "2026-10-01",
-      "created": "2026-10-01",
-      "family": "b0cc5d52e0c80622457b5505980284e61be9041a:problems/inheritance-problems/pedigrees/write_pedigree_to_pattern.py",
-      "id": "genetics/topic05/bbq-write_pedigree_to_pattern-rigorous-autosomal-questions.txt",
-      "name": "Autosomal Inheritance Patterns from Pedigrees (Rigorous)",
-      "subject": "Genetics",
-      "topic": "Gene Interactions",
-      "updated": "2026-10-01",
-      "url": "genetics/topic05/#write_pedigree_to_pattern-rigorous-autosomal-button-container"
     },
     {
       "added": null,
@@ -2869,34 +2847,12 @@
       "added": "2026-10-01",
       "created": "2026-10-01",
       "family": "b0cc5d52e0c80622457b5505980284e61be9041a:problems/inheritance-problems/pedigrees/write_pedigree_to_pattern.py",
-      "id": "genetics/topic06/bbq-write_pedigree_to_pattern-bonus-questions.txt",
-      "name": "Inheritance Patterns from Pedigrees (Bonus)",
-      "subject": "Genetics",
-      "topic": "Chromosomal Inheritance",
-      "updated": "2026-10-01",
-      "url": "genetics/topic06/#write_pedigree_to_pattern-bonus-button-container"
-    },
-    {
-      "added": "2026-10-01",
-      "created": "2026-10-01",
-      "family": "b0cc5d52e0c80622457b5505980284e61be9041a:problems/inheritance-problems/pedigrees/write_pedigree_to_pattern.py",
       "id": "genetics/topic06/bbq-write_pedigree_to_pattern-easy-questions.txt",
       "name": "Inheritance Patterns from Pedigrees (Easy)",
       "subject": "Genetics",
       "topic": "Chromosomal Inheritance",
       "updated": "2026-10-01",
       "url": "genetics/topic06/#write_pedigree_to_pattern-easy-button-container"
-    },
-    {
-      "added": "2026-10-01",
-      "created": "2026-10-01",
-      "family": "b0cc5d52e0c80622457b5505980284e61be9041a:problems/inheritance-problems/pedigrees/write_pedigree_to_pattern.py",
-      "id": "genetics/topic06/bbq-write_pedigree_to_pattern-medium-questions.txt",
-      "name": "Inheritance Patterns from Pedigrees (Medium)",
-      "subject": "Genetics",
-      "topic": "Chromosomal Inheritance",
-      "updated": "2026-10-01",
-      "url": "genetics/topic06/#write_pedigree_to_pattern-medium-button-container"
     },
     {
       "added": "2026-10-01",
@@ -3522,8 +3478,19 @@
       "name": "Cytogenetic Notation from Disorder Descriptions",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-15",
+      "updated": null,
       "url": "genetics/topic09/#cyto_disorder_karyotypes-5_choices-button-container"
+    },
+    {
+      "added": null,
+      "created": "2026-01-04",
+      "family": "a63736b8ef007761738cec0a713e7516ce6341f4:inheritance-problems/cytogenetic_notation/cytogenetic_notation-disorders.py",
+      "id": "genetics/topic09/bbq-cyto_disorder_karyotypes-notation-to-description-5_choices-questions.txt",
+      "name": "Disorder Descriptions from Cytogenetic Notation",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "updated": null,
+      "url": "genetics/topic09/#cyto_disorder_karyotypes-notation-to-description-5_choices-button-container"
     },
     {
       "added": "2026-12-09",
@@ -3579,6 +3546,17 @@
       "topic": "Chromosomal Disorders",
       "updated": "2026-12-07",
       "url": "genetics/topic09/#deletion_gene_mapping-EASY-MC-button-container"
+    },
+    {
+      "added": "2026-12-06",
+      "created": "2026-12-06",
+      "family": "70d44886c32ae55b45c0742563e3c859646a1f70:problems/inheritance-problems/chromosome_visuals/deletion_gene_mapping.py",
+      "id": "genetics/topic09/bbq-deletion_gene_mapping-MEDIUM-MC-questions.txt",
+      "name": "Gene Order from Deletion Maps and Complementation Tables (Medium, 6 Genes)",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "updated": "2026-12-07",
+      "url": "genetics/topic09/#deletion_gene_mapping-MEDIUM-MC-button-container"
     },
     {
       "added": "2026-12-06",
@@ -6354,7 +6332,7 @@
     {
       "icon": "\ud83e\udeb0",
       "key": "genetics",
-      "sets": 169,
+      "sets": 167,
       "title": "Genetics",
       "topics": 11,
       "url": "genetics/"
@@ -6401,7 +6379,7 @@
     }
   ],
   "totals": {
-    "sets": 539,
+    "sets": 537,
     "subjects": 7,
     "topics": 57
   },
@@ -6412,6 +6390,13 @@
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
       "url": "genetics/topic09/#cyto_gamete_fusion_zygote_count-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Reverse Complement DNA Sequences (5'/3' Labels)",
+      "subject": "Genetics",
+      "topic": "DNA Structure",
+      "url": "genetics/topic02/#complementary_sequences-mc-prime-not-aligned-button-container"
     },
     {
       "date": "2026-12-15",
@@ -6503,20 +6488,6 @@
       "subject": "Genetics",
       "topic": "Chi Square Analysis",
       "url": "genetics/topic07/#chi2-choose_table-button-container"
-    },
-    {
-      "date": "2026-12-15",
-      "name": "Cytogenetic Notation from Disorder Descriptions",
-      "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#cyto_disorder_karyotypes-5_choices-button-container"
-    },
-    {
-      "date": "2026-12-15",
-      "name": "Complementary DNA Sequences (Directionless)",
-      "subject": "Genetics",
-      "topic": "DNA Structure",
-      "url": "genetics/topic02/#complementary_sequences-mc-directionless-button-container"
     },
     {
       "date": "2026-12-15",
