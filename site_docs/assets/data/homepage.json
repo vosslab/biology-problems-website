@@ -4765,7 +4765,7 @@
       "name": "Descriptive Statistics Using Google Sheets",
       "subject": "Biostatistics",
       "topic": "Descriptive Statistics",
-      "updated": null,
+      "updated": "2025-12-26",
       "url": "biostatistics/topic02/#descriptive_stats_google_sheet-button-container"
     },
     {
@@ -4842,7 +4842,7 @@
       "name": "Hypothesis Testing Terms from Definitions",
       "subject": "Biostatistics",
       "topic": "Hypothesis Testing Concepts",
-      "updated": "2026-11-09",
+      "updated": "2026-12-15",
       "url": "biostatistics/topic06/#MATCH-hypothesis_testing_terms-button-container"
     },
     {
@@ -4864,7 +4864,7 @@
       "name": "Statistical Hypothesis Testing Decisions",
       "subject": "Biostatistics",
       "topic": "Hypothesis Testing Concepts",
-      "updated": "2026-11-09",
+      "updated": "2026-12-15",
       "url": "biostatistics/topic06/#TFMS-hypothesis_testing_decisions-button-container"
     },
     {
@@ -4875,7 +4875,7 @@
       "name": "Hypothesis Testing Terms from Definitions",
       "subject": "Biostatistics",
       "topic": "Hypothesis Testing Concepts",
-      "updated": "2026-11-09",
+      "updated": "2026-12-15",
       "url": "biostatistics/topic06/#WOMC-hypothesis_testing_terms-button-container"
     },
     {
@@ -4996,7 +4996,7 @@
       "name": "Chi-Square Terms from Definitions",
       "subject": "Biostatistics",
       "topic": "Chi-Square Tests",
-      "updated": "2026-11-09",
+      "updated": "2026-12-15",
       "url": "biostatistics/topic08/#MATCH-chi-square_terms-button-container"
     },
     {
@@ -5007,7 +5007,7 @@
       "name": "Null Hypothesis Rejection Criteria",
       "subject": "Biostatistics",
       "topic": "Chi-Square Tests",
-      "updated": "2026-11-09",
+      "updated": "2026-12-09",
       "url": "biostatistics/topic08/#TFMS-chi-square-button-container"
     },
     {
@@ -5018,7 +5018,7 @@
       "name": "Chi-Square Terms from Definitions",
       "subject": "Biostatistics",
       "topic": "Chi-Square Tests",
-      "updated": "2026-11-09",
+      "updated": "2026-12-15",
       "url": "biostatistics/topic08/#WOMC-chi-square_terms-button-container"
     },
     {
@@ -6421,6 +6421,13 @@
     },
     {
       "date": "2026-12-15",
+      "name": "Statistical Hypothesis Testing Decisions",
+      "subject": "Biostatistics",
+      "topic": "Hypothesis Testing Concepts",
+      "url": "biostatistics/topic06/#TFMS-hypothesis_testing_decisions-button-container"
+    },
+    {
+      "date": "2026-12-15",
       "name": "Sites by Remediation Category",
       "subject": "Biotechnology",
       "topic": "Environmental and Synthetic Biology",
@@ -6530,6 +6537,13 @@
       "subject": "Genetics",
       "topic": "Chromosomal Inheritance",
       "url": "genetics/topic06/#write_pedigree_pattern_matching-easy-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Hypothesis Testing Terms from Definitions",
+      "subject": "Biostatistics",
+      "topic": "Hypothesis Testing Concepts",
+      "url": "biostatistics/topic06/#MATCH-hypothesis_testing_terms-button-container"
     },
     {
       "date": "2026-12-15",
@@ -7121,13 +7135,6 @@
     },
     {
       "date": "2026-11-09",
-      "name": "Statistical Hypothesis Testing Decisions",
-      "subject": "Biostatistics",
-      "topic": "Hypothesis Testing Concepts",
-      "url": "biostatistics/topic06/#TFMS-hypothesis_testing_decisions-button-container"
-    },
-    {
-      "date": "2026-11-09",
       "name": "Sex Determination Systems from Descriptions",
       "subject": "Genetics",
       "topic": "Chromosomal Inheritance",
@@ -7286,13 +7293,6 @@
       "subject": "Other",
       "topic": "Cell Biology",
       "url": "other/topic01/#MATCH-intercellular_junctions-button-container"
-    },
-    {
-      "date": "2026-11-09",
-      "name": "Hypothesis Testing Terms from Definitions",
-      "subject": "Biostatistics",
-      "topic": "Hypothesis Testing Concepts",
-      "url": "biostatistics/topic06/#MATCH-hypothesis_testing_terms-button-container"
     },
     {
       "date": "2026-11-09",
@@ -8133,6 +8133,13 @@
       "subject": "Biochemistry",
       "topic": "Protein Purification",
       "url": "biochemistry/topic05/#isoelectric_two_proteins-button-container"
+    },
+    {
+      "date": "2025-12-26",
+      "name": "Descriptive Statistics Using Google Sheets",
+      "subject": "Biostatistics",
+      "topic": "Descriptive Statistics",
+      "url": "biostatistics/topic02/#descriptive_stats_google_sheet-button-container"
     },
     {
       "date": "2025-12-26",

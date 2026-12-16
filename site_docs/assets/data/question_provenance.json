@@ -1168,7 +1168,7 @@
     "source_updated": "2026-01-10"
   },
   "biostatistics/topic02/bbq-MATCH-measures_of_center-questions.txt": {
-    "output_fingerprint": "223d3d71ec91e0e65ae2837424b432c6cc898c3524daafe6ae3720680d95b062",
+    "output_fingerprint": "224bac259ea50ad32f7df3f99c050f28c60e14e7615fabf35fb2d556eeafa862",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "b719b07f7d963b60e21464a7e5719516204a8c5fa561517c3a70953d862230e9",
     "source_id": "1237a50bf5089c1cbcc60d50445f282097a35b16:matching_sets/measures_of_center.yml",
@@ -1176,7 +1176,7 @@
     "source_updated": "2026-11-09"
   },
   "biostatistics/topic02/bbq-WOMC-measures_of_center-questions.txt": {
-    "output_fingerprint": "e8b41366f550aaefd49e41b119dc009789f155fca4189e68d18bfe41269c3cb6",
+    "output_fingerprint": "2d4420456418a0f12be6c9d3aad1cb1ffc8e96698faf42a9d8486a1a3eff649b",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "b719b07f7d963b60e21464a7e5719516204a8c5fa561517c3a70953d862230e9",
     "source_id": "1237a50bf5089c1cbcc60d50445f282097a35b16:matching_sets/measures_of_center.yml",
@@ -1184,7 +1184,7 @@
     "source_updated": "2026-11-09"
   },
   "biostatistics/topic02/bbq-descriptive_stats_google_sheet-questions.txt": {
-    "output_fingerprint": "d6487f8af77e7f42676cd230c9706a7d5e73ea5cd8f13d6a205467cd915ad320",
+    "output_fingerprint": "8b7a56e700bede67e8dee748a9efd43a880c8aad28d27320d3f2b27bba5b96bc",
     "source_commit": "d09c4c6b7552d75b90d11a4ee55197a9a53af6df",
     "source_fingerprint": "1c0e9982380a52268e98d03ce7dafe567251ec8598178e37cdcad355e5c1e385",
     "source_id": "2338cbd3a8dd7bafed493436d8a75ba6a8c2eec0:biostatistics-problems/descriptive_stats_google_sheet.py",
@@ -1192,7 +1192,7 @@
     "source_updated": "2025-12-26"
   },
   "biostatistics/topic03/bbq-boxplot_from_cdf-MC-boxplot_from_cdf-5_choices-questions.txt": {
-    "output_fingerprint": "5e89c4aeb1712d3121b10049e0a942a6b43c24ae86f9f96f8934f52afed97d1e",
+    "output_fingerprint": "7e463184f80a3ca9d3eb84f0b28bbabae062fd6f9028bbc4c95ee4de000e4cb1",
     "source_commit": "6c513cc834dd2a352c94bde086e1a6389e2aaf58",
     "source_fingerprint": "546dfb639ac367b1031d52d103a4dc366c1f4f6a1b06f2f59c8b180314bb34bb",
     "source_id": "a1562c122feea0a36d98de3b0a849eb1c34f2c8e:problems/biostatistics-problems/boxplot_from_cdf.py",
@@ -1200,7 +1200,7 @@
     "source_updated": "2026-12-06"
   },
   "biostatistics/topic03/bbq-boxplot_from_sorted_data-MC-boxplot_from_sorted_data-5_choices-questions.txt": {
-    "output_fingerprint": "2525a72a3733a7fcf3bd736c264834c8f63b673062363b299e84a811b10017ae",
+    "output_fingerprint": "583f5a6027e8513d85c04cdb333b5db41f92d7cdb185a625dc3b61d565fb8e34",
     "source_commit": "0d9c79db174d48ee2a77f25e465c84f2c8ac3335",
     "source_fingerprint": "3a9aabb206377755c5c326dca38595b36e9ced2f6abe0c274ee1caafa92d3e9c",
     "source_id": "a1562c122feea0a36d98de3b0a849eb1c34f2c8e:problems/biostatistics-problems/boxplot_from_sorted_data.py",
@@ -1208,7 +1208,7 @@
     "source_updated": "2026-09-28"
   },
   "biostatistics/topic03/bbq-boxplot_from_summary-MC-boxplot_from_summary-5_choices-questions.txt": {
-    "output_fingerprint": "025deb841a53dddaca043444911bc5613c03e1cef7c6e52461aa7ecdbb9f1ce3",
+    "output_fingerprint": "f09ac87816e39739e67be04ba0454bcaadf34c60aeca8b6365b3d010e70ca918",
     "source_commit": "0d9c79db174d48ee2a77f25e465c84f2c8ac3335",
     "source_fingerprint": "9b35019589ee05d953c209b74500dbfa6164385e09d92d6777b3006ae7a38235",
     "source_id": "a1562c122feea0a36d98de3b0a849eb1c34f2c8e:problems/biostatistics-problems/boxplot_from_summary.py",
@@ -1216,7 +1216,7 @@
     "source_updated": "2026-09-28"
   },
   "biostatistics/topic03/bbq-boxplot_from_unsorted_even-MC-boxplot_from_unsorted_even-5_choices-questions.txt": {
-    "output_fingerprint": "19559276d69ed8cc8b6a6e967bbacc5557153bf94270917af3e5a60afa963d4a",
+    "output_fingerprint": "ad45af673dde2d2bc9c605a49f60a7f13523c47906dab95072d3c960a10e919c",
     "source_commit": "0d9c79db174d48ee2a77f25e465c84f2c8ac3335",
     "source_fingerprint": "d3a37a955cb0427fb7d9f8adf4ee5632044bccd66a250a564392f22a17d18644",
     "source_id": "a1562c122feea0a36d98de3b0a849eb1c34f2c8e:problems/biostatistics-problems/boxplot_from_unsorted_even.py",
@@ -1224,7 +1224,7 @@
     "source_updated": "2026-09-28"
   },
   "biostatistics/topic05/bbq-z_score_google_sheet-questions.txt": {
-    "output_fingerprint": "ec79c6f1be4b8d26227727d701cacbb1a4a95bca7567eb637841374f8f19a14a",
+    "output_fingerprint": "db59bdcb6f474a386f61f808504da892c78557066ac36f177a5541a9ce496c94",
     "source_commit": "42a7ea1c8318033c2e9445c66ae046ede2d43aea",
     "source_fingerprint": "f9bf081e1be65d5a14d3b1908911585f3a4bf9266a654cf6a660b5b45d0a2972",
     "source_id": "d7cf1aea49fef38ef632289b4517eb2ef1d36d9f:biostatistics-problems/z_score_google_sheet.py",
@@ -1232,7 +1232,7 @@
     "source_updated": "2026-04-27"
   },
   "biostatistics/topic05/bbq-z_score_table_interp-questions.txt": {
-    "output_fingerprint": "67c0623784c0ec9c5376e765e4c6cb0ccd8fd31746384c34ff2fa2ac1cf36b00",
+    "output_fingerprint": "116458d47cc90d8b4ae89a5ead148f1f4d438614e3d5bc8e443faf96f2f13b70",
     "source_commit": "b3107fada391e20de5d407f24d0994bfd39b3476",
     "source_fingerprint": "e46a54b239dc17f85bdc132e5034859e136b1502c83ef9e1d46531ff959f28fe",
     "source_id": "b8f12aee5cb1e80d5a38738bcac3cff67e39c00d:biostatistics-problems/z-scores.py",
@@ -1240,15 +1240,15 @@
     "source_updated": "2026-12-06"
   },
   "biostatistics/topic06/bbq-MATCH-hypothesis_testing_terms-questions.txt": {
-    "output_fingerprint": "61905ee568ec1f3b6e908bdfe16cedd95532b60d48c9183e5457d1b7fe0b0e31",
-    "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
-    "source_fingerprint": "c94d4bb9a53cbc60b11154a3f5a5c93a45e4e83222d4c53542b1266de5a1fbd7",
+    "output_fingerprint": "b84f86d5992d06888d7777cbf014722e7352ed7ffc45399ca464990b778bfb0e",
+    "source_commit": "d4c1b4524fa6e42cd4e89b37184c6f92af2554aa",
+    "source_fingerprint": "281613c564d3fd296aa2375025f4a86632d18cc046f5b54e38dccc1644f40e4a",
     "source_id": "a5aa0482469e3c335ac5973785ce28eddfd6bc6a:matching_sets/statistical_test_terms.yml",
     "source_path": "problems/matching_sets/biostatistics/hypothesis_testing_terms.yml",
-    "source_updated": "2026-11-09"
+    "source_updated": "2026-12-15"
   },
   "biostatistics/topic06/bbq-MATCH-selecting_statistical_tests-questions.txt": {
-    "output_fingerprint": "de30751ec26e7c639c29072df655677364d517701ca124714723bbaf0a99476a",
+    "output_fingerprint": "72dcbd00e3ad3f7230366b72175846d604cc386bc48f8a0d8047775567194ac1",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "c12ff1a50d26183cf07edc8cfab9f80d00586ebcadf9bca94ffe9071e2f3cc85",
     "source_id": "c916e9022cb68a2ebaf8d8d2ec5a4f922101c8d5:matching_sets/hypothesis_testing.yml",
@@ -1256,23 +1256,23 @@
     "source_updated": "2026-11-09"
   },
   "biostatistics/topic06/bbq-TFMS-hypothesis_testing_decisions-questions.txt": {
-    "output_fingerprint": "009d34aa7df200b69bd7fd59be1fa594636719507ff956bfc822a39c670a15d7",
-    "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
-    "source_fingerprint": "5ff86754e13baa0b09e4de47f5f9ad56c29b2b6306e7e5857342d63bc992c215",
+    "output_fingerprint": "917197602a76b9b76634f367bf1323228f4f11744c61de9d831100713ab60e8d",
+    "source_commit": "d4c1b4524fa6e42cd4e89b37184c6f92af2554aa",
+    "source_fingerprint": "c2a0d219b1427de936af8090284c00bd78e9f45a1ebae335f9810e002d85713a",
     "source_id": "9101fa22694c9cb90b3489091fc2eb6ef325accb:multiple_choice_statements/statistical_tests.yml",
     "source_path": "problems/multiple_choice_statements/biostatistics/hypothesis_testing_decisions.yml",
-    "source_updated": "2026-11-09"
+    "source_updated": "2026-12-15"
   },
   "biostatistics/topic06/bbq-WOMC-hypothesis_testing_terms-questions.txt": {
-    "output_fingerprint": "50f5458d4a28bfb62d2e936cca92bd7aa51485adcfd357ee14f1bcee2b09bf73",
-    "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
-    "source_fingerprint": "c94d4bb9a53cbc60b11154a3f5a5c93a45e4e83222d4c53542b1266de5a1fbd7",
+    "output_fingerprint": "1839d3404965e996054d507150f161ff0d773a194b29f2494ab39c95416c4595",
+    "source_commit": "d4c1b4524fa6e42cd4e89b37184c6f92af2554aa",
+    "source_fingerprint": "281613c564d3fd296aa2375025f4a86632d18cc046f5b54e38dccc1644f40e4a",
     "source_id": "a5aa0482469e3c335ac5973785ce28eddfd6bc6a:matching_sets/statistical_test_terms.yml",
     "source_path": "problems/matching_sets/biostatistics/hypothesis_testing_terms.yml",
-    "source_updated": "2026-11-09"
+    "source_updated": "2026-12-15"
   },
   "biostatistics/topic06/bbq-WOMC-selecting_statistical_tests-questions.txt": {
-    "output_fingerprint": "326cf1750427200ed1c5c270f7acce38190586126e0736e30c3b2858f5c063be",
+    "output_fingerprint": "da469671ea0825ef73e940d8d971c11a6db1e9003edcad4d0aef37db41d402ec",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "c12ff1a50d26183cf07edc8cfab9f80d00586ebcadf9bca94ffe9071e2f3cc85",
     "source_id": "c916e9022cb68a2ebaf8d8d2ec5a4f922101c8d5:matching_sets/hypothesis_testing.yml",
@@ -1280,7 +1280,7 @@
     "source_updated": "2026-11-09"
   },
   "biostatistics/topic06/bbq-hypothesis_statement_errors-hypotheses_partner-questions.txt": {
-    "output_fingerprint": "0fa03c7b204e871d4f0bd801c6b2b32e0f204960d5ceae1db853f83729191ca7",
+    "output_fingerprint": "bc2b6fe81f35c81c4ea0a6b1bd25a818855c19ec5c3247064abd22b33ace4a13",
     "source_commit": "074e9949de43fd7452912cc077030e04c5257277",
     "source_fingerprint": "002b5b00d4a7b6860320b215a04a4bed55eb01de575539e377da91bb5e42bde7",
     "source_id": "566b69080e0aee48e64db813efd8b176b4541653:biostatistics-problems/hypothesis_lab_partner.py",
@@ -1288,7 +1288,7 @@
     "source_updated": "2026-10-22"
   },
   "biostatistics/topic06/bbq-null_and_alternative_hypotheses-pair-questions.txt": {
-    "output_fingerprint": "462a8f7dce27b865ea10bcbc7bfce90190e1e33f0a5527c062dd5f3597336050",
+    "output_fingerprint": "d3290cf689a09dcc2fc1827982241ee0e1ff8f04d83d983e73747b711cba15c2",
     "source_commit": "6c513cc834dd2a352c94bde086e1a6389e2aaf58",
     "source_fingerprint": "437e4cf6603db9b6ba38f2b0251fc64b12c32eb710ec28839cc9288a6c125e77",
     "source_id": "566b69080e0aee48e64db813efd8b176b4541653:biostatistics-problems/hypothesis_statements.py",
@@ -1296,7 +1296,7 @@
     "source_updated": "2026-12-06"
   },
   "biostatistics/topic07/bbq-babies_one_sample_t_test-tails1-questions.txt": {
-    "output_fingerprint": "0732a8cf427374a4c55d259840fdb819a5e286bb5244320151f1ba2543deaa9d",
+    "output_fingerprint": "a89341486bc4dcf9ab3be2a39dce031096ec239e4bd927f5cb479526bed8818c",
     "source_commit": "b3107fada391e20de5d407f24d0994bfd39b3476",
     "source_fingerprint": "741c2fc4c1176024e62f3c6614865e9c67fedee31123ef50184fa570273de66c",
     "source_id": "0c8ff60b596cb9b11f1a3edc6adc35fd11e4ef22:problems/biostatistics-problems/babies_one_sample_t_test.py",
@@ -1304,7 +1304,7 @@
     "source_updated": "2026-12-06"
   },
   "biostatistics/topic07/bbq-babies_one_sample_z_test-ztest-questions.txt": {
-    "output_fingerprint": "6affe2b3ecb6e5d8495289aa46dfc15c6bafaf7aeb82faf3cd5f4cfbaeb45479",
+    "output_fingerprint": "8c83808560a266ad55401e6370db92d1823969cfe64cce76e96e31c686f537c4",
     "source_commit": "b3107fada391e20de5d407f24d0994bfd39b3476",
     "source_fingerprint": "ebbfda2e7f8859cc79bd3c2d0b166afd7e5fe27e947c2190a30b3bbb25d67665",
     "source_id": "450cfb15cfb8ca1f37673129e9182b562d3ff0c9:TEMPLATE.py",
@@ -1312,7 +1312,7 @@
     "source_updated": "2026-12-06"
   },
   "biostatistics/topic07/bbq-babies_two_sample_t_test-tails1-questions.txt": {
-    "output_fingerprint": "5b3433893be9d0577a96f6870d9063e42135dbeb85099ad7de6e1ca960b59a76",
+    "output_fingerprint": "dff084c21fe2c71caff85d5c9aa5b4ba1447210d0d8b105e75df7c9f2f6b92e1",
     "source_commit": "b3107fada391e20de5d407f24d0994bfd39b3476",
     "source_fingerprint": "1385ed6b392de32de0bb67fd3684ef60f664e5de306d92b2a29bc33140abe879",
     "source_id": "450cfb15cfb8ca1f37673129e9182b562d3ff0c9:TEMPLATE.py",
@@ -1320,7 +1320,7 @@
     "source_updated": "2026-12-06"
   },
   "biostatistics/topic07/bbq-busse_woods_anova-anova-5year-questions.txt": {
-    "output_fingerprint": "8c33958e25e1a8fc997e5a1d2b762130d60fc82e49ae46d776d76c8d00fc233c",
+    "output_fingerprint": "b80f21626d44f3c8087ddfcefda9737faac4564ea9e6d075e2ce311462b4695b",
     "source_commit": "b3107fada391e20de5d407f24d0994bfd39b3476",
     "source_fingerprint": "12cd29ab83478189552facdea1e4da17cf66c8c11c4aa865f6c2f9a3740eaf6b",
     "source_id": "d484513fdb0628351b49a0671a882782f984a2e9:biostatistics-problems/busse_woods_anova.py",
@@ -1328,7 +1328,7 @@
     "source_updated": "2026-12-06"
   },
   "biostatistics/topic07/bbq-busse_woods_one_sample_tests-ztest-questions.txt": {
-    "output_fingerprint": "8dfc29af4011247e84eaa4895f38cbef945f01880493ec69e55ec629044b2ef4",
+    "output_fingerprint": "ded6fc8eba072c989feffdec000425a51335b256ba51bd69582c948b8091dc5c",
     "source_commit": "b3107fada391e20de5d407f24d0994bfd39b3476",
     "source_fingerprint": "9b19c2e9d7a33dc58f5d60a6ecae5b87675041f18532e407dd901113a1db382c",
     "source_id": "654cc1465be6236d6dadfddcef3becf7b13fb1d2:biostatistics-problems/busse_woods_one_sample_tests.py",
@@ -1336,7 +1336,7 @@
     "source_updated": "2026-12-06"
   },
   "biostatistics/topic07/bbq-busse_woods_two_sample_f_test-tails1-questions.txt": {
-    "output_fingerprint": "839b256f8fe39a5028ce6361b21f22bec7fc7661b0ae2d66c064c21b997e61f3",
+    "output_fingerprint": "2347316a27cd16f901e005d20a5e19d01f9c5e1502222871f6354e350a46078c",
     "source_commit": "b3107fada391e20de5d407f24d0994bfd39b3476",
     "source_fingerprint": "99178b8fef6658d400b605c4478dd1e23ef3e7e73eb23a608b8ec6257bd4e815",
     "source_id": "654cc1465be6236d6dadfddcef3becf7b13fb1d2:biostatistics-problems/busse_woods_two_sample_t_test.py",
@@ -1344,7 +1344,7 @@
     "source_updated": "2026-12-06"
   },
   "biostatistics/topic07/bbq-busse_woods_two_sample_t_test-tails1-questions.txt": {
-    "output_fingerprint": "0736248abf7155e2ec36f873b46fcbac3b0f016596598617785d6988e9997996",
+    "output_fingerprint": "a21a32a20faf82a45dbd0cf05df9072d7885548a2f85830bb45ac346503bfdd0",
     "source_commit": "b3107fada391e20de5d407f24d0994bfd39b3476",
     "source_fingerprint": "0a42a383217a186a4f609ff4770598442d065c06df24839bf6c2282f388c1a81",
     "source_id": "654cc1465be6236d6dadfddcef3becf7b13fb1d2:biostatistics-problems/busse_woods_two_sample_t_test.py",
@@ -1352,28 +1352,28 @@
     "source_updated": "2026-12-06"
   },
   "biostatistics/topic08/bbq-MATCH-chi-square_terms-questions.txt": {
-    "output_fingerprint": "4ae4377fd65d5a2b5f48ebd7276c435728f3dfbaf617659287aae9d66be43657",
-    "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
-    "source_fingerprint": "34bb1075d7a92d3bcb2d37fca16b293e943818967f337e06172b243a24e3f3b5",
+    "output_fingerprint": "8a46890c8a443e2005081c6462e75d522ff546073378ea5a13ee42c386077dae",
+    "source_commit": "d4c1b4524fa6e42cd4e89b37184c6f92af2554aa",
+    "source_fingerprint": "8ae57450915590f1bed3d16afbc802221ed38561b041a51e7c7caf536d1a91d6",
     "source_id": "7e3dd9473043bad9e6d8d2a1fd83c165525a153d:matching_sets/chi-square_terms.yml",
     "source_path": "problems/matching_sets/biostatistics/chi-square_terms.yml",
-    "source_updated": "2026-11-09"
+    "source_updated": "2026-12-15"
   },
   "biostatistics/topic08/bbq-TFMS-chi-square-questions.txt": {
-    "output_fingerprint": "d94652d140a02d3bf33d29b1ccaf3ccc11699cd0b8460fcedf0f71ebeb593a48",
-    "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
-    "source_fingerprint": "8f01ce24be0a6d3ce21fc0e56d3a57cabcdde32227cb3b9dd538667f2026d39b",
+    "output_fingerprint": "3309618192ee6f1053b4d22872fa3e6e827802d54bb492699fb1433a98d3ba19",
+    "source_commit": "6789285965315a3193deb3a22002de2ef43a97ac",
+    "source_fingerprint": "b9fe2e2930671ed68bedd3fedc1910ad3716099fcd1bca4cd57d64a62ae976b4",
     "source_id": "7800c46763679e90860aa9e93469646262e9c69f:multiple_choice_statements/chi-square.yml",
     "source_path": "problems/multiple_choice_statements/biostatistics/chi-square.yml",
-    "source_updated": "2026-11-09"
+    "source_updated": "2026-12-09"
   },
   "biostatistics/topic08/bbq-WOMC-chi-square_terms-questions.txt": {
-    "output_fingerprint": "c1f00a9fcdd68823d73987f4d4fb4f541e872e3ecd3291e06c1f6d5c8790e24d",
-    "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
-    "source_fingerprint": "34bb1075d7a92d3bcb2d37fca16b293e943818967f337e06172b243a24e3f3b5",
+    "output_fingerprint": "b25351accc23517f677402b5713fa61b5489939511df1d3de308fd93caaef6c5",
+    "source_commit": "d4c1b4524fa6e42cd4e89b37184c6f92af2554aa",
+    "source_fingerprint": "8ae57450915590f1bed3d16afbc802221ed38561b041a51e7c7caf536d1a91d6",
     "source_id": "7e3dd9473043bad9e6d8d2a1fd83c165525a153d:matching_sets/chi-square_terms.yml",
     "source_path": "problems/matching_sets/biostatistics/chi-square_terms.yml",
-    "source_updated": "2026-11-09"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic01/bbq-MATCH-biotech_vs_improved-questions.txt": {
     "output_fingerprint": "baf9cf29bd7b2b3c65b55e1bff5551f2db55b8a757cce545604ca358a2cfd7d9",
