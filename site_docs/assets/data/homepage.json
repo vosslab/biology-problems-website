@@ -2059,7 +2059,7 @@
       "name": "English Palindrome Identification",
       "subject": "Genetics",
       "topic": "DNA Structure",
-      "updated": "2026-08-19",
+      "updated": "2026-12-10",
       "url": "genetics/topic02/#TFMS-english_palindromes-button-container"
     },
     {
@@ -2081,7 +2081,7 @@
       "name": "RNA and DNA Differences (Helix Forms and Charge Included)",
       "subject": "Genetics",
       "topic": "DNA Structure",
-      "updated": "2026-11-09",
+      "updated": "2026-12-09",
       "url": "genetics/topic02/#TFMS-rna_v_dna-button-container"
     },
     {
@@ -2092,7 +2092,7 @@
       "name": "DNA Base Composition Using Chargaff's Rules (5 Choices)",
       "subject": "Genetics",
       "topic": "DNA Structure",
-      "updated": "2026-12-06",
+      "updated": "2026-12-09",
       "url": "genetics/topic02/#chargaff_dna_percent-5_choices-button-container"
     },
     {
@@ -2103,7 +2103,7 @@
       "name": "Restriction Fragment Sizes from Circular DNA Maps (10 kb, 2 Sites)",
       "subject": "Genetics",
       "topic": "DNA Structure",
-      "updated": "2026-10-12",
+      "updated": "2026-12-15",
       "url": "genetics/topic02/#circular_digest-length_10-sites_2_selected-button-container"
     },
     {
@@ -2114,7 +2114,7 @@
       "name": "Restriction Fragment Sizes from Circular DNA Maps (12 kb, 3 Sites)",
       "subject": "Genetics",
       "topic": "DNA Structure",
-      "updated": "2026-10-12",
+      "updated": "2026-12-15",
       "url": "genetics/topic02/#circular_digest-length_12-sites_3_selected-button-container"
     },
     {
@@ -2125,7 +2125,7 @@
       "name": "Restriction Fragment Sizes from Circular DNA Maps (16 kb, 3 Sites)",
       "subject": "Genetics",
       "topic": "DNA Structure",
-      "updated": "2026-10-12",
+      "updated": "2026-12-15",
       "url": "genetics/topic02/#circular_digest-length_16-sites_3_selected-button-container"
     },
     {
@@ -2136,7 +2136,7 @@
       "name": "Complementary DNA Sequences (Directionless)",
       "subject": "Genetics",
       "topic": "DNA Structure",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic02/#complementary_sequences-mc-directionless-button-container"
     },
     {
@@ -2147,7 +2147,7 @@
       "name": "Complementary DNA Sequences (5'/3' Labels)",
       "subject": "Genetics",
       "topic": "DNA Structure",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic02/#complementary_sequences-mc-prime-button-container"
     },
     {
@@ -2158,7 +2158,7 @@
       "name": "Restriction Fragment Sizes from Linear DNA Maps (10 kb, 2 Sites, Isolated Fragment)",
       "subject": "Genetics",
       "topic": "DNA Structure",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic02/#linear_digest-len_10-sites_2-fragment-button-container"
     },
     {
@@ -2169,7 +2169,7 @@
       "name": "Restriction Fragment Sizes from Linear DNA Maps (10 kb, 3 Sites, Internal Segment)",
       "subject": "Genetics",
       "topic": "DNA Structure",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic02/#linear_digest-len_10-sites_3-strand-button-container"
     },
     {
@@ -2180,7 +2180,7 @@
       "name": "Restriction Fragment Sizes from Linear DNA Maps (12 kb, 3 Sites, Isolated Fragment)",
       "subject": "Genetics",
       "topic": "DNA Structure",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic02/#linear_digest-len_12-sites_3-fragment-button-container"
     },
     {
@@ -2191,7 +2191,7 @@
       "name": "Restriction Fragment Sizes from Linear DNA Maps (12 kb, 3 Sites, Internal Segment)",
       "subject": "Genetics",
       "topic": "DNA Structure",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic02/#linear_digest-len_12-sites_3-strand-button-container"
     },
     {
@@ -2202,7 +2202,7 @@
       "name": "Restriction Fragment Sizes from Linear DNA Maps (16 kb, 4 Sites, Isolated Fragment)",
       "subject": "Genetics",
       "topic": "DNA Structure",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic02/#linear_digest-len_16-sites_4-fragment-button-container"
     },
     {
@@ -2213,7 +2213,7 @@
       "name": "Restriction Fragment Sizes from Linear DNA Maps (16 kb, 4 Sites, Internal Segment)",
       "subject": "Genetics",
       "topic": "DNA Structure",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic02/#linear_digest-len_16-sites_4-strand-button-container"
     },
     {
@@ -2268,7 +2268,7 @@
       "name": "Blood Type Agglutination Test Results (ABO and Rh)",
       "subject": "Genetics",
       "topic": "DNA Profiling",
-      "updated": "2026-01-10",
+      "updated": "2026-12-09",
       "url": "genetics/topic03/#blood_type_agglutination_test-button-container"
     },
     {
@@ -2499,7 +2499,7 @@
       "name": "Punnett Squares from Monohybrid Cross Descriptions",
       "subject": "Genetics",
       "topic": "Mendelian Genetics",
-      "updated": "2026-12-06",
+      "updated": "2026-12-09",
       "url": "genetics/topic04/#punnett_choice-button-container"
     },
     {
@@ -2587,7 +2587,7 @@
       "name": "Gene Interaction Types from Dihybrid Cross Ratios (4 Choices)",
       "subject": "Genetics",
       "topic": "Gene Interactions",
-      "updated": "2026-10-13",
+      "updated": "2026-12-10",
       "url": "genetics/topic05/#dihybrid_cross_epistatic_gene_interactions-4_choices-button-container"
     },
     {
@@ -2598,7 +2598,7 @@
       "name": "Dihybrid Cross Ratios from Epistatic Metabolic Pathways (4 Choices)",
       "subject": "Genetics",
       "topic": "Gene Interactions",
-      "updated": "2026-12-06",
+      "updated": "2026-12-10",
       "url": "genetics/topic05/#dihybrid_cross_epistatic_gene_metabolics-4_choices-button-container"
     },
     {
@@ -2609,7 +2609,7 @@
       "name": "Test-Cross Ratios from Epistatic F2 Ratios (6 Choices)",
       "subject": "Genetics",
       "topic": "Gene Interactions",
-      "updated": "2026-10-13",
+      "updated": "2026-12-10",
       "url": "genetics/topic05/#epistasis_test_cross-forward_direction-6_choices-button-container"
     },
     {
@@ -2620,7 +2620,7 @@
       "name": "Epistatic F2 Ratios from Test-Cross Ratios (6 Choices)",
       "subject": "Genetics",
       "topic": "Gene Interactions",
-      "updated": "2026-10-13",
+      "updated": "2026-12-10",
       "url": "genetics/topic05/#epistasis_test_cross-inverse_direction-6_choices-button-container"
     },
     {
@@ -2631,7 +2631,7 @@
       "name": "Lethal Allele Cross Ratios and Survival Fractions",
       "subject": "Genetics",
       "topic": "Gene Interactions",
-      "updated": "2026-10-01",
+      "updated": "2026-12-10",
       "url": "genetics/topic05/#lethal_allele_survival-button-container"
     },
     {
@@ -2653,7 +2653,7 @@
       "name": "Two-Gene Phenotype Probabilities with Incomplete Dominance and Codominance",
       "subject": "Genetics",
       "topic": "Gene Interactions",
-      "updated": "2026-10-06",
+      "updated": "2026-12-09",
       "url": "genetics/topic05/#two_gene_dominance_probability-button-container"
     },
     {
@@ -2686,7 +2686,7 @@
       "name": "Autosomal Inheritance Patterns from Pedigrees (Easy)",
       "subject": "Genetics",
       "topic": "Gene Interactions",
-      "updated": "2026-10-01",
+      "updated": "2026-12-15",
       "url": "genetics/topic05/#write_pedigree_pattern_matching-easy-autosomal-button-container"
     },
     {
@@ -2829,7 +2829,7 @@
       "name": "Combined Autosomal Dominant and X-Linked Recessive Inheritance (Varied Outcomes)",
       "subject": "Genetics",
       "topic": "Chromosomal Inheritance",
-      "updated": "2026-10-11",
+      "updated": "2026-12-15",
       "url": "genetics/topic06/#dominant_and_X-linked_recessive_variations-button-container"
     },
     {
@@ -2862,7 +2862,7 @@
       "name": "Inheritance Patterns from Pedigrees (Easy)",
       "subject": "Genetics",
       "topic": "Chromosomal Inheritance",
-      "updated": "2026-10-01",
+      "updated": "2026-12-15",
       "url": "genetics/topic06/#write_pedigree_pattern_matching-easy-button-container"
     },
     {
@@ -2939,7 +2939,7 @@
       "name": "Chi-Square Terms from Definitions",
       "subject": "Genetics",
       "topic": "Chi Square Analysis",
-      "updated": "2026-11-09",
+      "updated": "2026-12-15",
       "url": "genetics/topic07/#MATCH-chi-square_terms-button-container"
     },
     {
@@ -2950,7 +2950,7 @@
       "name": "Null Hypothesis Rejection Criteria",
       "subject": "Genetics",
       "topic": "Chi Square Analysis",
-      "updated": "2026-11-09",
+      "updated": "2026-12-09",
       "url": "genetics/topic07/#TFMS-chi-square-button-container"
     },
     {
@@ -2961,7 +2961,7 @@
       "name": "Chi-Square Terms from Definitions",
       "subject": "Genetics",
       "topic": "Chi Square Analysis",
-      "updated": "2026-11-09",
+      "updated": "2026-12-15",
       "url": "genetics/topic07/#WOMC-chi-square_terms-button-container"
     },
     {
@@ -2972,7 +2972,7 @@
       "name": "Degrees of Freedom for a Six-Sided Die",
       "subject": "Genetics",
       "topic": "Chi Square Analysis",
-      "updated": "2026-10-25",
+      "updated": "2026-12-15",
       "url": "genetics/topic07/#chi2-analyze_dice-degrees-free-MC-button-container"
     },
     {
@@ -2983,7 +2983,7 @@
       "name": "Expected Face Counts for a Fair Die",
       "subject": "Genetics",
       "topic": "Chi Square Analysis",
-      "updated": "2026-10-25",
+      "updated": "2026-12-15",
       "url": "genetics/topic07/#chi2-analyze_dice-expected-count-MC-button-container"
     },
     {
@@ -2994,7 +2994,7 @@
       "name": "Chi-Square Row Calculations for Dice Rolls",
       "subject": "Genetics",
       "topic": "Chi Square Analysis",
-      "updated": "2026-10-25",
+      "updated": "2026-12-15",
       "url": "genetics/topic07/#chi2-analyze_dice-row-calc-MC-button-container"
     },
     {
@@ -3005,7 +3005,7 @@
       "name": "Chi-Square Statistic from Dihybrid Offspring Counts (Reject Null)",
       "subject": "Genetics",
       "topic": "Chi Square Analysis",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic07/#chi2-calculate_statistic-REJECT-button-container"
     },
     {
@@ -3016,7 +3016,7 @@
       "name": "Chi-Square Statistic from Dihybrid Offspring Counts (Support Null)",
       "subject": "Genetics",
       "topic": "Chi Square Analysis",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic07/#chi2-calculate_statistic-SUPPORT-button-container"
     },
     {
@@ -3027,7 +3027,7 @@
       "name": "Dihybrid Chi-Square Table Selection and Conclusions",
       "subject": "Genetics",
       "topic": "Chi Square Analysis",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic07/#chi2-choose_table-button-container"
     },
     {
@@ -3038,7 +3038,7 @@
       "name": "Chi-Square Process Error Identification",
       "subject": "Genetics",
       "topic": "Chi Square Analysis",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic07/#chi2-find_errors-button-container"
     },
     {
@@ -3049,7 +3049,7 @@
       "name": "Alternative Hypotheses for Mendelian Offspring Ratios",
       "subject": "Genetics",
       "topic": "Chi Square Analysis",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic07/#chi2-select_hypothesis-alt-button-container"
     },
     {
@@ -3060,7 +3060,7 @@
       "name": "Null Hypotheses for Mendelian Offspring Ratios",
       "subject": "Genetics",
       "topic": "Chi Square Analysis",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic07/#chi2-select_hypothesis-null-button-container"
     },
     {
@@ -3071,7 +3071,7 @@
       "name": "Binomial Coefficients from Pascal's Triangle for Offspring Sex Counts",
       "subject": "Genetics",
       "topic": "Chi Square Analysis",
-      "updated": "2026-10-25",
+      "updated": "2026-12-09",
       "url": "genetics/topic07/#pascal_triangle-MC-button-container"
     },
     {
@@ -3159,7 +3159,7 @@
       "name": "Gene Order and Pairwise Map Distances from Fruit Fly Three-Point Test Crosses",
       "subject": "Genetics",
       "topic": "Gene Mapping",
-      "updated": null,
+      "updated": "2026-01-11",
       "url": "genetics/topic08/#flies-3_point_test_cross-distances_plus-button-container"
     },
     {
@@ -3247,7 +3247,7 @@
       "name": "Fruit Fly Four-Point Test Cross Gene Order and Six Pairwise Distances",
       "subject": "Genetics",
       "topic": "Gene Mapping",
-      "updated": null,
+      "updated": "2026-10-27",
       "url": "genetics/topic08/#flies-4_point_test-cross_gene_map-distances_plus-button-container"
     },
     {
@@ -3258,7 +3258,7 @@
       "name": "Gene-to-Centromere Distance from Ordered Tetrads",
       "subject": "Genetics",
       "topic": "Gene Mapping",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic08/#tetrad_ordered-centromere_distance-MC-button-container"
     },
     {
@@ -3269,7 +3269,7 @@
       "name": "Gene-Centromere Distance from Ordered Tetrads",
       "subject": "Genetics",
       "topic": "Gene Mapping",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic08/#tetrad_ordered-centromere_distance-NUM-button-container"
     },
     {
@@ -3346,7 +3346,7 @@
       "name": "Gene Order and Map Distances from Unordered Tetrads (Bonus, 4 Genes)",
       "subject": "Genetics",
       "topic": "Gene Mapping",
-      "updated": null,
+      "updated": "2026-10-31",
       "url": "genetics/topic08/#tetrad_unordered_4_gene-distances_plus-button-container"
     },
     {
@@ -3478,7 +3478,7 @@
       "name": "Aneuploidy from Cytogenetic Notation",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-09",
+      "updated": "2026-12-15",
       "url": "genetics/topic09/#cyto_aneuploidy_karyotype-5_choices-button-container"
     },
     {
@@ -3489,7 +3489,7 @@
       "name": "Aneuploidy and Polyploidy from Chromosome Counts",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-09",
+      "updated": "2026-12-15",
       "url": "genetics/topic09/#cyto_aneuploidy_vs_polyploidy-button-container"
     },
     {
@@ -3500,7 +3500,7 @@
       "name": "Regions, Bands, and Subdivisions from Cytoband Labels",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-09",
+      "updated": "2026-12-15",
       "url": "genetics/topic09/#cyto_band_label_parts-button-container"
     },
     {
@@ -3511,7 +3511,7 @@
       "name": "Proximal and Distal Chromosome Bands",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-09",
+      "updated": "2026-12-15",
       "url": "genetics/topic09/#cyto_band_proximity-5_choices-button-container"
     },
     {
@@ -3522,7 +3522,7 @@
       "name": "Cytogenetic Notation from Disorder Descriptions",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-09",
+      "updated": "2026-12-15",
       "url": "genetics/topic09/#cyto_disorder_karyotypes-5_choices-button-container"
     },
     {
@@ -3533,7 +3533,7 @@
       "name": "Zygote Chromosome Counts after Gamete Fusion",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-09",
+      "updated": "2026-12-15",
       "url": "genetics/topic09/#cyto_gamete_fusion_zygote_count-button-container"
     },
     {
@@ -3544,7 +3544,7 @@
       "name": "Meiotic Nondisjunction from Gamete Chromosome Counts",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-09",
+      "updated": "2026-12-15",
       "url": "genetics/topic09/#cyto_nondisjunction_from_gamete_counts-button-container"
     },
     {
@@ -3555,7 +3555,7 @@
       "name": "Chromosome Rearrangements from Cytogenetic Notation",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-09",
+      "updated": "2026-12-15",
       "url": "genetics/topic09/#cyto_rearrangement_karyotypes-button-container"
     },
     {
@@ -3632,7 +3632,7 @@
       "name": "Chromosomal Translocation Outcomes (Text)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic09/#letter_translocation_color-button-container"
     },
     {
@@ -3643,7 +3643,7 @@
       "name": "Chromosomal Translocation Outcomes (Chromosome Diagrams)",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
-      "updated": "2026-12-10",
+      "updated": "2026-12-15",
       "url": "genetics/topic09/#letter_translocation_visual-button-container"
     },
     {
@@ -3742,7 +3742,7 @@
       "name": "Hardy-Weinberg Chi-Square Test Conclusions",
       "subject": "Genetics",
       "topic": "Population Genetics",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic10/#chi2-test_hardy_weinberg-button-container"
     },
     {
@@ -3753,7 +3753,7 @@
       "name": "Hardy-Weinberg Variables from Population Data",
       "subject": "Genetics",
       "topic": "Population Genetics",
-      "updated": "2026-12-06",
+      "updated": "2026-12-10",
       "url": "genetics/topic10/#hardy_weinberg_mc_type-button-container"
     },
     {
@@ -3775,7 +3775,7 @@
       "name": "Phylogenetic Trees from Distance Matrices (3 Taxa)",
       "subject": "Genetics",
       "topic": "Gene Trees",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic11/#gene_tree_choice_plus-MC-with_hint-TABLE_mode-LEVEL_1-button-container"
     },
     {
@@ -3786,7 +3786,7 @@
       "name": "Phylogenetic Trees from Distance Matrices (4 Taxa)",
       "subject": "Genetics",
       "topic": "Gene Trees",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic11/#gene_tree_choice_plus-MC-with_hint-TABLE_mode-LEVEL_2-button-container"
     },
     {
@@ -3797,7 +3797,7 @@
       "name": "Phylogenetic Trees from Distance Matrices (5 Taxa)",
       "subject": "Genetics",
       "topic": "Gene Trees",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic11/#gene_tree_choice_plus-MC-with_hint-TABLE_mode-LEVEL_3-button-container"
     },
     {
@@ -3808,7 +3808,7 @@
       "name": "Phylogenetic Trees from Distance Matrices (6 Taxa)",
       "subject": "Genetics",
       "topic": "Gene Trees",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic11/#gene_tree_choice_plus-MC-with_hint-TABLE_mode-LEVEL_4-button-container"
     },
     {
@@ -3819,7 +3819,7 @@
       "name": "Phylogenetic Trees from Distance Matrices (7 Taxa)",
       "subject": "Genetics",
       "topic": "Gene Trees",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "genetics/topic11/#gene_tree_choice_plus-MC-with_hint-TABLE_mode-LEVEL_5-button-container"
     },
     {
@@ -3830,7 +3830,7 @@
       "name": "Phylogenetic Trees with Different Evolutionary Relationships (Easy, 6 Taxa, With Hint)",
       "subject": "Genetics",
       "topic": "Gene Trees",
-      "updated": "2026-10-12",
+      "updated": "2026-12-15",
       "url": "genetics/topic11/#gene_tree_matches_plus-MC-with_hint-DIFFERENT_mode-EASY_level-button-container"
     },
     {
@@ -3841,7 +3841,7 @@
       "name": "Phylogenetic Trees with Different Evolutionary Relationships (Medium, 7 Taxa, With Hint)",
       "subject": "Genetics",
       "topic": "Gene Trees",
-      "updated": "2026-10-12",
+      "updated": "2026-12-15",
       "url": "genetics/topic11/#gene_tree_matches_plus-MC-with_hint-DIFFERENT_mode-MEDIUM_level-button-container"
     },
     {
@@ -3852,7 +3852,7 @@
       "name": "Phylogenetic Trees with Equivalent Evolutionary Relationships (Easy, 5 Taxa, With Hint)",
       "subject": "Genetics",
       "topic": "Gene Trees",
-      "updated": "2026-10-12",
+      "updated": "2026-12-15",
       "url": "genetics/topic11/#gene_tree_matches_plus-MC-with_hint-SAME_mode-EASY_level-button-container"
     },
     {
@@ -3863,7 +3863,7 @@
       "name": "Phylogenetic Trees with Equivalent Evolutionary Relationships (Medium, 6 Taxa, With Hint)",
       "subject": "Genetics",
       "topic": "Gene Trees",
-      "updated": "2026-10-12",
+      "updated": "2026-12-15",
       "url": "genetics/topic11/#gene_tree_matches_plus-MC-with_hint-SAME_mode-MEDIUM_level-button-container"
     },
     {
@@ -6407,11 +6407,207 @@
   },
   "updated": [
     {
+      "date": "2026-12-15",
+      "name": "Zygote Chromosome Counts after Gamete Fusion",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#cyto_gamete_fusion_zygote_count-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Restriction Fragment Sizes from Linear DNA Maps (16 kb, 4 Sites, Isolated Fragment)",
+      "subject": "Genetics",
+      "topic": "DNA Structure",
+      "url": "genetics/topic02/#linear_digest-len_16-sites_4-fragment-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Restriction Fragment Sizes from Circular DNA Maps (16 kb, 3 Sites)",
+      "subject": "Genetics",
+      "topic": "DNA Structure",
+      "url": "genetics/topic02/#circular_digest-length_16-sites_3_selected-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Regions, Bands, and Subdivisions from Cytoband Labels",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#cyto_band_label_parts-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Proximal and Distal Chromosome Bands",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#cyto_band_proximity-5_choices-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Phylogenetic Trees with Equivalent Evolutionary Relationships (Medium, 6 Taxa, With Hint)",
+      "subject": "Genetics",
+      "topic": "Gene Trees",
+      "url": "genetics/topic11/#gene_tree_matches_plus-MC-with_hint-SAME_mode-MEDIUM_level-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Phylogenetic Trees from Distance Matrices (7 Taxa)",
+      "subject": "Genetics",
+      "topic": "Gene Trees",
+      "url": "genetics/topic11/#gene_tree_choice_plus-MC-with_hint-TABLE_mode-LEVEL_5-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Null Hypotheses for Mendelian Offspring Ratios",
+      "subject": "Genetics",
+      "topic": "Chi Square Analysis",
+      "url": "genetics/topic07/#chi2-select_hypothesis-null-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Meiotic Nondisjunction from Gamete Chromosome Counts",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#cyto_nondisjunction_from_gamete_counts-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Inheritance Patterns from Pedigrees (Easy)",
+      "subject": "Genetics",
+      "topic": "Chromosomal Inheritance",
+      "url": "genetics/topic06/#write_pedigree_pattern_matching-easy-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Hardy-Weinberg Chi-Square Test Conclusions",
+      "subject": "Genetics",
+      "topic": "Population Genetics",
+      "url": "genetics/topic10/#chi2-test_hardy_weinberg-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Gene-to-Centromere Distance from Ordered Tetrads",
+      "subject": "Genetics",
+      "topic": "Gene Mapping",
+      "url": "genetics/topic08/#tetrad_ordered-centromere_distance-MC-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Expected Face Counts for a Fair Die",
+      "subject": "Genetics",
+      "topic": "Chi Square Analysis",
+      "url": "genetics/topic07/#chi2-analyze_dice-expected-count-MC-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Dihybrid Chi-Square Table Selection and Conclusions",
+      "subject": "Genetics",
+      "topic": "Chi Square Analysis",
+      "url": "genetics/topic07/#chi2-choose_table-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Cytogenetic Notation from Disorder Descriptions",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#cyto_disorder_karyotypes-5_choices-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Complementary DNA Sequences (Directionless)",
+      "subject": "Genetics",
+      "topic": "DNA Structure",
+      "url": "genetics/topic02/#complementary_sequences-mc-directionless-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Combined Autosomal Dominant and X-Linked Recessive Inheritance (Varied Outcomes)",
+      "subject": "Genetics",
+      "topic": "Chromosomal Inheritance",
+      "url": "genetics/topic06/#dominant_and_X-linked_recessive_variations-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Chromosome Rearrangements from Cytogenetic Notation",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#cyto_rearrangement_karyotypes-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Chromosomal Translocation Outcomes (Text)",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#letter_translocation_color-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Chromosomal Translocation Outcomes (Chromosome Diagrams)",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#letter_translocation_visual-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Chi-Square Terms from Definitions",
+      "subject": "Genetics",
+      "topic": "Chi Square Analysis",
+      "url": "genetics/topic07/#MATCH-chi-square_terms-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Chi-Square Statistic from Dihybrid Offspring Counts (Support Null)",
+      "subject": "Genetics",
+      "topic": "Chi Square Analysis",
+      "url": "genetics/topic07/#chi2-calculate_statistic-SUPPORT-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Aneuploidy from Cytogenetic Notation",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#cyto_aneuploidy_karyotype-5_choices-button-container"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Aneuploidy and Polyploidy from Chromosome Counts",
+      "subject": "Genetics",
+      "topic": "Chromosomal Disorders",
+      "url": "genetics/topic09/#cyto_aneuploidy_vs_polyploidy-button-container"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "Test-Cross Ratios from Epistatic F2 Ratios (6 Choices)",
+      "subject": "Genetics",
+      "topic": "Gene Interactions",
+      "url": "genetics/topic05/#epistasis_test_cross-forward_direction-6_choices-button-container"
+    },
+    {
       "date": "2026-12-10",
       "name": "Monoploid and Haploid Numbers from Chromosome Counts",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
       "url": "genetics/topic09/#polyploid-monoploid_v_haploid-button-container"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "Lethal Allele Cross Ratios and Survival Fractions",
+      "subject": "Genetics",
+      "topic": "Gene Interactions",
+      "url": "genetics/topic05/#lethal_allele_survival-button-container"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "Hardy-Weinberg Variables from Population Data",
+      "subject": "Genetics",
+      "topic": "Population Genetics",
+      "url": "genetics/topic10/#hardy_weinberg_mc_type-button-container"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "Gene Interaction Types from Dihybrid Cross Ratios (4 Choices)",
+      "subject": "Genetics",
+      "topic": "Gene Interactions",
+      "url": "genetics/topic05/#dihybrid_cross_epistatic_gene_interactions-4_choices-button-container"
     },
     {
       "date": "2026-12-10",
@@ -6429,31 +6625,52 @@
     },
     {
       "date": "2026-12-10",
+      "name": "English Palindrome Identification",
+      "subject": "Genetics",
+      "topic": "DNA Structure",
+      "url": "genetics/topic02/#TFMS-english_palindromes-button-container"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "Dihybrid Cross Ratios from Epistatic Metabolic Pathways (4 Choices)",
+      "subject": "Genetics",
+      "topic": "Gene Interactions",
+      "url": "genetics/topic05/#dihybrid_cross_epistatic_gene_metabolics-4_choices-button-container"
+    },
+    {
+      "date": "2026-12-10",
       "name": "Chromosome Alterations from Diagrams",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
       "url": "genetics/topic09/#chromosome_alterations_visual-matching-button-container"
     },
     {
-      "date": "2026-12-10",
-      "name": "Chromosomal Translocation Outcomes (Chromosome Diagrams)",
+      "date": "2026-12-09",
+      "name": "Two-Gene Phenotype Probabilities with Incomplete Dominance and Codominance",
       "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#letter_translocation_visual-button-container"
+      "topic": "Gene Interactions",
+      "url": "genetics/topic05/#two_gene_dominance_probability-button-container"
     },
     {
       "date": "2026-12-09",
-      "name": "Regions, Bands, and Subdivisions from Cytoband Labels",
+      "name": "RNA and DNA Differences (Helix Forms and Charge Included)",
       "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#cyto_band_label_parts-button-container"
+      "topic": "DNA Structure",
+      "url": "genetics/topic02/#TFMS-rna_v_dna-button-container"
     },
     {
       "date": "2026-12-09",
-      "name": "Proximal and Distal Chromosome Bands",
+      "name": "Punnett Squares from Monohybrid Cross Descriptions",
       "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#cyto_band_proximity-5_choices-button-container"
+      "topic": "Mendelian Genetics",
+      "url": "genetics/topic04/#punnett_choice-button-container"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "Null Hypothesis Rejection Criteria",
+      "subject": "Genetics",
+      "topic": "Chi Square Analysis",
+      "url": "genetics/topic07/#TFMS-chi-square-button-container"
     },
     {
       "date": "2026-12-09",
@@ -6471,24 +6688,24 @@
     },
     {
       "date": "2026-12-09",
-      "name": "Cytogenetic Notation from Disorder Descriptions",
+      "name": "DNA Base Composition Using Chargaff's Rules (5 Choices)",
       "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#cyto_disorder_karyotypes-5_choices-button-container"
+      "topic": "DNA Structure",
+      "url": "genetics/topic02/#chargaff_dna_percent-5_choices-button-container"
     },
     {
       "date": "2026-12-09",
-      "name": "Chromosome Rearrangements from Cytogenetic Notation",
+      "name": "Blood Type Agglutination Test Results (ABO and Rh)",
       "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#cyto_rearrangement_karyotypes-button-container"
+      "topic": "DNA Profiling",
+      "url": "genetics/topic03/#blood_type_agglutination_test-button-container"
     },
     {
       "date": "2026-12-09",
-      "name": "Aneuploidy from Cytogenetic Notation",
+      "name": "Binomial Coefficients from Pascal's Triangle for Offspring Sex Counts",
       "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#cyto_aneuploidy_karyotype-5_choices-button-container"
+      "topic": "Chi Square Analysis",
+      "url": "genetics/topic07/#pascal_triangle-MC-button-container"
     },
     {
       "date": "2026-12-07",
@@ -6517,13 +6734,6 @@
       "subject": "Biochemistry",
       "topic": "Amino Acids",
       "url": "biochemistry/topic03/#polypeptide_mc_sequence-3_amino_acids-button-container"
-    },
-    {
-      "date": "2026-12-06",
-      "name": "Restriction Fragment Sizes from Linear DNA Maps (16 kb, 4 Sites, Isolated Fragment)",
-      "subject": "Genetics",
-      "topic": "DNA Structure",
-      "url": "genetics/topic02/#linear_digest-len_16-sites_4-fragment-button-container"
     },
     {
       "date": "2026-12-06",
@@ -6569,13 +6779,6 @@
     },
     {
       "date": "2026-12-06",
-      "name": "Punnett Squares from Monohybrid Cross Descriptions",
-      "subject": "Genetics",
-      "topic": "Mendelian Genetics",
-      "url": "genetics/topic04/#punnett_choice-button-container"
-    },
-    {
-      "date": "2026-12-06",
       "name": "Protein Net Charge at a Given pH",
       "subject": "Biochemistry",
       "topic": "Protein Purification",
@@ -6601,13 +6804,6 @@
       "subject": "Laboratory",
       "topic": "Measurement Basics",
       "url": "laboratory/topic01/#pipet_size_mc-button-container"
-    },
-    {
-      "date": "2026-12-06",
-      "name": "Phylogenetic Trees from Distance Matrices (7 Taxa)",
-      "subject": "Genetics",
-      "topic": "Gene Trees",
-      "url": "genetics/topic11/#gene_tree_choice_plus-MC-with_hint-TABLE_mode-LEVEL_5-button-container"
     },
     {
       "date": "2026-12-06",
@@ -6653,13 +6849,6 @@
     },
     {
       "date": "2026-12-06",
-      "name": "Null Hypotheses for Mendelian Offspring Ratios",
-      "subject": "Genetics",
-      "topic": "Chi Square Analysis",
-      "url": "genetics/topic07/#chi2-select_hypothesis-null-button-container"
-    },
-    {
-      "date": "2026-12-06",
       "name": "Metabolic Pathway Precursor Order from Mutant Growth Data (4 Metabolites)",
       "subject": "Molecular Biology",
       "topic": "Historical Experiments",
@@ -6674,31 +6863,10 @@
     },
     {
       "date": "2026-12-06",
-      "name": "Hardy-Weinberg Variables from Population Data",
-      "subject": "Genetics",
-      "topic": "Population Genetics",
-      "url": "genetics/topic10/#hardy_weinberg_mc_type-button-container"
-    },
-    {
-      "date": "2026-12-06",
-      "name": "Hardy-Weinberg Chi-Square Test Conclusions",
-      "subject": "Genetics",
-      "topic": "Population Genetics",
-      "url": "genetics/topic10/#chi2-test_hardy_weinberg-button-container"
-    },
-    {
-      "date": "2026-12-06",
       "name": "Genes Expressed by Activator Proteins",
       "subject": "Molecular Biology",
       "topic": "RNA Transcription",
       "url": "molecular_biology/topic07/#enhancer_gene_expression-button-container"
-    },
-    {
-      "date": "2026-12-06",
-      "name": "Gene-to-Centromere Distance from Ordered Tetrads",
-      "subject": "Genetics",
-      "topic": "Gene Mapping",
-      "url": "genetics/topic08/#tetrad_ordered-centromere_distance-MC-button-container"
     },
     {
       "date": "2026-12-06",
@@ -6716,27 +6884,6 @@
     },
     {
       "date": "2026-12-06",
-      "name": "Dihybrid Cross Ratios from Epistatic Metabolic Pathways (4 Choices)",
-      "subject": "Genetics",
-      "topic": "Gene Interactions",
-      "url": "genetics/topic05/#dihybrid_cross_epistatic_gene_metabolics-4_choices-button-container"
-    },
-    {
-      "date": "2026-12-06",
-      "name": "Dihybrid Chi-Square Table Selection and Conclusions",
-      "subject": "Genetics",
-      "topic": "Chi Square Analysis",
-      "url": "genetics/topic07/#chi2-choose_table-button-container"
-    },
-    {
-      "date": "2026-12-06",
-      "name": "DNA Base Composition Using Chargaff's Rules (5 Choices)",
-      "subject": "Biochemistry",
-      "topic": "Nucleic Acids",
-      "url": "biochemistry/topic11/#chargaff_dna_percent-5_choices-button-container"
-    },
-    {
-      "date": "2026-12-06",
       "name": "D/L Monosaccharide Configurations from Haworth Projections",
       "subject": "Biochemistry",
       "topic": "Carbohydrates",
@@ -6744,31 +6891,10 @@
     },
     {
       "date": "2026-12-06",
-      "name": "Complementary DNA Sequences (Directionless)",
-      "subject": "Biochemistry",
-      "topic": "Nucleic Acids",
-      "url": "biochemistry/topic11/#complementary_sequences-mc-directionless-button-container"
-    },
-    {
-      "date": "2026-12-06",
       "name": "Combined Autosomal Dominant and X-Linked Recessive Inheritance (Both Disorders)",
       "subject": "Genetics",
       "topic": "Chromosomal Inheritance",
       "url": "genetics/topic06/#dominant_and_X-linked_recessive-button-container"
-    },
-    {
-      "date": "2026-12-06",
-      "name": "Chromosomal Translocation Outcomes (Text)",
-      "subject": "Genetics",
-      "topic": "Chromosomal Disorders",
-      "url": "genetics/topic09/#letter_translocation_color-button-container"
-    },
-    {
-      "date": "2026-12-06",
-      "name": "Chi-Square Statistic from Dihybrid Offspring Counts (Support Null)",
-      "subject": "Genetics",
-      "topic": "Chi Square Analysis",
-      "url": "genetics/topic07/#chi2-calculate_statistic-SUPPORT-button-container"
     },
     {
       "date": "2026-12-06",
@@ -6940,13 +7066,6 @@
     },
     {
       "date": "2026-11-09",
-      "name": "RNA and DNA Differences (Helix Forms and Charge Included)",
-      "subject": "Biochemistry",
-      "topic": "Nucleic Acids",
-      "url": "biochemistry/topic11/#TFMS-rna_v_dna-button-container"
-    },
-    {
-      "date": "2026-11-09",
       "name": "Proteomics and Metabolomics Techniques from Descriptions",
       "subject": "Biotechnology",
       "topic": "Protein Biotechnology",
@@ -6986,13 +7105,6 @@
       "subject": "Biotechnology",
       "topic": "Environmental and Synthetic Biology",
       "url": "biotechnology/topic04/#MATCH-plant_transgenes-button-container"
-    },
-    {
-      "date": "2026-11-09",
-      "name": "Null Hypothesis Rejection Criteria",
-      "subject": "Genetics",
-      "topic": "Chi Square Analysis",
-      "url": "genetics/topic07/#TFMS-chi-square-button-container"
     },
     {
       "date": "2026-11-09",
@@ -7262,13 +7374,6 @@
     },
     {
       "date": "2026-11-09",
-      "name": "Chi-Square Terms from Definitions",
-      "subject": "Genetics",
-      "topic": "Chi Square Analysis",
-      "url": "genetics/topic07/#MATCH-chi-square_terms-button-container"
-    },
-    {
-      "date": "2026-11-09",
       "name": "Chemical Reactions",
       "subject": "Biochemistry",
       "topic": "Thermodynamics",
@@ -7388,20 +7493,6 @@
     },
     {
       "date": "2026-10-25",
-      "name": "Expected Face Counts for a Fair Die",
-      "subject": "Genetics",
-      "topic": "Chi Square Analysis",
-      "url": "genetics/topic07/#chi2-analyze_dice-expected-count-MC-button-container"
-    },
-    {
-      "date": "2026-10-25",
-      "name": "Binomial Coefficients from Pascal's Triangle for Offspring Sex Counts",
-      "subject": "Genetics",
-      "topic": "Chi Square Analysis",
-      "url": "genetics/topic07/#pascal_triangle-MC-button-container"
-    },
-    {
-      "date": "2026-10-25",
       "name": "2026 Nobel Prize Topics",
       "subject": "Biotechnology",
       "topic": "Environmental and Synthetic Biology",
@@ -7437,13 +7528,6 @@
     },
     {
       "date": "2026-10-13",
-      "name": "Test-Cross Ratios from Epistatic F2 Ratios (6 Choices)",
-      "subject": "Genetics",
-      "topic": "Gene Interactions",
-      "url": "genetics/topic05/#epistasis_test_cross-forward_direction-6_choices-button-container"
-    },
-    {
-      "date": "2026-10-13",
       "name": "Possible Mother ABO Blood Types from Father and Child Types",
       "subject": "Genetics",
       "topic": "Gene Interactions",
@@ -7472,31 +7556,10 @@
     },
     {
       "date": "2026-10-13",
-      "name": "Gene Interaction Types from Dihybrid Cross Ratios (4 Choices)",
-      "subject": "Genetics",
-      "topic": "Gene Interactions",
-      "url": "genetics/topic05/#dihybrid_cross_epistatic_gene_interactions-4_choices-button-container"
-    },
-    {
-      "date": "2026-10-13",
       "name": "Degrees of Dominance from Monohybrid Cross Results",
       "subject": "Genetics",
       "topic": "Gene Interactions",
       "url": "genetics/topic05/#monohybrid_degrees_of_dominance-button-container"
-    },
-    {
-      "date": "2026-10-12",
-      "name": "Restriction Fragment Sizes from Circular DNA Maps (16 kb, 3 Sites)",
-      "subject": "Genetics",
-      "topic": "DNA Structure",
-      "url": "genetics/topic02/#circular_digest-length_16-sites_3_selected-button-container"
-    },
-    {
-      "date": "2026-10-12",
-      "name": "Phylogenetic Trees with Equivalent Evolutionary Relationships (Medium, 6 Taxa, With Hint)",
-      "subject": "Genetics",
-      "topic": "Gene Trees",
-      "url": "genetics/topic11/#gene_tree_matches_plus-MC-with_hint-SAME_mode-MEDIUM_level-button-container"
     },
     {
       "date": "2026-10-12",
@@ -7518,20 +7581,6 @@
       "subject": "Genetics",
       "topic": "Chromosomal Inheritance",
       "url": "genetics/topic06/#x_linked_tortoiseshell-button-container"
-    },
-    {
-      "date": "2026-10-11",
-      "name": "Combined Autosomal Dominant and X-Linked Recessive Inheritance (Varied Outcomes)",
-      "subject": "Genetics",
-      "topic": "Chromosomal Inheritance",
-      "url": "genetics/topic06/#dominant_and_X-linked_recessive_variations-button-container"
-    },
-    {
-      "date": "2026-10-06",
-      "name": "Two-Gene Phenotype Probabilities with Incomplete Dominance and Codominance",
-      "subject": "Genetics",
-      "topic": "Gene Interactions",
-      "url": "genetics/topic05/#two_gene_dominance_probability-button-container"
     },
     {
       "date": "2026-10-06",
@@ -7574,13 +7623,6 @@
       "subject": "Genetics",
       "topic": "Mendelian Genetics",
       "url": "genetics/topic04/#monohybrid_litter_inference-button-container"
-    },
-    {
-      "date": "2026-10-01",
-      "name": "Lethal Allele Cross Ratios and Survival Fractions",
-      "subject": "Genetics",
-      "topic": "Gene Interactions",
-      "url": "genetics/topic05/#lethal_allele_survival-button-container"
     },
     {
       "date": "2026-09-30",
@@ -7672,13 +7714,6 @@
       "subject": "Molecular Biology",
       "topic": "Cloning and Sequencing",
       "url": "molecular_biology/topic05/#TFMS-pcr_components-button-container"
-    },
-    {
-      "date": "2026-08-19",
-      "name": "English Palindrome Identification",
-      "subject": "Genetics",
-      "topic": "DNA Structure",
-      "url": "genetics/topic02/#TFMS-english_palindromes-button-container"
     },
     {
       "date": "2026-07-12",
@@ -8057,13 +8092,6 @@
       "subject": "Biochemistry",
       "topic": "Enzyme Kinetics",
       "url": "biochemistry/topic07/#optimal_enzyme-type_2-button-container"
-    },
-    {
-      "date": "2026-01-10",
-      "name": "Blood Type Agglutination Test Results (ABO and Rh)",
-      "subject": "Genetics",
-      "topic": "DNA Profiling",
-      "url": "genetics/topic03/#blood_type_agglutination_test-button-container"
     },
     {
       "date": "2026-01-04",
