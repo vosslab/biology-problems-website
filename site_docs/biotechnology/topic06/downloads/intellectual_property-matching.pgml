@@ -1,11 +1,11 @@
 ## DESCRIPTION
-## Match each of the following terms for intellectual property or licensing with their corresponding descriptions.
+## Match each of the following terms for intellectual property or licensing with their corresponding descriptions of rights or rules.
 ## ENDDESCRIPTION
-## KEYWORDS('intellectual property and licensing','terms for intellectual property or licensing','descriptions')
+## KEYWORDS('intellectual property and licensing','terms for intellectual property or licensing','descriptions of rights or rules')
 ## DBsubject('Biotechnology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-12-06')
+## Date('2026-12-16')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -146,7 +146,7 @@ HEADER_TEXT(<<END_STYLE);
 </style>
 END_STYLE
 
-$question_text = 'Match each term with the right or rule it describes.';
+$question_text = 'Match each of the following terms for intellectual property or licensing with their corresponding descriptions of rights or rules.';
 $note_text = 'Note: Each choice will be used exactly once.';
 
 BEGIN_PGML

@@ -1,11 +1,11 @@
 ## DESCRIPTION
-## Match each of the following cancer treatments with their corresponding descriptions.
+## Match each of the following cancer treatments with their corresponding descriptions of treatment mechanisms.
 ## ENDDESCRIPTION
-## KEYWORDS('cancer treatments','cancer treatments','descriptions')
+## KEYWORDS('cancer treatments','cancer treatments','descriptions of treatment mechanisms')
 ## DBsubject('Biotechnology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-12-06')
+## Date('2026-12-16')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -157,7 +157,7 @@ HEADER_TEXT(<<END_STYLE);
 </style>
 END_STYLE
 
-$question_text = 'Match each cancer treatment with how it works.';
+$question_text = 'Match each of the following cancer treatments with their corresponding descriptions of treatment mechanisms.';
 $note_text = 'Note: Each choice will be used exactly once.';
 
 BEGIN_PGML

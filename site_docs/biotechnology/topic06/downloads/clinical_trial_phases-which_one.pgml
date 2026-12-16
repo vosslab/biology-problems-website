@@ -1,11 +1,11 @@
 ## DESCRIPTION
-## Select the clinical-trial phase that corresponds to the given description.
+## Select the clinical-trial phase that corresponds to the given description of a trial purpose.
 ## ENDDESCRIPTION
-## KEYWORDS('clinical trial phases','clinical-trial phases','descriptions','which one','multiple choice')
+## KEYWORDS('clinical trial phases','clinical-trial phases','descriptions of trial purposes','which one','multiple choice')
 ## DBsubject('Biotechnology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-12-06')
+## Date('2026-12-16')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -31,7 +31,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>uses a very small dose to see how the body handles the drug before regular dose studies</strong>',
     'plural_choice' => 'clinical-trial phases',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a trial purpose',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">Phase 0</span>',
       '<span style="color: #3b7600; font-weight:700;">Phase 1</span>',
@@ -44,7 +44,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>is an optional early study that does NOT aim to treat the people taking part</strong>',
     'plural_choice' => 'clinical-trial phases',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a trial purpose',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">Phase 0</span>',
       '<span style="color: #3b7600; font-weight:700;">Phase 1</span>',
@@ -57,7 +57,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>may use a dose too small to treat disease in an early test of how the drug moves through the body</strong>',
     'plural_choice' => 'clinical-trial phases',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a trial purpose',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">Phase 0</span>',
       '<span style="color: #3b7600; font-weight:700;">Phase 1</span>',
@@ -70,7 +70,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>checks early side effects and finds a range of doses people can tolerate</strong>',
     'plural_choice' => 'clinical-trial phases',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a trial purpose',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">Phase 0</span>',
       '<span style="color: #3b7600; font-weight:700;">Phase 1</span>',
@@ -83,7 +83,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>is an early safety study that can include healthy volunteers or patients, depending on the drug</strong>',
     'plural_choice' => 'clinical-trial phases',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a trial purpose',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">Phase 0</span>',
       '<span style="color: #3b7600; font-weight:700;">Phase 1</span>',
@@ -96,7 +96,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>asks how much of the drug people can take before side effects become a problem</strong>',
     'plural_choice' => 'clinical-trial phases',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a trial purpose',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">Phase 0</span>',
       '<span style="color: #3b7600; font-weight:700;">Phase 1</span>',
@@ -109,7 +109,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>looks for early signs that a drug works in people with the condition</strong>',
     'plural_choice' => 'clinical-trial phases',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a trial purpose',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">Phase 0</span>',
       '<span style="color: #3b7600; font-weight:700;">Phase 1</span>',
@@ -122,7 +122,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>tests how well the drug seems to work and helps pick a dose for a larger study</strong>',
     'plural_choice' => 'clinical-trial phases',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a trial purpose',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">Phase 0</span>',
       '<span style="color: #3b7600; font-weight:700;">Phase 1</span>',
@@ -135,7 +135,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>looks for a useful dose and an early sign of benefit before a larger trial</strong>',
     'plural_choice' => 'clinical-trial phases',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a trial purpose',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">Phase 0</span>',
       '<span style="color: #3b7600; font-weight:700;">Phase 1</span>',
@@ -148,7 +148,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>uses larger trials to confirm benefits and collect more safety data before approval</strong>',
     'plural_choice' => 'clinical-trial phases',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a trial purpose',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">Phase 0</span>',
       '<span style="color: #3b7600; font-weight:700;">Phase 1</span>',
@@ -161,7 +161,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>tests whether an early sign of benefit holds up in a larger group before approval</strong>',
     'plural_choice' => 'clinical-trial phases',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a trial purpose',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">Phase 0</span>',
       '<span style="color: #3b7600; font-weight:700;">Phase 1</span>',
@@ -174,7 +174,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can compare the drug with standard care in a large study to confirm how well it works</strong>',
     'plural_choice' => 'clinical-trial phases',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a trial purpose',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">Phase 0</span>',
       '<span style="color: #3b7600; font-weight:700;">Phase 1</span>',
@@ -187,7 +187,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>studies a medicine after it has been approved</strong>',
     'plural_choice' => 'clinical-trial phases',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a trial purpose',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">Phase 0</span>',
       '<span style="color: #3b7600; font-weight:700;">Phase 1</span>',
@@ -200,7 +200,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can look for side effects that only show up after many people start taking the approved drug</strong>',
     'plural_choice' => 'clinical-trial phases',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a trial purpose',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">Phase 0</span>',
       '<span style="color: #3b7600; font-weight:700;">Phase 1</span>',
@@ -213,7 +213,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>may follow people over time to learn about a drug already on the market</strong>',
     'plural_choice' => 'clinical-trial phases',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a trial purpose',
     'choices' => [
       '<span style="color: #b74300; font-weight:700;">Phase 0</span>',
       '<span style="color: #3b7600; font-weight:700;">Phase 1</span>',

@@ -1376,7 +1376,7 @@
     "source_updated": "2026-11-09"
   },
   "biotechnology/topic01/bbq-MATCH-biotech_vs_improved-questions.txt": {
-    "output_fingerprint": "49f9205f662c5294a6f108d40049ad92fc1240a3116262a5064722520e932589",
+    "output_fingerprint": "baf9cf29bd7b2b3c65b55e1bff5551f2db55b8a757cce545604ca358a2cfd7d9",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "99f47b2cd88721465a0ac7ad3fd8e8bd97acb95440f8d6a2272e73836037140c",
     "source_id": "fa717231f42a741bd91f4e7604e24a3003ac02aa:matching_sets/biotech_vs_improved.yml",
@@ -1384,39 +1384,39 @@
     "source_updated": "2026-11-09"
   },
   "biotechnology/topic01/bbq-MATCH-biotechnology_periods_and_milestones-questions.txt": {
-    "output_fingerprint": "2ff300978d917dd181fef2fb49891efbe98bba106704a362a1b4309a0f36e135",
-    "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
-    "source_fingerprint": "45b954d22ae71af088d75f0387e455faecfea9fdf8f1b1a925fd81c23f97887f",
+    "output_fingerprint": "557b7fde70c1842e270d45bb2945f8915c5dd5ff0a758f28f5fb3565c3cd6a8f",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "289713ec439ccacd99e3e6b9452ae42b8002115bcbe662acb1369b09b2386690",
     "source_id": "96a2e7b85d74b90465c128941b67d1b6a6966c59:problems/matching_sets/biotechnology/biotechnology_periods_and_milestones.yml",
     "source_path": "problems/matching_sets/biotechnology/biotechnology_periods_and_milestones.yml",
-    "source_updated": "2026-11-09"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic01/bbq-MATCH-model_organism_generation_times-questions.txt": {
-    "output_fingerprint": "49427697ff79f1c85a789b465c4dcba65909fee86a3887bf3c8958d49c37934b",
-    "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
-    "source_fingerprint": "d607239742e0a2ee0c309da5b94ebfd6dfe0e0d6158b9cc501617f219289de74",
+    "output_fingerprint": "9b673a3d7f4a36bd7dd6012285f3268874a5afd0868649d32213ba5a9613f671",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "a74a6fc935e66747875bf337090af0a55aa107f08dbb42f1b5dccd61a3a21287",
     "source_id": "96a2e7b85d74b90465c128941b67d1b6a6966c59:problems/matching_sets/biotechnology/model_organism_generation_times.yml",
     "source_path": "problems/matching_sets/biotechnology/model_organism_generation_times.yml",
-    "source_updated": "2026-11-09"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic01/bbq-MATCH-model_organism_principles-questions.txt": {
-    "output_fingerprint": "1c01e50a1be23e3b61e9acf928db7cc64522304f2b834b08c563c47f83401839",
-    "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
-    "source_fingerprint": "9922f7379e51dc825f35474a4295b00c9400483dbf9613d8a3a3a6850811cb3d",
+    "output_fingerprint": "f1a95e50371cac62e5a878d20a0c7d3e41135cf0244af7a6a3aaf0302aa42c68",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "07555d26a38871fd71dd0cd0ddfb4614c45924321b242076b5a90f31f895baee",
     "source_id": "96a2e7b85d74b90465c128941b67d1b6a6966c59:problems/matching_sets/biotechnology/model_organism_principles.yml",
     "source_path": "problems/matching_sets/biotechnology/model_organism_principles.yml",
-    "source_updated": "2026-11-09"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic01/bbq-MATCH-model_organisms-genus_species-questions.txt": {
-    "output_fingerprint": "ddb495e3c3b79252f99e2447839f8798588ab77fe960b51d86916d94656ca266",
-    "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
-    "source_fingerprint": "0280e34d5b698898f52ebbadcb6cb02b133264255a5d20ee6bc7488a5343442c",
+    "output_fingerprint": "8d208ebd9f96daff6ecaab4f586baef6bd6e3e7653d28902fd829e3f371fb48b",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "7fdba4a074dbdb842c9ae63becee80e2e4ab5ecd3cfb775e0bbb64a2c066fdb2",
     "source_id": "96a2e7b85d74b90465c128941b67d1b6a6966c59:problems/matching_sets/biotechnology/model_organisms-genus_species.yml",
     "source_path": "problems/matching_sets/biotechnology/model_organisms-genus_species.yml",
-    "source_updated": "2026-11-09"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic01/bbq-ORDER-model_organism_complexity-7_items-questions.txt": {
-    "output_fingerprint": "3e67fcfae21cfc903c3eaae23ed738e9f6987674f39a2608be15bcd71d86a681",
+    "output_fingerprint": "16dea8912db070e80b31cd35e8630043f36d58e2009f5d27343d02a6b8018ff1",
     "source_commit": "119c995c6e08f0e190799c13236edb36a39a91a3",
     "source_fingerprint": "e80cb1467ae08355a06c065cc0f1036d80f70115c363385f10b0596f09850acc",
     "source_id": "119c995c6e08f0e190799c13236edb36a39a91a3:problems/ordering/biotechnology/model_organism_complexity.yml",
@@ -1424,7 +1424,7 @@
     "source_updated": "2026-10-26"
   },
   "biotechnology/topic01/bbq-SEQUENCEMC-model_organism_complexity-7_items-questions.txt": {
-    "output_fingerprint": "d3d8a54844323850c3f6a8f9a2be76a846a2ac3e33dd83e1426a05871f80f5cd",
+    "output_fingerprint": "de3e9acecf36c7f0cdcd0dff20c83c093bce19267e1928f2a88f77893b7e357b",
     "source_commit": "119c995c6e08f0e190799c13236edb36a39a91a3",
     "source_fingerprint": "e80cb1467ae08355a06c065cc0f1036d80f70115c363385f10b0596f09850acc",
     "source_id": "119c995c6e08f0e190799c13236edb36a39a91a3:problems/ordering/biotechnology/model_organism_complexity.yml",
@@ -1432,7 +1432,7 @@
     "source_updated": "2026-10-26"
   },
   "biotechnology/topic01/bbq-TFMS-fermentation-questions.txt": {
-    "output_fingerprint": "1f86e2021d213f2fd15fed83fa4bc49b22b16307e2e41afa7836885993a4acfa",
+    "output_fingerprint": "1965840ef535f55a9552b196c5dec009386f640b43c03e3c4f9558915d352097",
     "source_commit": "cd7ae3b6237a9aa940d0a575bc2f49dd1751e2e4",
     "source_fingerprint": "e1630d409f0f7ad28f6ee572d8858b1864294f4bd1e0fea0fbcee8d9c18d9367",
     "source_id": "cd7ae3b6237a9aa940d0a575bc2f49dd1751e2e4:problems/multiple_choice_statements/biotechnology/fermentation.yml",
@@ -1440,7 +1440,7 @@
     "source_updated": "2026-09-25"
   },
   "biotechnology/topic01/bbq-TFMS-mRNA_processing-questions.txt": {
-    "output_fingerprint": "0a4988c1bf2d7cb8b69b02144378bce25180e59b1320aeb611b975b9cbd8792f",
+    "output_fingerprint": "5dea2c61f604901479e977f80363661351e9b07933e66ce21811af11d295b1d3",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "1052ca59a0a8d21440d10b620b9ab316a0e704f65985d5aae2fac77b827b0214",
     "source_id": "74f51813be1bfc18ecb8430cda7a51fd221dcc7e:multiple_choice_statements/mRNA_processing.yml",
@@ -1448,7 +1448,7 @@
     "source_updated": "2026-11-09"
   },
   "biotechnology/topic01/bbq-WOMC-biotech_vs_improved-questions.txt": {
-    "output_fingerprint": "8c280fc8e409f34c00ffe1fa5aa3d56db26ec1dbf5cc98235af2c97c7ae827d7",
+    "output_fingerprint": "daa9f84b5ac134ee854452c814437304f79902f9d4c5c5e6c4e6537bfdd7adb0",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "99f47b2cd88721465a0ac7ad3fd8e8bd97acb95440f8d6a2272e73836037140c",
     "source_id": "fa717231f42a741bd91f4e7604e24a3003ac02aa:matching_sets/biotech_vs_improved.yml",
@@ -1456,39 +1456,39 @@
     "source_updated": "2026-11-09"
   },
   "biotechnology/topic01/bbq-WOMC-biotechnology_periods_and_milestones-questions.txt": {
-    "output_fingerprint": "39754ecd5513ed19f4e620bf3a4996d7d8cbe01c759cebbe40d95d70a8faaed7",
-    "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
-    "source_fingerprint": "45b954d22ae71af088d75f0387e455faecfea9fdf8f1b1a925fd81c23f97887f",
+    "output_fingerprint": "2b02d0366f6264037f0fc153d5ce0e8182003d13a3a1b36651495a9f149f84f4",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "289713ec439ccacd99e3e6b9452ae42b8002115bcbe662acb1369b09b2386690",
     "source_id": "96a2e7b85d74b90465c128941b67d1b6a6966c59:problems/matching_sets/biotechnology/biotechnology_periods_and_milestones.yml",
     "source_path": "problems/matching_sets/biotechnology/biotechnology_periods_and_milestones.yml",
-    "source_updated": "2026-11-09"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic01/bbq-WOMC-model_organism_generation_times-questions.txt": {
-    "output_fingerprint": "de9764a358779009dafccf3bad27f178c7c52bd8d62da68b8e7f918e2106e0ba",
-    "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
-    "source_fingerprint": "d607239742e0a2ee0c309da5b94ebfd6dfe0e0d6158b9cc501617f219289de74",
+    "output_fingerprint": "3382cf5fcad9c30c9f8e463ba1f7a134ec388609b594a910f0309d290e79ebe2",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "a74a6fc935e66747875bf337090af0a55aa107f08dbb42f1b5dccd61a3a21287",
     "source_id": "96a2e7b85d74b90465c128941b67d1b6a6966c59:problems/matching_sets/biotechnology/model_organism_generation_times.yml",
     "source_path": "problems/matching_sets/biotechnology/model_organism_generation_times.yml",
-    "source_updated": "2026-11-09"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic01/bbq-WOMC-model_organism_principles-questions.txt": {
-    "output_fingerprint": "89388ba63a83f35cce145aaac70b29b720d80506a216170b120259e7f0878678",
-    "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
-    "source_fingerprint": "9922f7379e51dc825f35474a4295b00c9400483dbf9613d8a3a3a6850811cb3d",
+    "output_fingerprint": "7cea051741870180f11cf3ecd4e826b7ec7f5a9f0225000ad4e794f74aee3f6d",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "07555d26a38871fd71dd0cd0ddfb4614c45924321b242076b5a90f31f895baee",
     "source_id": "96a2e7b85d74b90465c128941b67d1b6a6966c59:problems/matching_sets/biotechnology/model_organism_principles.yml",
     "source_path": "problems/matching_sets/biotechnology/model_organism_principles.yml",
-    "source_updated": "2026-11-09"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic01/bbq-WOMC-model_organisms-genus_species-questions.txt": {
-    "output_fingerprint": "776283f3ac2eee07e30107226299adcf099db6caee7246f54f25b2e4d8dbe3ef",
-    "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
-    "source_fingerprint": "0280e34d5b698898f52ebbadcb6cb02b133264255a5d20ee6bc7488a5343442c",
+    "output_fingerprint": "9ecaedf339d79ba00d82d333081009f3c59816eb985d5e358d26dec4e45b1cf0",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "7fdba4a074dbdb842c9ae63becee80e2e4ab5ecd3cfb775e0bbb64a2c066fdb2",
     "source_id": "96a2e7b85d74b90465c128941b67d1b6a6966c59:problems/matching_sets/biotechnology/model_organisms-genus_species.yml",
     "source_path": "problems/matching_sets/biotechnology/model_organisms-genus_species.yml",
-    "source_updated": "2026-11-09"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic01/bbq-beadle_tatum-metabolic_pathway-4_metabolites-questions.txt": {
-    "output_fingerprint": "9c3e4dfd75cd747abf0e62d1450fb1fb19952c03e4d79e5cb310dc6c114f0642",
+    "output_fingerprint": "e94775f50253b58fcbf08e810bf6a600c3327395ebe8d14f3a7f0ad9ab03fd85",
     "source_commit": "7916e807ef90d741d849d520515f131f6a811aa5",
     "source_fingerprint": "ae8bddb0c0c9cbfcb8c074b0cdb03bc1ae17f080bfc47e5e8dfcc86d4b7db66c",
     "source_id": "e66a6538b317fd9a0b74785fa9319f090b9f3363:molecular_biology-problems/metabolic_pathway.py",
@@ -1504,7 +1504,7 @@
     "source_updated": "2026-09-25"
   },
   "biotechnology/topic01/bbq-mutant_screen-mc-4_metabolites-questions.txt": {
-    "output_fingerprint": "769c3769b76fea2479e46487231c8d3f6e854f50e613deb15ea67e6cc55c2107",
+    "output_fingerprint": "ccce43a83fa67c908f7bfe02ce0b946bc24af798c1cba780e105893d852e9798",
     "source_commit": "b3107fada391e20de5d407f24d0994bfd39b3476",
     "source_fingerprint": "9a33f3a5b3fdd1a8c98f85607e01ba0bf35cc2ded579f80f9cc41b85ad2926bc",
     "source_id": "e3bc01df2f37207e7f62eeba18de594123f49be2:mutant_screen.py",
@@ -1512,7 +1512,7 @@
     "source_updated": "2026-12-06"
   },
   "biotechnology/topic01/bbq-rna_transcribe-MC-prime-len_6-questions.txt": {
-    "output_fingerprint": "4a7022a90f6644e3d92dce34f89fe880d7d978b6caf8514b7fb9e0cd64417c62",
+    "output_fingerprint": "bcd4ce6f13e79a5aed013b0d054de7dd7b96333e39d94e9db8c249a3e1d6bd5f",
     "source_commit": "ff42bcac92a5818530d4c72876b78ff20669d787",
     "source_fingerprint": "4c8c7652f45033a8c461f56c590e57bd7c8414e129aacf1c444188e87a4aea1a",
     "source_id": "ff42bcac92a5818530d4c72876b78ff20669d787:problems/molecular_biology-problems/rna_transcribe.py",
@@ -1520,15 +1520,15 @@
     "source_updated": "2026-09-28"
   },
   "biotechnology/topic01/bbq-translate_genetic_code-MC-5_aa-5_choices-questions.txt": {
-    "output_fingerprint": "2ab56913bb8377eeada19443d236637a08a6df4982019ac7967518a0009058c6",
-    "source_commit": "af123aeb148e02c6335cca1489fb509e9682344c",
-    "source_fingerprint": "9d5f9fe727fbffa7f9c5408f059a7b7b769034d9341b810bdc8ce4625278aee1",
+    "output_fingerprint": "6f43975840ff399ea141e0f4b4d07bf943f45c3b97ebb0d9168406fd92297d6b",
+    "source_commit": "b7e881fa970ba58f8e3d97c7c1266e26ac65f968",
+    "source_fingerprint": "3becd0b0609cd4772cb1cd2c33bcdd08d1a3cd4aae05cfccac1e5841b6e4583c",
     "source_id": "2c70a31db4fa88a77049efc7ac13303384aca588:molecular_biology-problems/translate_genetic_code.py",
     "source_path": "problems/molecular_biology-problems/translate_genetic_code.py",
-    "source_updated": "2026-09-28"
+    "source_updated": "2026-12-10"
   },
   "biotechnology/topic02/bbq-MATCH-cell_disruption-questions.txt": {
-    "output_fingerprint": "cbbadccdee713fdfa82159a05807cc34794ab42d703bf319214f8f06a0efac44",
+    "output_fingerprint": "4793ea773747eaf82ebdc3b8070fe68d9db3a5f3c6c62cbd414080c1eb756a37",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "830b291d3e33bbf0fd7441228e81d3c0d86ca9b0151fb6b441f8e1b75a871718",
     "source_id": "964b2003d2e1ad894cafc46fd40efc2c020aafc5:matching_sets/cell_disruption.yml",
@@ -1536,7 +1536,7 @@
     "source_updated": "2026-11-09"
   },
   "biotechnology/topic02/bbq-MATCH-dna_sequencing-questions.txt": {
-    "output_fingerprint": "e3716ee41e63930380298025799116d292e5203889e86cde80b08eece65b7263",
+    "output_fingerprint": "0df027371704025d7206941d34fa33f56cda019ee98c6edbbbff608bfa5a7b0b",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "3688e20cb74bb7524d12996e9c7b9ef5a0da5ceb173e890c5732d7318488fdf3",
     "source_id": "04c5ec31a4d928f5aa21d93d34a8506da37dd3b4:matching_sets/dna_sequencing.yml",
@@ -1544,7 +1544,7 @@
     "source_updated": "2026-11-09"
   },
   "biotechnology/topic02/bbq-MATCH-latin_phrases-questions.txt": {
-    "output_fingerprint": "9fccec2bc52ef046a2524de3adc59fef2145838185014d4b6e8e51a9dab2c7e9",
+    "output_fingerprint": "6f210cee4d0dea9f98832e4e1767f4c1426eeb8c86f34ef117d4d7638861ed8d",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "7c8303716769b71f708a095b664a315c6ebd0f778248db02f0e05fc76fcc3ffc",
     "source_id": "cd7ae3b6237a9aa940d0a575bc2f49dd1751e2e4:problems/matching_sets/biotechnology/latin_phrases.yml",
@@ -1552,7 +1552,7 @@
     "source_updated": "2026-11-09"
   },
   "biotechnology/topic02/bbq-WOMC-cell_disruption-questions.txt": {
-    "output_fingerprint": "4d36c273d92172200d174983218eee7c48d4ad42355aabe84222c401e014ada6",
+    "output_fingerprint": "921b2056352d5510a2c8da2d23c3f1562b62eb3c6af38def7aca1f5725808151",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "830b291d3e33bbf0fd7441228e81d3c0d86ca9b0151fb6b441f8e1b75a871718",
     "source_id": "964b2003d2e1ad894cafc46fd40efc2c020aafc5:matching_sets/cell_disruption.yml",
@@ -1560,7 +1560,7 @@
     "source_updated": "2026-11-09"
   },
   "biotechnology/topic02/bbq-WOMC-dna_sequencing-questions.txt": {
-    "output_fingerprint": "da0680a15f4b4175132756fe6e6fa58a29c9ca7762e75ce807b0e0788f204222",
+    "output_fingerprint": "c958c98fd1e8456ba589ef07591b0b94de281e2a730a50f0a5866c6e0a601acc",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "3688e20cb74bb7524d12996e9c7b9ef5a0da5ceb173e890c5732d7318488fdf3",
     "source_id": "04c5ec31a4d928f5aa21d93d34a8506da37dd3b4:matching_sets/dna_sequencing.yml",
@@ -1568,7 +1568,7 @@
     "source_updated": "2026-11-09"
   },
   "biotechnology/topic02/bbq-WOMC-latin_phrases-questions.txt": {
-    "output_fingerprint": "45e5ee6c0c26aae8040135fb75d4cc32eff78bdf7567c9cae4306c00d6d3215e",
+    "output_fingerprint": "1af986714204535425bd14e7e30acd3d5a275ae2253eb4473cedd9c9c76b2c5a",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "7c8303716769b71f708a095b664a315c6ebd0f778248db02f0e05fc76fcc3ffc",
     "source_id": "cd7ae3b6237a9aa940d0a575bc2f49dd1751e2e4:problems/matching_sets/biotechnology/latin_phrases.yml",
@@ -1576,15 +1576,15 @@
     "source_updated": "2026-11-09"
   },
   "biotechnology/topic02/bbq-complementary_sequences-mc-prime-questions.txt": {
-    "output_fingerprint": "199e85cc765c5500f8a758c625918820ac87c33c8583db55a6e3796041449831",
-    "source_commit": "b3107fada391e20de5d407f24d0994bfd39b3476",
-    "source_fingerprint": "d4bbb59a1b1ef48b853400e7a2de6f6f234162307cd247f45921ccdca13320eb",
+    "output_fingerprint": "febb24aca825dddbe867ab8c6941a50a099931a81ddf29301421752f59140d1b",
+    "source_commit": "05f64ffcb44bc0b210dcb8baad8a03846a2b046a",
+    "source_fingerprint": "a609939c4861816de3da36e139fa1150ac633f58ac99afea0ddaf9ef9aa47619",
     "source_id": "198f957169e96c57c82dc847ec2e336464bdca61:molecular_biology-problems/complementary_sequences.py",
     "source_path": "problems/molecular_biology-problems/complementary_sequences.py",
-    "source_updated": "2026-12-06"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic02/bbq-consensus_sequence_MC-questions.txt": {
-    "output_fingerprint": "c5c5b74107be87fdce679851b3e6df19fd3ac02399ad32cbd7e3918d7e30ab16",
+    "output_fingerprint": "7b486ca35707317bf8631f1aa97e1ff3c5fde1528c883f456b8653bfcaf69f08",
     "source_commit": "14228a34abddf89f967e018d51fad808ee55e8fa",
     "source_fingerprint": "458b3a29c337675dd207dbb302821bbf5a5a361d99331b565f73effead1c5004",
     "source_id": "17d8ae251318a02c24a93d68b72180a0ddea865a:biol301/consensus_sequences.py",
@@ -1592,7 +1592,7 @@
     "source_updated": "2026-01-19"
   },
   "biotechnology/topic02/bbq-dna_gel-closest_farthest_MC-questions.txt": {
-    "output_fingerprint": "3ef62f2d4b1a55c078d992808b491ee986bef3f357e1387b5934b49ec0bfbc97",
+    "output_fingerprint": "512c43d054336a0054784038328081882982ad606c7c3e07c5d199da87bee6f1",
     "source_commit": "14228a34abddf89f967e018d51fad808ee55e8fa",
     "source_fingerprint": "97ca7c99cbbbb586126de9125a16b5a2df58bac93b900347b9d920e5e17c481a",
     "source_id": "06da2314607c27e72ff7e195ffe842f1d06557ae:simple_dna_gel_migration.py",
@@ -1600,7 +1600,7 @@
     "source_updated": "2026-01-19"
   },
   "biotechnology/topic02/bbq-dna_gel-estimate_size-MC_or_NUM-mc-questions.txt": {
-    "output_fingerprint": "0d5a2c1164015c8d332980b7563022a8d4f9db3898d0b7313e70123569be3aaa",
+    "output_fingerprint": "77aabb6d5ce082051846a8b9ac7f1925727b9dd1663fd5fa5fbafc41424817af",
     "source_commit": "b3107fada391e20de5d407f24d0994bfd39b3476",
     "source_fingerprint": "6c5e6729b2691ecba9c94959e36bea94c485f0e3d268df89632b875064e8972e",
     "source_id": "3e07e65d2359ea5fdca01a7afff12daad54f0a43:gel_migration.py",
@@ -1608,7 +1608,7 @@
     "source_updated": "2026-12-06"
   },
   "biotechnology/topic02/bbq-pcr_design-9_bp-6_primer-questions.txt": {
-    "output_fingerprint": "bcccf7ec54c4d0ae5317b946d8929492a824225f954edfd1e2f63c810817e349",
+    "output_fingerprint": "d556bb9424e8caf73ba8f84f71c8c7f6491b79435175a26359bd0eeb5b800591",
     "source_commit": "14228a34abddf89f967e018d51fad808ee55e8fa",
     "source_fingerprint": "593ba51760332d7bb16c5f519ad72713f6d55fbf861d2bcbf2ab6a50fc96a11c",
     "source_id": "0cf277d53870485b50cadfe3bab314e522aaca5a:pcr_design.py",
@@ -1616,7 +1616,7 @@
     "source_updated": "2026-01-19"
   },
   "biotechnology/topic03/bbq-MATCH-protein_v_dna_gels-questions.txt": {
-    "output_fingerprint": "6b309f4916215b70e2d74080c8065ffe6a187ff08b47cb56a3243cafc77f941c",
+    "output_fingerprint": "b96e551fd2359806b3e09eecc89039426e700f53324cc6155fcc549dfaf2a3b3",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "570f93a9b1d942fbd5a5ba7fea841841b0cde5752343c960f00fe5297bd7b0cc",
     "source_id": "b9a6f02233ae15a8e99e9c3d9ff23b764e297cbd:matching_sets/protein_v_dna_gels.yml",
@@ -1624,7 +1624,7 @@
     "source_updated": "2026-11-09"
   },
   "biotechnology/topic03/bbq-MATCH-proteomics_v_metabolomics-questions.txt": {
-    "output_fingerprint": "6a44e2953a96a7c68aa747881204bf2c6b08be078580c81549f0e147940bb1c7",
+    "output_fingerprint": "82549cdb6762c4246eda61b0291b683e027e3026dce617cc6bae537ce53ab756",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "b316b93a58c3c0c469758d7eb0127d394a03b7fa45c31bde776a4b70a2ca4528",
     "source_id": "cd7ae3b6237a9aa940d0a575bc2f49dd1751e2e4:problems/matching_sets/biotechnology/proteomics_v_metabolomics.yml",
@@ -1632,7 +1632,7 @@
     "source_updated": "2026-11-09"
   },
   "biotechnology/topic03/bbq-TFMS-protein_stability-questions.txt": {
-    "output_fingerprint": "4eeb4b511059dc4e83aaad2534fc3a022fba9ff4c1aa0c827c3d9e2d8f712b0d",
+    "output_fingerprint": "e71201829906ad6baa087d241aae75f16aa7d792b7ce3618289ae087757617bc",
     "source_commit": "cd7ae3b6237a9aa940d0a575bc2f49dd1751e2e4",
     "source_fingerprint": "e975a911f97a016813a64e8f6b81adb1c7ef09eb9a20777dbce2f82955d3c657",
     "source_id": "cd7ae3b6237a9aa940d0a575bc2f49dd1751e2e4:problems/multiple_choice_statements/biotechnology/protein_stability.yml",
@@ -1640,7 +1640,7 @@
     "source_updated": "2026-09-25"
   },
   "biotechnology/topic03/bbq-WOMC-protein_v_dna_gels-questions.txt": {
-    "output_fingerprint": "274e711c26b8b918bd06497896632ebd31ae138e765f91c5dd037074bec66a39",
+    "output_fingerprint": "5d01876ca7fb228a7a6323486bea18a9e267e3ef38d8475069c6309acb500b0b",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "570f93a9b1d942fbd5a5ba7fea841841b0cde5752343c960f00fe5297bd7b0cc",
     "source_id": "b9a6f02233ae15a8e99e9c3d9ff23b764e297cbd:matching_sets/protein_v_dna_gels.yml",
@@ -1648,7 +1648,7 @@
     "source_updated": "2026-11-09"
   },
   "biotechnology/topic03/bbq-WOMC-proteomics_v_metabolomics-questions.txt": {
-    "output_fingerprint": "0f2bad9713e20f970a24205436450ef1ed5f630a4415c88ec0c71c19284ac9d1",
+    "output_fingerprint": "8d67f3efe06f454b2c2971b15158f325bf17ffc4694fc78bf5c7b4d145c40d64",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "b316b93a58c3c0c469758d7eb0127d394a03b7fa45c31bde776a4b70a2ca4528",
     "source_id": "cd7ae3b6237a9aa940d0a575bc2f49dd1751e2e4:problems/matching_sets/biotechnology/proteomics_v_metabolomics.yml",
@@ -1656,7 +1656,7 @@
     "source_updated": "2026-11-09"
   },
   "biotechnology/topic03/bbq-isoelectric_one_protein-questions.txt": {
-    "output_fingerprint": "66583d75fc91fc60cbddb7035ace78278e0308caeae321f919db98650012db7b",
+    "output_fingerprint": "8ea2ac941e15b9f42649a5e9853a6a9520482e8544d0f2126275f6b6b42f675d",
     "source_commit": "6c513cc834dd2a352c94bde086e1a6389e2aaf58",
     "source_fingerprint": "1ec9b0ed9bff25d6657a782bbd06d03a05a5e625b63cee500d706e5c2d60af88",
     "source_id": "18a3273dca2e9183923a4882244a12e9dbf35357:isoelectric_one_protein.py",
@@ -1664,15 +1664,15 @@
     "source_updated": "2026-12-06"
   },
   "biotechnology/topic03/bbq-kaleidoscope_ladder_unknown_band-questions.txt": {
-    "output_fingerprint": "be4db67ea423d2e480da26e79a3bbbca5ca38348ec4fe27967121d5e4a7ceedb",
-    "source_commit": "d99cd51d15eae9772d0ecd83b7f5925c3ce531bf",
-    "source_fingerprint": "f0c0e254c5e2e00fb4911b62d1969b02d10c9d223058c909513a4aa6dd1b47b2",
+    "output_fingerprint": "d70258840c06433d98a7f104129e0a4a6f5adae1b3328ec185c89b1e738d6cff",
+    "source_commit": "b7e881fa970ba58f8e3d97c7c1266e26ac65f968",
+    "source_fingerprint": "d54500a26b056028a2bbc96fc472b2125fea3cd70eba860a2b02287050e5fb48",
     "source_id": "6bd693f40b959a6d1f98789dbe5812eb663abd68:problems/biochemistry-problems/kaleidoscope_ladder/kaleidoscope_ladder_unknown_band.py",
     "source_path": "problems/biochemistry-problems/electrophoresis/kaleidoscope_ladder/kaleidoscope_ladder_unknown_band.py",
-    "source_updated": "2026-09-28"
+    "source_updated": "2026-12-10"
   },
   "biotechnology/topic03/bbq-protein_gel_migration-questions.txt": {
-    "output_fingerprint": "324b92281eec827f39006688ef4f9f97b3271ce18d7aae0e4912d5e601ce2309",
+    "output_fingerprint": "de9ff25d803faf18eac251d0cb6be2e7e587932ae1f8dfe8140d0579aea638b1",
     "source_commit": "6c513cc834dd2a352c94bde086e1a6389e2aaf58",
     "source_fingerprint": "361f7c6a6a326ebe5b97cde311f79031d22c8dcaec93158720de7df587f1f58b",
     "source_id": "3e07e65d2359ea5fdca01a7afff12daad54f0a43:gel_migration.py",
@@ -1680,15 +1680,15 @@
     "source_updated": "2026-12-06"
   },
   "biotechnology/topic04/bbq-MATCH-biofuels-questions.txt": {
-    "output_fingerprint": "fc1768567efe7cc5e2924662e6423de60a0a248d54a6f2cb3cd39847bce2afef",
-    "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
-    "source_fingerprint": "e517c1e978950ccc07acdf2a74413f8d84f7d38904601f660b80ca9cdc0dcba8",
+    "output_fingerprint": "6709c754e0025657d740a56b2c3d1c15e2c1a62a78fca606e579ad27e0c465e9",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "810dab264806ce863622804071d55eb5cdf4ccabe9fa60c130630984748ec49a",
     "source_id": "8e2d49825dbc62dde5134560e1015be5ace71b74:problems/matching_sets/biotechnology/biofuels.yml",
     "source_path": "problems/matching_sets/biotechnology/biofuels.yml",
-    "source_updated": "2026-11-09"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic04/bbq-MATCH-culture_enrichment-questions.txt": {
-    "output_fingerprint": "e054b20e4f1eb03a16be0042314a6999db2887a601ff1226096b8032c2fa4e0e",
+    "output_fingerprint": "b2c7047c3040f48def33177f11d42b2487657f49329c18b1792f9fa648cb1b1f",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "58f3f7d83be64be287d040181ee1a545f4ff55654f0005cd6bdb3c8a40e9b83e",
     "source_id": "3f3ed46bac1f2f313cd59707f0c833e538094f39:matching_sets/culture_enrichment.yml",
@@ -1696,7 +1696,7 @@
     "source_updated": "2026-11-09"
   },
   "biotechnology/topic04/bbq-MATCH-plant_transgenes-questions.txt": {
-    "output_fingerprint": "c8bd1d5e24096f976472fe4d4c63c875311489e2cba198613f12c9474dac0ba7",
+    "output_fingerprint": "1536c625f40abb16b065851ab3fb469a42d53b115563fc9c5e21c955966ad93b",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "6c1be93d17082f77e9ef2b48cc01700097a724a43c480e210701ee435a815e6f",
     "source_id": "c67ee1b54c28c9f7d9953544746d2ae73ca120b4:matching_sets/plant_transgenes.yml",
@@ -1704,15 +1704,15 @@
     "source_updated": "2026-11-09"
   },
   "biotechnology/topic04/bbq-MATCH-remediation_sites-questions.txt": {
-    "output_fingerprint": "89e222b1440af72ba1933e5052a7182bab7985f86c146cc2d5d6de9e3f7f777c",
-    "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
-    "source_fingerprint": "5833be93f537ea3f79af73ed642ddafcc622fb2e89aac321e410f7defee9af05",
+    "output_fingerprint": "7b2e44b1aede308542578affce41c7e6f4bc265fae63fb916f2ecc180ab8bf98",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "efbc8c450ab1fb53d5ce465b9fd5e42e1b8a7460b1dff43fd29268d8898130a3",
     "source_id": "8e2d49825dbc62dde5134560e1015be5ace71b74:problems/matching_sets/biotechnology/remediation_sites.yml",
     "source_path": "problems/matching_sets/biotechnology/remediation_sites.yml",
-    "source_updated": "2026-11-09"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic04/bbq-ORDER-microbial_16s_survey-6_items-questions.txt": {
-    "output_fingerprint": "8a87032e94f4da309b34a19180d15c0e99c887204b48c4d7cf8ae475ef26710d",
+    "output_fingerprint": "3a0ace3b3e9d31be417b2492a26726806e75d6bb6c2f814fc9f0c672075e6954",
     "source_commit": "119c995c6e08f0e190799c13236edb36a39a91a3",
     "source_fingerprint": "0d97ae68cbc6e8db0fc5f7d8c89f56886129df35f233290035c83e0788bd7971",
     "source_id": "119c995c6e08f0e190799c13236edb36a39a91a3:problems/ordering/biotechnology/microbial_16s_survey.yml",
@@ -1720,7 +1720,7 @@
     "source_updated": "2026-10-26"
   },
   "biotechnology/topic04/bbq-SEQUENCEMC-microbial_16s_survey-6_items-questions.txt": {
-    "output_fingerprint": "1d4ff9b432a91097c8ec6b5acb3b04e31d229b1a6a3181d4e4eafe13d91ec468",
+    "output_fingerprint": "3e39e397145325feea7c7cfcc9bd91b8c85e8a947e187266a5c44e0cd82c4fcf",
     "source_commit": "119c995c6e08f0e190799c13236edb36a39a91a3",
     "source_fingerprint": "0d97ae68cbc6e8db0fc5f7d8c89f56886129df35f233290035c83e0788bd7971",
     "source_id": "119c995c6e08f0e190799c13236edb36a39a91a3:problems/ordering/biotechnology/microbial_16s_survey.yml",
@@ -1728,7 +1728,7 @@
     "source_updated": "2026-10-26"
   },
   "biotechnology/topic04/bbq-TFMS-bloodless_glucose-questions.txt": {
-    "output_fingerprint": "affa917ab68c07f63343b15907b177b16d31e0ce39c26f77f6073a95332ec547",
+    "output_fingerprint": "1d5f7e9536ba7a45d14e341cd44c1967239220369e5b34b17d1f9e615de36178",
     "source_commit": "8e2d49825dbc62dde5134560e1015be5ace71b74",
     "source_fingerprint": "d91dea9e3a0b0230b15d97a655f38d4146a867730e634db5674ac560d6ba9ed0",
     "source_id": "8e2d49825dbc62dde5134560e1015be5ace71b74:problems/multiple_choice_statements/biotechnology/bloodless_glucose.yml",
@@ -1736,7 +1736,7 @@
     "source_updated": "2026-10-25"
   },
   "biotechnology/topic04/bbq-TFMS-nobel_prizes-questions.txt": {
-    "output_fingerprint": "a8e28bed48ead71a3b90285a996491a10ffc27d1c512655ef32a4eb19ec527c5",
+    "output_fingerprint": "6f7f9bf36fc6a59527d568f139f789e36244e598e49b97711f8e8ef3bafe6380",
     "source_commit": "8e2d49825dbc62dde5134560e1015be5ace71b74",
     "source_fingerprint": "858239c5cf6e2f64290f2db9aff33b2cf5e0fda2c64bf05cc2067a8bdcd94f9a",
     "source_id": "c6f63be74c6c3190d43f680021d6bb152b528a15:multiple_choice_statements/nobel_prizes.yml",
@@ -1744,7 +1744,7 @@
     "source_updated": "2026-10-25"
   },
   "biotechnology/topic04/bbq-TFMS-plant_gene_methods-questions.txt": {
-    "output_fingerprint": "f19cf36f803c0713cf6e21950f33044fda6a5bff27279c525a814ae490db0da6",
+    "output_fingerprint": "86688b728613537a47ee95fb1f38dff93da9d346fc501136b2175e5e7d5be3fb",
     "source_commit": "8e2d49825dbc62dde5134560e1015be5ace71b74",
     "source_fingerprint": "b67cca370fca7de1f069267be1ef8180a25f21a177f1fafab8198bb955428a9e",
     "source_id": "8e2d49825dbc62dde5134560e1015be5ace71b74:problems/multiple_choice_statements/biotechnology/plant_gene_methods.yml",
@@ -1752,7 +1752,7 @@
     "source_updated": "2026-10-25"
   },
   "biotechnology/topic04/bbq-TFMS-xna_and_xdna-questions.txt": {
-    "output_fingerprint": "9c45ef17af6893e839d1532f4ad1ec50eead6879d62213c76adac97e3e29e3fd",
+    "output_fingerprint": "23dd406cec7f1293eaad38825e2e828ccc2bccef15794d34e16bcaa4463840f5",
     "source_commit": "8e2d49825dbc62dde5134560e1015be5ace71b74",
     "source_fingerprint": "c77724e36dbfe2bbda6ab242be1cc01c0c6ce4999de0df73c6a68076cffc8756",
     "source_id": "0ad588726728addf2e0212420fb8bb1100547dae:multiple_choice_statements/xna_and_xdna.yml",
@@ -1760,15 +1760,15 @@
     "source_updated": "2026-10-25"
   },
   "biotechnology/topic04/bbq-WOMC-biofuels-questions.txt": {
-    "output_fingerprint": "85de0083b6c33d9cc9eeb32779298dd30a890bb01d3169e6e5d9f6ebc2e53b81",
-    "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
-    "source_fingerprint": "e517c1e978950ccc07acdf2a74413f8d84f7d38904601f660b80ca9cdc0dcba8",
+    "output_fingerprint": "bc18312c14d7ea114329c9d1964d619fe47f11cb22b24a9b72ea763133baa851",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "810dab264806ce863622804071d55eb5cdf4ccabe9fa60c130630984748ec49a",
     "source_id": "8e2d49825dbc62dde5134560e1015be5ace71b74:problems/matching_sets/biotechnology/biofuels.yml",
     "source_path": "problems/matching_sets/biotechnology/biofuels.yml",
-    "source_updated": "2026-11-09"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic04/bbq-WOMC-culture_enrichment-questions.txt": {
-    "output_fingerprint": "0fab2bce6d7103cc62322608af03e81ae542b3da86729a33e08a7d3e46ddfc85",
+    "output_fingerprint": "8e2f30b279b411457b49f1fa4c3843b6fa25f153683a89781e56efac7ab4409d",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "58f3f7d83be64be287d040181ee1a545f4ff55654f0005cd6bdb3c8a40e9b83e",
     "source_id": "3f3ed46bac1f2f313cd59707f0c833e538094f39:matching_sets/culture_enrichment.yml",
@@ -1776,7 +1776,7 @@
     "source_updated": "2026-11-09"
   },
   "biotechnology/topic04/bbq-WOMC-plant_transgenes-questions.txt": {
-    "output_fingerprint": "c5438be33319e049315ad0c987135d3c282b8c76c5a85a897bc04ffc27af9c64",
+    "output_fingerprint": "0a54387908ff3781b965b57bdc4a649e198361c2681f375fb792d1cecf254b08",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "6c1be93d17082f77e9ef2b48cc01700097a724a43c480e210701ee435a815e6f",
     "source_id": "c67ee1b54c28c9f7d9953544746d2ae73ca120b4:matching_sets/plant_transgenes.yml",
@@ -1784,12 +1784,12 @@
     "source_updated": "2026-11-09"
   },
   "biotechnology/topic04/bbq-WOMC-remediation_sites-questions.txt": {
-    "output_fingerprint": "c16a917fd187fccae2a5ebb859aa6d0cb03b09a43b6cb5aabebec6d53b876cc5",
-    "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
-    "source_fingerprint": "5833be93f537ea3f79af73ed642ddafcc622fb2e89aac321e410f7defee9af05",
+    "output_fingerprint": "a8f1bbee90b0c1703235f1d81308efde3ac3c4769dc228abc2714ce5450d7cb1",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "efbc8c450ab1fb53d5ce465b9fd5e42e1b8a7460b1dff43fd29268d8898130a3",
     "source_id": "8e2d49825dbc62dde5134560e1015be5ace71b74:problems/matching_sets/biotechnology/remediation_sites.yml",
     "source_path": "problems/matching_sets/biotechnology/remediation_sites.yml",
-    "source_updated": "2026-11-09"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic04/bbq-microbial_16s_rdna_survey_order-MC-6_steps-questions.txt": {
     "output_fingerprint": "eb37b916e5585457e19958a0f4623b33bfcc8dde1a2b326ef03f3607a9e071bb",
@@ -1800,71 +1800,71 @@
     "source_updated": null
   },
   "biotechnology/topic05/bbq-MATCH-cancer_treatment_mechanisms-questions.txt": {
-    "output_fingerprint": "6557a3de195cc6b48a82ffe1b3e96d5bcfb0ebe016cdef9f5344b2fbd38d004f",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "d8c4a9f4ac0e0b945f6338295ce641c1fa2160590489c6865324db89a9f7ac27",
+    "output_fingerprint": "67f5909c5f74b9444b22fc3ee7d448b4fc49044decf0b5e0e03c452e6c5ca93e",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "5c0f16bf17bde6d1b4df7187768345c08e7e3000a3e20c279e29a3504ecb3987",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/matching_sets/biotechnology/cancer_treatment_mechanisms.yml",
     "source_path": "problems/matching_sets/biotechnology/cancer_treatment_mechanisms.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic05/bbq-MATCH-gene_delivery_vectors-questions.txt": {
-    "output_fingerprint": "676d74b4940a9c6bcf273a7aaa8f3deb5dfcf26f2b48a57e72595e5b4ae48d56",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "378349fca532c5b055c441d8705964d1eda51792149717d7f236261eeb9c9b88",
+    "output_fingerprint": "472db049fe91c6882a8c740713d5c6300212e0cb7e6cfaa5672cdbab26b5472e",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "21e8c90a95399dee7b8dec83f7a2bad9d75799202ea289519aa21c34084f36e0",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/matching_sets/biotechnology/gene_delivery_vectors.yml",
     "source_path": "problems/matching_sets/biotechnology/gene_delivery_vectors.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic05/bbq-MATCH-gene_therapy_delivery_routes-questions.txt": {
-    "output_fingerprint": "b9d76b9370eed99efb4e143be0180aed8020719017e433acd94ecbe8d29e1f51",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "9ac55f1264d1bed9a9bb8a275b778d87afd59cec5efbe383be03513c7fad8ba8",
+    "output_fingerprint": "2f1c0d5f12fc6afc9e4cf9892ef1f415e336f8b7dc009d100d96c01251f90ad1",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "382d085adf30fb2b9def1e7e77f78b6e503a8b49e52eeb0d939de89055beffc1",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/matching_sets/biotechnology/gene_therapy_delivery_routes.yml",
     "source_path": "problems/matching_sets/biotechnology/gene_therapy_delivery_routes.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic05/bbq-MATCH-gene_therapy_v_edit-questions.txt": {
-    "output_fingerprint": "c2dad596706052e5454cfca3c040b1bbce0c001f330b0c552f4db897854f466d",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "ff817a792c41da9a170cd294d926746cf51eee88b85808e73d2b48d6a02ddf68",
+    "output_fingerprint": "e94966e8b35be6a38d844efd7c7660505970481dfc8889b32692632b78f28d89",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "dce3dc72bca34861ff2b59c22917005318167d275f72f450806e20246f478523",
     "source_id": "3d2f8ff5e66d188f818c17a9c1832b766e5c235a:matching_sets/gene_therapy_v_edit.yml",
     "source_path": "problems/matching_sets/biotechnology/gene_therapy_v_edit.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic05/bbq-MATCH-genome_editing_tools-questions.txt": {
-    "output_fingerprint": "f5af12b1098981231f2bb998bb8f735d357b7f816d63c2684781b6a884b571cc",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "eba5c0e29165f753c4184ac074b31c7503e7806f5985247d22ca56ff59d6d5bc",
+    "output_fingerprint": "81ce3726fb6405f2b15e1878e126f995e4192f651d0f7e65e1b17c12eac943b1",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "5b5784552253621d094ea669ddb6ca845c3f201397bc24bbf20fd5f919a0390a",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/matching_sets/biotechnology/genome_editing_tools.yml",
     "source_path": "problems/matching_sets/biotechnology/genome_editing_tools.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic05/bbq-MATCH-rna_medicines-questions.txt": {
-    "output_fingerprint": "cc221788719e468e4323c72044c2c4aff74bc37bd6b278577f16d2c2c84db4b4",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "9c1c94d81a0206dd7f0a489e316f4120749a0e7352bf9a3cb903fc63b1d48580",
+    "output_fingerprint": "f3c1511307005236fa8851dd55ac94e9ee9adb64fbd9967bc910bfdcd141e29a",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "3135325b304fa5116fc3af4928ee6e7a96d1f94694b77407ca4c6535fb706637",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/matching_sets/biotechnology/rna_medicines.yml",
     "source_path": "problems/matching_sets/biotechnology/rna_medicines.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic05/bbq-MATCH-stem_cell_potency-questions.txt": {
-    "output_fingerprint": "af9f034e3ac774eed064ef165ae8984cb496cc348016229f6554014a9601edc0",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "74759ab5e472416acbca490089d77845d9f3a71f6d1e479225ea0e08cf877bd5",
+    "output_fingerprint": "92bd84da0e7f7fbe5b9e2a969c409dd56644b47900181407613efef578e73e5d",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "124902d54eaa7ab44807cb396b7fb14d6d9d4cd053636d3d9cb01ab226697221",
     "source_id": "3f3ed46bac1f2f313cd59707f0c833e538094f39:matching_sets/stem_cell_potency.yml",
-    "source_path": "problems/matching_sets/cell_biology/stem_cell_potency.yml",
-    "source_updated": "2026-11-17"
+    "source_path": "problems/matching_sets/biotechnology/stem_cell_potency.yml",
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic05/bbq-MATCH-stem_cell_sources-questions.txt": {
-    "output_fingerprint": "5c5b8fd12cc76d03f9eb97ee48c1bba2a3d4490bb4d810f9174ebd1745190c08",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "b380cfebd0d78180d383397f81339299f30b973bc2f96ff7e6b827d96376acfc",
+    "output_fingerprint": "f99c97abe57b5a9ee4cdd55cd28f3853bcf1365d7fa12530e3995af08ae6dd5a",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "8b33ccee2904df5b05bea2e7ff9984439c446ac4e7f0c4a86d32cbabc9f50de2",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/matching_sets/biotechnology/stem_cell_sources.yml",
     "source_path": "problems/matching_sets/biotechnology/stem_cell_sources.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic05/bbq-ORDER-animal_cloning-4_items-questions.txt": {
-    "output_fingerprint": "ce9e76c38062f13440997efe2fbd18e31f4be5534d05fa3261335049270882a7",
+    "output_fingerprint": "646913dcfe5d6913f9f95c1bac054b26e03e4ff164451a1ec5860276d97e8694",
     "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
     "source_fingerprint": "5cf684255be8867452564797fa6d98704c3b294afec90fc3971a94aeadb0c2bf",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/ordering/biotechnology/animal_cloning.yml",
@@ -1872,7 +1872,7 @@
     "source_updated": "2026-11-17"
   },
   "biotechnology/topic05/bbq-SEQUENCEMC-animal_cloning-4_items-questions.txt": {
-    "output_fingerprint": "7cca224b06cdbde639425a3bcb41c253e0ee649645b2f0ac183810a9962c2805",
+    "output_fingerprint": "708ae98fc10024f490b67f70309868b32ace84989e31a49a9a7a23dae1f64c2e",
     "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
     "source_fingerprint": "5cf684255be8867452564797fa6d98704c3b294afec90fc3971a94aeadb0c2bf",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/ordering/biotechnology/animal_cloning.yml",
@@ -1880,7 +1880,7 @@
     "source_updated": "2026-11-17"
   },
   "biotechnology/topic05/bbq-TFMS-mutagens_and_carcinogens-questions.txt": {
-    "output_fingerprint": "17f84365f3da2035480f600a6ce0403126e0d4819ee2e20f319500cb22cfbbd0",
+    "output_fingerprint": "6191262f98f8c9043d2b1f189e28e7b5c91675c22ca79a10fabb79dc583fd3c0",
     "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
     "source_fingerprint": "7677ec0e6008be9d46ec1788001e4568789ce2fe6eaecc7dd05d6e7bb176214f",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/multiple_choice_statements/biotechnology/mutagens_and_carcinogens.yml",
@@ -1888,111 +1888,111 @@
     "source_updated": "2026-11-17"
   },
   "biotechnology/topic05/bbq-WOMC-cancer_treatment_mechanisms-questions.txt": {
-    "output_fingerprint": "de725f7d7900298cb38f39045b19d8c8d08b4fca42a2a5173d5088c5ca053e5f",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "d8c4a9f4ac0e0b945f6338295ce641c1fa2160590489c6865324db89a9f7ac27",
+    "output_fingerprint": "00ebed5f15954de0339d95a56242f4def7b405ee95ceb028325f434de2e8b8a7",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "5c0f16bf17bde6d1b4df7187768345c08e7e3000a3e20c279e29a3504ecb3987",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/matching_sets/biotechnology/cancer_treatment_mechanisms.yml",
     "source_path": "problems/matching_sets/biotechnology/cancer_treatment_mechanisms.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic05/bbq-WOMC-gene_delivery_vectors-questions.txt": {
-    "output_fingerprint": "015c0be9a557d2b9f30a8324b6a7fc537aded89ac81d9dec083320263f6d8841",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "378349fca532c5b055c441d8705964d1eda51792149717d7f236261eeb9c9b88",
+    "output_fingerprint": "e6f4c95d91a52eacde8bec244f67dea3df49fb60342bd305efdeaf4ecdca7f12",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "21e8c90a95399dee7b8dec83f7a2bad9d75799202ea289519aa21c34084f36e0",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/matching_sets/biotechnology/gene_delivery_vectors.yml",
     "source_path": "problems/matching_sets/biotechnology/gene_delivery_vectors.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic05/bbq-WOMC-gene_therapy_delivery_routes-questions.txt": {
-    "output_fingerprint": "8fe4854f20d8cd7722eafb8b2437a5bf9b600321a0caa32cb9d3e9f9d467408a",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "9ac55f1264d1bed9a9bb8a275b778d87afd59cec5efbe383be03513c7fad8ba8",
+    "output_fingerprint": "0421141fdf91bc548f134f0eeab4339d459d3159f89572ab9e18e930d1cfc591",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "382d085adf30fb2b9def1e7e77f78b6e503a8b49e52eeb0d939de89055beffc1",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/matching_sets/biotechnology/gene_therapy_delivery_routes.yml",
     "source_path": "problems/matching_sets/biotechnology/gene_therapy_delivery_routes.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic05/bbq-WOMC-gene_therapy_v_edit-questions.txt": {
-    "output_fingerprint": "78cd052c25b3913676407efa3d4ffdfd11b7ba00df3867143549d56d7280d291",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "ff817a792c41da9a170cd294d926746cf51eee88b85808e73d2b48d6a02ddf68",
+    "output_fingerprint": "d01bb79fb410ba13560e44b08b91065d40f027da713fc12f01d9a6b8c6915abc",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "dce3dc72bca34861ff2b59c22917005318167d275f72f450806e20246f478523",
     "source_id": "3d2f8ff5e66d188f818c17a9c1832b766e5c235a:matching_sets/gene_therapy_v_edit.yml",
     "source_path": "problems/matching_sets/biotechnology/gene_therapy_v_edit.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic05/bbq-WOMC-genome_editing_tools-questions.txt": {
-    "output_fingerprint": "509e948decbc9de6f25f1ed4395f6a123bcb9a496918b11b72dbc8d73312efde",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "eba5c0e29165f753c4184ac074b31c7503e7806f5985247d22ca56ff59d6d5bc",
+    "output_fingerprint": "9ed2d5781773531c1c0489f96a33a1466dce1343ee9d16903d9cf38425303288",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "5b5784552253621d094ea669ddb6ca845c3f201397bc24bbf20fd5f919a0390a",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/matching_sets/biotechnology/genome_editing_tools.yml",
     "source_path": "problems/matching_sets/biotechnology/genome_editing_tools.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic05/bbq-WOMC-rna_medicines-questions.txt": {
-    "output_fingerprint": "fcc6775674b08f7db39b6269a752bec3768176675fa972f0813af76100bff026",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "9c1c94d81a0206dd7f0a489e316f4120749a0e7352bf9a3cb903fc63b1d48580",
+    "output_fingerprint": "32c5dd11196dc6471bf741910dbe00b45d357af9b3300071f57d16465f8f98b0",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "3135325b304fa5116fc3af4928ee6e7a96d1f94694b77407ca4c6535fb706637",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/matching_sets/biotechnology/rna_medicines.yml",
     "source_path": "problems/matching_sets/biotechnology/rna_medicines.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic05/bbq-WOMC-stem_cell_potency-questions.txt": {
-    "output_fingerprint": "51b2690081951136f555dd4b9ed79a1c01e4e6d0395cb7d0acc2f914683c4ea3",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "74759ab5e472416acbca490089d77845d9f3a71f6d1e479225ea0e08cf877bd5",
+    "output_fingerprint": "a3fa1aba448a4de627c6945be5894ab05acdb4c08254324f324465437cf1c44d",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "124902d54eaa7ab44807cb396b7fb14d6d9d4cd053636d3d9cb01ab226697221",
     "source_id": "3f3ed46bac1f2f313cd59707f0c833e538094f39:matching_sets/stem_cell_potency.yml",
-    "source_path": "problems/matching_sets/cell_biology/stem_cell_potency.yml",
-    "source_updated": "2026-11-17"
+    "source_path": "problems/matching_sets/biotechnology/stem_cell_potency.yml",
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic05/bbq-WOMC-stem_cell_sources-questions.txt": {
-    "output_fingerprint": "6eb87159234a2dbd3cbbe370cd803913194e43976a846c9ccef75819bd7518c9",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "b380cfebd0d78180d383397f81339299f30b973bc2f96ff7e6b827d96376acfc",
+    "output_fingerprint": "b38b04af4f6d13ebd6f19bde05ed775b76cc6063c17d2b652b56dd66fc1268a8",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "8b33ccee2904df5b05bea2e7ff9984439c446ac4e7f0c4a86d32cbabc9f50de2",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/matching_sets/biotechnology/stem_cell_sources.yml",
     "source_path": "problems/matching_sets/biotechnology/stem_cell_sources.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic06/bbq-MATCH-clinical_trial_phases-questions.txt": {
-    "output_fingerprint": "b9216693559c5bedd8f76c043ccd6272eeeeba6ef4f9df921a5ecd55ded3086b",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "7713823fb01bb547ea7696c1daaff40a864b6a9e49b4b938d47665e33eeca204",
+    "output_fingerprint": "965e555d18c02795c536b29b14c6a2fd359364b9d5abc8d14365a09e410d0245",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "6f91129c1c39fe4ac3e1008791d51319c4f9835bfac9ffa93068f05b69823af3",
     "source_id": "cd7ae3b6237a9aa940d0a575bc2f49dd1751e2e4:problems/matching_sets/biotechnology/clinical_trial_phases.yml",
     "source_path": "problems/matching_sets/biotechnology/clinical_trial_phases.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic06/bbq-MATCH-food_and_drug_law_milestones-questions.txt": {
-    "output_fingerprint": "cc1885d32e99742193e99c9f22ff21d09e7308ccaef2d793784d9c5565f0b8cf",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "fadddc98995d85b53836817aa00370a5ca59477d979b6a67261c416b8e062ddf",
+    "output_fingerprint": "838806f785e6c1c5f36a3fc10e7a8fccab9c4e1555b0103dbafe1ffe2f4c5c4e",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "5d82d0b68938af8dd6b4208d1a9baa727a4db8f75e0be2d974d01190ed43f34f",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/matching_sets/biotechnology/food_and_drug_law_milestones.yml",
     "source_path": "problems/matching_sets/biotechnology/food_and_drug_law_milestones.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic06/bbq-MATCH-intellectual_property-questions.txt": {
-    "output_fingerprint": "49ce43170f1a2f398ed976503bd899fc63aa8a8efe8a730f5bea21065692725c",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "a0a1fc1f4b58273a80ab85bb4e6401c94fc0494d96fab944f16920dc1dcbfc8a",
+    "output_fingerprint": "3184c8a00f22564bc85b9dd061712c5b8f59ca6d440ae66ecaac877f7bf5d425",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "386d0bee1137755aba46d7019c12428c69dc5e77340fccbe0ba2070881aff72e",
     "source_id": "cd7ae3b6237a9aa940d0a575bc2f49dd1751e2e4:problems/matching_sets/biotechnology/intellectual_property.yml",
     "source_path": "problems/matching_sets/biotechnology/intellectual_property.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic06/bbq-MATCH-research_agreement_terms-questions.txt": {
-    "output_fingerprint": "2f123866500625627b01e877f42febe28d57f994f938a59fee850ca1d7a40203",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "eb01bb629332d3c0a82b084531f96585243da9b347d7b32ba661ca2e28c487b5",
+    "output_fingerprint": "563f3ac0613dbfe2360ba76ef92250d5a9aefb49bdf6913193b54c3a7e91946f",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "90439a8a322e4b67181ec2fa8294ea58ec54110d4308dc63f9ddfc152ceaeac7",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/matching_sets/biotechnology/research_agreement_terms.yml",
     "source_path": "problems/matching_sets/biotechnology/research_agreement_terms.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic06/bbq-MATCH-transgenic_crop_regulators-questions.txt": {
-    "output_fingerprint": "ac67ff549158a801624ffe119e43f3f8ffd6859553748a5443082f0ae8305239",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "2166419e12245ccdab51cf68b2f3bbac7d11fec00d1d5c0ccaf9654921395e4a",
+    "output_fingerprint": "66e84535b34d33c463be2cd773284f453086dd7310a42570838b8027a08c7bab",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "aaf2ff8d740ff7571479b7542b7b1787dfeabee6e3dd3ef8486ef2da4e7e8db5",
     "source_id": "cd7ae3b6237a9aa940d0a575bc2f49dd1751e2e4:problems/matching_sets/biotechnology/transgenic_crop_regulators.yml",
     "source_path": "problems/matching_sets/biotechnology/transgenic_crop_regulators.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic06/bbq-TFMS-inventions_v_discoveries-questions.txt": {
-    "output_fingerprint": "578478ec594d508f26711dc64db56b6cf353f5c7a86a92d64e41917973c4041d",
+    "output_fingerprint": "78474b7146079cb71b27388973b2bded7cb1e1a1f7a8be478781dfbdb7d396ba",
     "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
     "source_fingerprint": "ee49d3064e9ef5238e01e823f5928a658c87e85a869ea4490ea007fa45c7ea93",
     "source_id": "cd7ae3b6237a9aa940d0a575bc2f49dd1751e2e4:problems/multiple_choice_statements/biotechnology/inventions_v_discoveries.yml",
@@ -2000,7 +2000,7 @@
     "source_updated": "2026-11-17"
   },
   "biotechnology/topic06/bbq-TFMS-pfas_forever_chemicals-questions.txt": {
-    "output_fingerprint": "b58cda05d74003579e10d67b92ad44fc84c3cbf9569771812a17b91d5693ca63",
+    "output_fingerprint": "8afc4a945a6c5794ea152167c1d82f94e0d549192c15992647b47a3a7b389793",
     "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
     "source_fingerprint": "740c52fab0b426be520c9ad7ce528b439eda0336a0c87e26507fe07014573f8c",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/multiple_choice_statements/biotechnology/pfas_forever_chemicals.yml",
@@ -2008,7 +2008,7 @@
     "source_updated": "2026-11-17"
   },
   "biotechnology/topic06/bbq-TFMS-recombinant_dna_biosafety-questions.txt": {
-    "output_fingerprint": "0a7caccaf04eb77f0685a159c57c7be1871e6e4027bd05784511ad351c53eaf4",
+    "output_fingerprint": "a3618397fb4476421769d4c2b1a68a584b2f4d617dc1259b03bb2f832d018b35",
     "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
     "source_fingerprint": "165a4a6fc8075b79cc8df42a5f11aa6b9e8ed4fd2654f85f13205878489401f0",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/multiple_choice_statements/biotechnology/recombinant_dna_biosafety.yml",
@@ -2016,7 +2016,7 @@
     "source_updated": "2026-11-17"
   },
   "biotechnology/topic06/bbq-TFMS-supplement_label_claims-questions.txt": {
-    "output_fingerprint": "0727486048da1fe15b3185d45fd9ab863d4ed5ab901d6528cda1b6632b335084",
+    "output_fingerprint": "e8c38267fe46ce0203e6692e94911922c7cd2b614aec0eba16e8c91b88619159",
     "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
     "source_fingerprint": "6c30d139ab0ddc5d2d8cb0282f5c9053f385ee74db63bdfc339cc1df396e88e7",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/multiple_choice_statements/biotechnology/supplement_label_claims.yml",
@@ -2024,47 +2024,47 @@
     "source_updated": "2026-11-17"
   },
   "biotechnology/topic06/bbq-WOMC-clinical_trial_phases-questions.txt": {
-    "output_fingerprint": "67419317f573b4ab14fe84f92a5178a7cd73a2ec603f6c86579e40a741b6d6af",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "7713823fb01bb547ea7696c1daaff40a864b6a9e49b4b938d47665e33eeca204",
+    "output_fingerprint": "26927016aff8118ddfd02100fe75c888179f0180f1232528eb24882421fb99d9",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "6f91129c1c39fe4ac3e1008791d51319c4f9835bfac9ffa93068f05b69823af3",
     "source_id": "cd7ae3b6237a9aa940d0a575bc2f49dd1751e2e4:problems/matching_sets/biotechnology/clinical_trial_phases.yml",
     "source_path": "problems/matching_sets/biotechnology/clinical_trial_phases.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic06/bbq-WOMC-food_and_drug_law_milestones-questions.txt": {
-    "output_fingerprint": "bf22d7aaf7e15515df84f54923f8d515c2aca77f895b0f2178eaeab58a887969",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "fadddc98995d85b53836817aa00370a5ca59477d979b6a67261c416b8e062ddf",
+    "output_fingerprint": "a65c346660e21911b692c3496973d30d06182bea59cb4258527dbb4837099045",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "5d82d0b68938af8dd6b4208d1a9baa727a4db8f75e0be2d974d01190ed43f34f",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/matching_sets/biotechnology/food_and_drug_law_milestones.yml",
     "source_path": "problems/matching_sets/biotechnology/food_and_drug_law_milestones.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic06/bbq-WOMC-intellectual_property-questions.txt": {
-    "output_fingerprint": "8ce1cbc4c002e55bce6df4c4d162a19d7bc10cbe1e7d564e1aeda7af7d02d2b7",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "a0a1fc1f4b58273a80ab85bb4e6401c94fc0494d96fab944f16920dc1dcbfc8a",
+    "output_fingerprint": "e4599fc5c99f78c79d50f6f7ebcd83cebbd76183ab6572db8ec397e71234f954",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "386d0bee1137755aba46d7019c12428c69dc5e77340fccbe0ba2070881aff72e",
     "source_id": "cd7ae3b6237a9aa940d0a575bc2f49dd1751e2e4:problems/matching_sets/biotechnology/intellectual_property.yml",
     "source_path": "problems/matching_sets/biotechnology/intellectual_property.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic06/bbq-WOMC-research_agreement_terms-questions.txt": {
-    "output_fingerprint": "b7efc717e9cabd8b373e901b30f3294ccc547c26c8f35e8a651440f826f19521",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "eb01bb629332d3c0a82b084531f96585243da9b347d7b32ba661ca2e28c487b5",
+    "output_fingerprint": "f9d795500c6cc5c5044529f66540baaaf234bb6c8ea405aea9e36509da003889",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "90439a8a322e4b67181ec2fa8294ea58ec54110d4308dc63f9ddfc152ceaeac7",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/matching_sets/biotechnology/research_agreement_terms.yml",
     "source_path": "problems/matching_sets/biotechnology/research_agreement_terms.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic06/bbq-WOMC-transgenic_crop_regulators-questions.txt": {
-    "output_fingerprint": "d0d828c6532659fee83b1222e4a89c596f12257bec2a9357c7158e67899bd144",
-    "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
-    "source_fingerprint": "2166419e12245ccdab51cf68b2f3bbac7d11fec00d1d5c0ccaf9654921395e4a",
+    "output_fingerprint": "142b13111755f26c979050a45c70bfd042085bf75f7479a51a46651d58ab0116",
+    "source_commit": "3eb17a8397ef9bc05540849f36f0950376e3a900",
+    "source_fingerprint": "aaf2ff8d740ff7571479b7542b7b1787dfeabee6e3dd3ef8486ef2da4e7e8db5",
     "source_id": "cd7ae3b6237a9aa940d0a575bc2f49dd1751e2e4:problems/matching_sets/biotechnology/transgenic_crop_regulators.yml",
     "source_path": "problems/matching_sets/biotechnology/transgenic_crop_regulators.yml",
-    "source_updated": "2026-11-17"
+    "source_updated": "2026-12-15"
   },
   "biotechnology/topic06/bbq-generic_drug_exposure_ranges-MC-questions.txt": {
-    "output_fingerprint": "306323c681b0c0623940450fa5b5fc125c927c1d8155c000be036206d4a2646b",
+    "output_fingerprint": "c7b06a8c025f11d5a66edb32dd62fed2eaca25f28113872f2e2830993f0a674e",
     "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
     "source_fingerprint": "55d12ea746ae5b34a57000d123e8e7a2f9c719b42f3354865df65223409c77bb",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/biotechnology-problems/generic_drug_exposure_ranges.py",
@@ -2072,7 +2072,7 @@
     "source_updated": "2026-11-17"
   },
   "biotechnology/topic06/bbq-pfas_filter_fate-MC-questions.txt": {
-    "output_fingerprint": "f748eaf90573dc5d069055a11fdd8ae41724145a99a55a517203f30ba84e7883",
+    "output_fingerprint": "d9daa8be3e1d327b3679f3cc35e10702a78eba4286f079ffd004474919802b2f",
     "source_commit": "8eedebe0f11f525cab3f7d270c957796ac7d96ad",
     "source_fingerprint": "1125663afb2637a6b68b34ed62010c57e96ad98ae6e936489758e2fca681f119",
     "source_id": "8eedebe0f11f525cab3f7d270c957796ac7d96ad:problems/biotechnology-problems/pfas_filter_fate.py",
@@ -2080,7 +2080,7 @@
     "source_updated": "2026-11-17"
   },
   "biotechnology/topic07/bbq-MATCH-theranos_people-questions.txt": {
-    "output_fingerprint": "fd48b35d8ba501f010861477ba8397d4bbac37448d334b443b1302f6c8e175e8",
+    "output_fingerprint": "93863dcf5f92f3a53faee10e6bd39aa86525dfbab56866f7b492453e1bdf6bb7",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "a134f468cc95d3c9b451eacbb9770ba63b9a0571e73e01894eade57f300cd4fc",
     "source_id": "619ecb0958b26e007ad89abd6dc145b290f7984c:matching_sets/theranos_people.yml",
@@ -2088,7 +2088,7 @@
     "source_updated": "2026-11-09"
   },
   "biotechnology/topic07/bbq-WOMC-theranos_people-questions.txt": {
-    "output_fingerprint": "c8fc7bd0c4d050a6d55914d54c0c0d54f51686c90407c9975226e837de752c84",
+    "output_fingerprint": "7be576fe810da4490a08bb638fe6aec27428e884421b6b408c0c5c89dc3a4502",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "a134f468cc95d3c9b451eacbb9770ba63b9a0571e73e01894eade57f300cd4fc",
     "source_id": "619ecb0958b26e007ad89abd6dc145b290f7984c:matching_sets/theranos_people.yml",

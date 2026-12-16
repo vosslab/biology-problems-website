@@ -1,11 +1,11 @@
 ## DESCRIPTION
-## Select the nucleic-acid medicine that corresponds to the given description.
+## Select the nucleic-acid medicine that corresponds to the given description of a medicine function.
 ## ENDDESCRIPTION
-## KEYWORDS('nucleic-acid medicines','nucleic-acid medicines','descriptions','which one','multiple choice')
+## KEYWORDS('nucleic-acid medicines','nucleic-acid medicines','descriptions of medicine functions','which one','multiple choice')
 ## DBsubject('Biotechnology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-12-06')
+## Date('2026-12-16')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -31,7 +31,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>gives cells a message they can read to make a protein</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -44,7 +44,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>carries an instruction that cells can use for a short time to make a protein</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -57,7 +57,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>gives ribosomes a template for making a useful protein</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -70,7 +70,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>lets a cell make a missing protein for a short time without changing its DNA</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -83,7 +83,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>is the RNA that the cell translates to make the protein it needs</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -96,7 +96,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can use one of its two short RNA strands to guide a protein to a matching message</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -109,7 +109,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>uses RNA interference to help a cell break down one kind of messenger RNA</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -122,7 +122,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>one strand of the RNA pair matches the message the cell will break down</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -135,7 +135,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can lower the amount of a harmful protein by using RNA interference to destroy its message</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -148,7 +148,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>has two RNA strands at first, but only one guides the search for the matching message</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -161,7 +161,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can bind RNA and change which exons stay in the message</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -174,7 +174,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can stick to a matching part of RNA and change how the cell splices it</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -187,7 +187,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can bind RNA before splicing so the cell makes a different version of the message</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -200,7 +200,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can help a cell keep or skip an exon without changing its DNA</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -213,7 +213,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can cover up a splice site by pairing with part of the RNA message</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -226,7 +226,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>is a piece of DNA or RNA that folds into a shape that binds a target molecule</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -239,7 +239,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>uses the shape it folds into to stick to a protein or another target</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -252,7 +252,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>is a short piece of DNA or RNA chosen because it binds a target</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -265,7 +265,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can guide a drug to a target by folding into a shape that binds it</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -278,7 +278,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>uses its folded shape to bind a molecule without cutting it</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -291,7 +291,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can stick to a molecule on the surface of a cell using its folded shape</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -304,7 +304,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>is RNA that speeds up a chemical reaction</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -317,7 +317,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>can bind another RNA and cut it without needing a protein to do the cutting</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -330,7 +330,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>acts like an enzyme even though it is made of RNA</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -343,7 +343,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>folds into a shape that helps a chemical reaction take place</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',
@@ -356,7 +356,7 @@ $showPartialCorrectAnswers = 0;
   {
     'item_name' => '<strong>is a piece of RNA that can act as a tool for cutting another RNA</strong>',
     'plural_choice' => 'nucleic-acid medicines',
-    'singular_item' => 'description',
+    'singular_item' => 'description of a medicine function',
     'choices' => [
       '<span style="color: #cc0066; font-weight:700;">mRNA</span>',
       '<span style="color: #003fff; font-weight:700;">siRNA</span>',

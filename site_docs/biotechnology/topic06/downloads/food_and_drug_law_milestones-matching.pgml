@@ -1,11 +1,11 @@
 ## DESCRIPTION
-## Match each of the following food and drug laws with their corresponding examples.
+## Match each of the following food and drug laws with their corresponding descriptions of changes introduced by laws.
 ## ENDDESCRIPTION
-## KEYWORDS('food and drug laws','food and drug laws','examples')
+## KEYWORDS('food and drug laws','food and drug laws','descriptions of changes introduced by laws')
 ## DBsubject('Biotechnology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-12-06')
+## Date('2026-12-16')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -162,7 +162,7 @@ HEADER_TEXT(<<END_STYLE);
 </style>
 END_STYLE
 
-$question_text = 'Match each law with the change it introduced.';
+$question_text = 'Match each of the following food and drug laws with their corresponding descriptions of changes introduced by laws.';
 $note_text = 'Note: Each choice will be used exactly once.';
 
 BEGIN_PGML

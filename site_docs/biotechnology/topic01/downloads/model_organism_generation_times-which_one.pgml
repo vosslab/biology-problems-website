@@ -5,7 +5,7 @@
 ## DBsubject('Biotechnology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-12-06')
+## Date('2026-12-16')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -34,7 +34,7 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'approximate generation time',
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Escherichia coli</span>',
-      '<span style="color: #a719db; font-weight:700;">Drosophila melanogaster</span>',
+      '<span style="color: #076dad; font-weight:700;">Caenorhabditis elegans</span>',
       '<span style="color: #c80085; font-weight:700;">Mus musculus</span>',
     ],
     'correct' => '<span style="color: #935d00; font-weight:700;">Escherichia coli</span>',
@@ -45,7 +45,7 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'approximate generation time',
     'choices' => [
       '<span style="color: #935d00; font-weight:700;">Escherichia coli</span>',
-      '<span style="color: #076dad; font-weight:700;">Caenorhabditis elegans</span>',
+      '<span style="color: #a719db; font-weight:700;">Drosophila melanogaster</span>',
       '<span style="color: #c80085; font-weight:700;">Mus musculus</span>',
     ],
     'correct' => '<span style="color: #935d00; font-weight:700;">Escherichia coli</span>',
@@ -77,7 +77,7 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'model organisms',
     'singular_item' => 'approximate generation time',
     'choices' => [
-      '<span style="color: #935d00; font-weight:700;">Escherichia coli</span>',
+      '<span style="color: #007a00; font-weight:700;">Saccharomyces cerevisiae</span>',
       '<span style="color: #076dad; font-weight:700;">Caenorhabditis elegans</span>',
       '<span style="color: #c80085; font-weight:700;">Mus musculus</span>',
     ],
@@ -99,7 +99,7 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'model organisms',
     'singular_item' => 'approximate generation time',
     'choices' => [
-      '<span style="color: #007a00; font-weight:700;">Saccharomyces cerevisiae</span>',
+      '<span style="color: #935d00; font-weight:700;">Escherichia coli</span>',
       '<span style="color: #a719db; font-weight:700;">Drosophila melanogaster</span>',
       '<span style="color: #c80085; font-weight:700;">Mus musculus</span>',
     ],
@@ -122,7 +122,7 @@ $showPartialCorrectAnswers = 0;
     'singular_item' => 'approximate generation time',
     'choices' => [
       '<span style="color: #007a00; font-weight:700;">Saccharomyces cerevisiae</span>',
-      '<span style="color: #a719db; font-weight:700;">Drosophila melanogaster</span>',
+      '<span style="color: #076dad; font-weight:700;">Caenorhabditis elegans</span>',
       '<span style="color: #c80085; font-weight:700;">Mus musculus</span>',
     ],
     'correct' => '<span style="color: #c80085; font-weight:700;">Mus musculus</span>',
@@ -132,8 +132,8 @@ $showPartialCorrectAnswers = 0;
     'plural_choice' => 'model organisms',
     'singular_item' => 'approximate generation time',
     'choices' => [
-      '<span style="color: #007a00; font-weight:700;">Saccharomyces cerevisiae</span>',
-      '<span style="color: #076dad; font-weight:700;">Caenorhabditis elegans</span>',
+      '<span style="color: #935d00; font-weight:700;">Escherichia coli</span>',
+      '<span style="color: #a719db; font-weight:700;">Drosophila melanogaster</span>',
       '<span style="color: #c80085; font-weight:700;">Mus musculus</span>',
     ],
     'correct' => '<span style="color: #c80085; font-weight:700;">Mus musculus</span>',

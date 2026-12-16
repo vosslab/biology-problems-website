@@ -5,7 +5,7 @@
 ## DBsubject('Biotechnology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-12-06')
+## Date('2026-12-16')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -154,7 +154,7 @@ HEADER_TEXT(<<END_STYLE);
 </style>
 END_STYLE
 
-$question_text = 'Match each agreement with an example.';
+$question_text = 'Match each of the following kinds of agreement with their corresponding examples.';
 $note_text = 'Note: Each choice will be used exactly once.';
 
 BEGIN_PGML

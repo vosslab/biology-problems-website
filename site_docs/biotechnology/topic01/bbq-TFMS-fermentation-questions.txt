@@ -1,50 +1,50 @@
-MC	<p>3e92_0112</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	creme fraiche	Incorrect	sour cream	Incorrect	grape jelly	Correct	cultured cottage cheese	Incorrect	vinegar	Incorrect
-MC	<p>645a_a3de</p> Which one of the following is fermented?	coconut water	Incorrect	cultured cottage cheese	Correct	tortilla chips	Incorrect	cucumber salad	Incorrect	half-and-half	Incorrect
-MC	<p>3e92_49b8</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	parmesan cheese	Incorrect	sauerkraut	Incorrect	sake	Incorrect	Double India Pale Ale	Incorrect	brown sugar	Correct
-MC	<p>3e92_4a3e</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	cultured buttermilk	Incorrect	maple syrup	Correct	sour cream	Incorrect	baker's yeast bread	Incorrect	hard cider	Incorrect
-MC	<p>645a_3b6a</p> Which one of the following is fermented?	maple syrup	Incorrect	apple cider vinegar	Correct	skim milk	Incorrect	hot cocoa	Incorrect	granola	Incorrect
-MC	<p>645a_ffe3</p> Which one of the following is fermented?	milkshake	Incorrect	vegetable oil	Incorrect	tofu	Incorrect	yellow mustard	Incorrect	leavened bread	Correct
-MC	<p>645a_60cd</p> Which one of the following is fermented?	flour tortilla	Incorrect	mayonnaise	Incorrect	Greek yogurt	Correct	soy milk	Incorrect	whipped cream	Incorrect
-MC	<p>3e92_2de8</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	oat milk	Correct	sauerkraut	Incorrect	cheddar cheese	Incorrect	hard cider	Incorrect	soy sauce	Incorrect
-MC	<p>3e92_363c</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	kombucha	Incorrect	Swiss cheese	Incorrect	lemonade	Correct	fish sauce	Incorrect	lassi	Incorrect
-MC	<p>3e92_ca30</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	sauerkraut	Incorrect	fresh cream	Correct	tempeh	Incorrect	soy sauce	Incorrect	Worcestershire sauce	Incorrect
-MC	<p>645a_2048</p> Which one of the following is fermented?	cola	Incorrect	fruit punch	Incorrect	cultured buttermilk	Correct	granulated sugar	Incorrect	lemon-lime soda	Incorrect
-MC	<p>3e92_4965</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	sake	Incorrect	yogurt	Incorrect	sauerkraut	Incorrect	coffee	Correct	cultured cottage cheese	Incorrect
-MC	<p>3e92_6eb2</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	saltine crackers	Correct	kefir	Incorrect	cultured buttermilk	Incorrect	sauerkraut	Incorrect	ale	Incorrect
-MC	<p>3e92_b029</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	creme fraiche	Incorrect	doenjang	Incorrect	skim milk	Correct	kimchi	Incorrect	fish sauce	Incorrect
-MC	<p>3e92_6b55</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	kimchi	Incorrect	salami	Incorrect	spaghetti	Correct	Worcestershire sauce	Incorrect	Greek yogurt	Incorrect
-MC	<p>3e92_f5ff</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	sour cream	Incorrect	tempeh	Incorrect	gochujang	Incorrect	sugar cookies	Correct	doenjang	Incorrect
-MC	<p>645a_c943</p> Which one of the following is fermented?	tofu	Incorrect	fish sauce	Correct	pancakes	Incorrect	fruit punch	Incorrect	coconut water	Incorrect
-MC	<p>3e92_c716</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	kimchi	Incorrect	tempeh	Incorrect	Worcestershire sauce	Incorrect	chocolate milk	Correct	cheddar cheese	Incorrect
-MC	<p>3e92_80f3</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	tempeh	Incorrect	kimchi	Incorrect	hard cider	Incorrect	blue cheese	Incorrect	brewed coffee	Correct
-MC	<p>3e92_2edd</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	doenjang	Incorrect	sake	Incorrect	half-and-half	Correct	cultured buttermilk	Incorrect	summer sausage	Incorrect
-MC	<p>3e92_2312</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	natto	Incorrect	sourdough bread	Incorrect	hard cider	Incorrect	apple cider vinegar	Incorrect	cranberry juice	Correct
-MC	<p>645a_0f72</p> Which one of the following is fermented?	soy milk	Incorrect	vegetable oil	Incorrect	corn tortilla	Incorrect	maple syrup	Incorrect	wine	Correct
-MC	<p>3e92_016a</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	gochujang	Incorrect	kimchi	Incorrect	fish sauce	Incorrect	kombucha	Incorrect	baking-powder biscuits	Correct
-MC	<p>645a_3c40</p> Which one of the following is fermented?	ale	Correct	whole milk	Incorrect	peanut butter	Incorrect	root beer	Incorrect	honey	Incorrect
-MC	<p>3e92_e23b</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	soy sauce	Incorrect	skyr	Incorrect	ale	Incorrect	gochujang	Incorrect	cola	Correct
-MC	<p>3e92_7528</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	kombucha	Incorrect	red wine	Incorrect	sake	Incorrect	hard cider	Incorrect	maple syrup	Correct
-MC	<p>3e92_508b</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	salami	Incorrect	hard cider	Incorrect	mead	Incorrect	sour cream	Incorrect	limeade	Correct
-MC	<p>645a_9e66</p> Which one of the following is fermented?	sake	Correct	spaghetti	Incorrect	iced coffee	Incorrect	orange soda	Incorrect	canola oil	Incorrect
-MC	<p>645a_733e</p> Which one of the following is fermented?	edamame	Incorrect	baking-soda bread	Incorrect	blue cheese	Correct	sparkling water	Incorrect	corn syrup	Incorrect
-MC	<p>645a_202f</p> Which one of the following is fermented?	ketchup	Incorrect	oat milk	Incorrect	corn tortilla	Incorrect	lemonade	Incorrect	kefir	Correct
-MC	<p>3e92_83ec</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	vegetable oil	Correct	sake	Incorrect	summer sausage	Incorrect	balsamic vinegar	Incorrect	yogurt	Incorrect
-MC	<p>3e92_b923</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	summer sausage	Incorrect	sour cream	Incorrect	spaghetti	Correct	cultured cottage cheese	Incorrect	creme fraiche	Incorrect
-MC	<p>3e92_1dd3</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	kefir	Incorrect	sake	Incorrect	canola oil	Correct	hard cider	Incorrect	fish sauce	Incorrect
-MC	<p>645a_fb8e</p> Which one of the following is fermented?	coconut oil	Incorrect	ice cream	Incorrect	lemon-lime soda	Incorrect	probiotic yogurt drink	Correct	club soda	Incorrect
-MC	<p>3e92_56ae</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	gochujang	Incorrect	vinegar	Incorrect	corn tortilla	Correct	sake	Incorrect	doenjang	Incorrect
-MC	<p>645a_eb3b</p> Which one of the following is fermented?	instant oatmeal	Incorrect	vinegar	Correct	ginger ale	Incorrect	strawberry jam	Incorrect	lemon-lime soda	Incorrect
-MC	<p>645a_e998</p> Which one of the following is fermented?	half-and-half	Incorrect	instant oatmeal	Incorrect	yogurt	Correct	beef jerky	Incorrect	corn syrup	Incorrect
-MC	<p>3e92_2b0d</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	tempeh	Incorrect	sour cream	Incorrect	orange soda	Correct	cultured buttermilk	Incorrect	sauerkraut	Incorrect
-MC	<p>3e92_81a4</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	dried pasta	Correct	miso	Incorrect	cultured buttermilk	Incorrect	feta cheese	Incorrect	creme fraiche	Incorrect
-MC	<p>3e92_626e</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	miso	Incorrect	feta cheese	Incorrect	canola oil	Correct	skyr	Incorrect	cheddar cheese	Incorrect
-MC	<p>645a_dbfb</p> Which one of the following is fermented?	cucumber salad	Incorrect	layer cake	Incorrect	rice vinegar	Correct	grape jelly	Incorrect	granulated sugar	Incorrect
-MC	<p>3e92_87a6</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	cheese	Incorrect	kefir	Incorrect	coleslaw	Correct	feta cheese	Incorrect	sake	Incorrect
-MC	<p>3e92_27e2</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	gochujang	Incorrect	lassi	Incorrect	beef jerky	Correct	kefir	Incorrect	kombucha	Incorrect
-MC	<p>645a_4ee0</p> Which one of the following is fermented?	sourdough bread	Correct	orange juice	Incorrect	sugar cookies	Incorrect	hummus	Incorrect	fresh cream	Incorrect
-MC	<p>645a_6cea</p> Which one of the following is fermented?	hot cocoa	Incorrect	fresh soybeans	Incorrect	half-and-half	Incorrect	skyr	Correct	tofu	Incorrect
-MC	<p>3e92_8bad</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	tempeh	Incorrect	creme fraiche	Incorrect	kefir	Incorrect	cultured cottage cheese	Incorrect	whole milk	Correct
-MC	<p>645a_636d</p> Which one of the following is fermented?	french fries	Incorrect	sugar cookies	Incorrect	gochujang	Correct	layer cake	Incorrect	tofu	Incorrect
-MC	<p>645a_60e0</p> Which one of the following is fermented?	kombucha	Correct	granola	Incorrect	chocolate milk	Incorrect	fruit smoothie	Incorrect	orange juice	Incorrect
-MC	<p>3e92_0207</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	creme fraiche	Incorrect	parmesan cheese	Incorrect	doenjang	Incorrect	fresh cabbage	Correct	apple cider vinegar	Incorrect
-MC	<p>3e92_8139</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	gochujang	Incorrect	hard cider	Incorrect	mead	Incorrect	coconut water	Correct	kombucha	Incorrect
+MC	<p>3e92_11a6</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	summer sausage	Incorrect	mead	Incorrect	cultured cottage cheese	Incorrect	vegetable oil	Correct	sourdough bread	Incorrect
+MC	<p>645a_db32</p> Which one of the following is fermented?	paneer	Incorrect	hot cocoa	Incorrect	layer cake	Incorrect	honey	Incorrect	Swiss cheese	Correct
+MC	<p>3e92_2faf</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	skyr	Incorrect	fish sauce	Incorrect	gochujang	Incorrect	fresh cream	Correct	kefir	Incorrect
+MC	<p>3e92_2374</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	tempeh	Incorrect	cheese	Incorrect	soy sauce	Incorrect	fruit smoothie	Correct	sour cream	Incorrect
+MC	<p>3e92_21d7</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	lassi	Incorrect	parmesan cheese	Incorrect	Worcestershire sauce	Incorrect	fresh mozzarella	Correct	fish sauce	Incorrect
+MC	<p>3e92_e339</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	sake	Incorrect	wine	Incorrect	tempeh	Incorrect	sauerkraut	Incorrect	ketchup	Correct
+MC	<p>645a_08db</p> Which one of the following is fermented?	corn syrup	Incorrect	olive oil	Incorrect	milkshake	Incorrect	maple syrup	Incorrect	red wine	Correct
+MC	<p>645a_9ec8</p> Which one of the following is fermented?	tortilla chips	Incorrect	flour tortilla	Incorrect	whole milk	Incorrect	fresh cucumbers	Incorrect	cultured buttermilk	Correct
+MC	<p>645a_cd8f</p> Which one of the following is fermented?	maple syrup	Incorrect	ricotta cheese	Incorrect	fresh mozzarella	Incorrect	cultured cottage cheese	Correct	layer cake	Incorrect
+MC	<p>645a_c6af</p> Which one of the following is fermented?	heavy cream	Incorrect	tofu	Incorrect	summer sausage	Correct	granola	Incorrect	peanut butter	Incorrect
+MC	<p>3e92_241f</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	kefir	Incorrect	apple juice	Correct	white wine	Incorrect	cultured buttermilk	Incorrect	natto	Incorrect
+MC	<p>645a_11d2</p> Which one of the following is fermented?	steamed white rice	Incorrect	tamari	Correct	pita chips	Incorrect	shredded cabbage	Incorrect	vegetable oil	Incorrect
+MC	<p>645a_2edd</p> Which one of the following is fermented?	powdered sugar	Incorrect	kimchi	Correct	oat milk	Incorrect	cola	Incorrect	espresso	Incorrect
+MC	<p>3e92_90c5</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	Worcestershire sauce	Incorrect	tamari	Incorrect	spaghetti	Correct	sauerkraut	Incorrect	bagels	Incorrect
+MC	<p>3e92_1f63</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	gochujang	Incorrect	kombucha	Incorrect	miso	Incorrect	natto	Incorrect	vegetable oil	Correct
+MC	<p>3e92_7780</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	soy sauce	Incorrect	lassi	Incorrect	kefir	Incorrect	fruit punch	Correct	yogurt	Incorrect
+MC	<p>645a_2e30</p> Which one of the following is fermented?	corn syrup	Incorrect	hummus	Incorrect	root beer	Incorrect	tamari	Correct	rice milk	Incorrect
+MC	<p>645a_6fe3</p> Which one of the following is fermented?	table sugar	Incorrect	ginger ale	Incorrect	tofu	Incorrect	Greek yogurt	Correct	corn flakes	Incorrect
+MC	<p>645a_6c16</p> Which one of the following is fermented?	fresh cucumbers	Incorrect	pita chips	Incorrect	fruit smoothie	Incorrect	fish sauce	Correct	malt extract	Incorrect
+MC	<p>3e92_1721</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	yellow mustard	Correct	bagels	Incorrect	doenjang	Incorrect	wine	Incorrect	sour cream	Incorrect
+MC	<p>645a_ca81</p> Which one of the following is fermented?	sauerkraut	Correct	cranberry juice	Incorrect	oat milk	Incorrect	granulated sugar	Incorrect	ginger ale	Incorrect
+MC	<p>645a_c6cf</p> Which one of the following is fermented?	mayonnaise	Incorrect	matzo	Incorrect	limeade	Incorrect	soy milk	Incorrect	pepperoni	Correct
+MC	<p>3e92_a0d4</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	lager	Incorrect	white wine	Incorrect	pepperoni	Incorrect	Worcestershire sauce	Incorrect	mashed potatoes	Correct
+MC	<p>3e92_f359</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	shredded cabbage	Correct	tempeh	Incorrect	sour cream	Incorrect	cultured buttermilk	Incorrect	cultured cottage cheese	Incorrect
+MC	<p>645a_6599</p> Which one of the following is fermented?	fresh milk	Incorrect	margarine	Incorrect	instant oatmeal	Incorrect	Greek yogurt	Correct	corn flakes	Incorrect
+MC	<p>3e92_c7d6</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	kimchi	Incorrect	honey	Correct	kefir	Incorrect	lassi	Incorrect	natto	Incorrect
+MC	<p>3e92_2eb3</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	Yakult	Incorrect	hard cider	Incorrect	Worcestershire sauce	Incorrect	balsamic vinegar	Incorrect	sugar cookies	Correct
+MC	<p>3e92_3399</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	sake	Incorrect	Worcestershire sauce	Incorrect	leavened bread	Incorrect	coconut water	Correct	tamari	Incorrect
+MC	<p>3e92_13fd</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	kefir	Incorrect	fish sauce	Incorrect	doenjang	Incorrect	popcorn	Correct	kimchi	Incorrect
+MC	<p>3e92_bcd4</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	beer	Incorrect	sauerkraut	Incorrect	ginger ale	Correct	gochujang	Incorrect	Yakult	Incorrect
+MC	<p>3e92_0fae</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	soy sauce	Incorrect	kefir	Incorrect	kombucha	Incorrect	creme fraiche	Incorrect	fruit punch	Correct
+MC	<p>3e92_abac</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	ale	Incorrect	yellow mustard	Correct	doenjang	Incorrect	sourdough bread	Incorrect	feta cheese	Incorrect
+MC	<p>3e92_c699</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	orange soda	Correct	miso	Incorrect	Yakult	Incorrect	kimchi	Incorrect	parmesan cheese	Incorrect
+MC	<p>645a_4b53</p> Which one of the following is fermented?	cucumber salad	Incorrect	coconut water	Incorrect	sparkling grape juice	Incorrect	cheese	Correct	chocolate milk	Incorrect
+MC	<p>3e92_0963</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	kimchi	Incorrect	hummus	Correct	natto	Incorrect	feta cheese	Incorrect	sour cream	Incorrect
+MC	<p>3e92_54c8</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	kombucha	Incorrect	milkshake	Correct	bagels	Incorrect	lassi	Incorrect	sake	Incorrect
+MC	<p>645a_a2dd</p> Which one of the following is fermented?	orange soda	Incorrect	margarine	Incorrect	boiled potatoes	Incorrect	instant oatmeal	Incorrect	kefir	Correct
+MC	<p>645a_d94b</p> Which one of the following is fermented?	Greek yogurt	Correct	corn syrup	Incorrect	lemon-lime soda	Incorrect	hummus	Incorrect	orange soda	Incorrect
+MC	<p>3e92_1d08</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	pepperoni	Incorrect	cheese	Incorrect	sourdough bread	Incorrect	corn flakes	Correct	sauerkraut	Incorrect
+MC	<p>3e92_6017</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	mead	Incorrect	leavened bread	Incorrect	white wine	Incorrect	hard cider	Incorrect	pasteurized milk	Correct
+MC	<p>3e92_4be1</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	sauerkraut	Incorrect	ale	Incorrect	sour cream	Incorrect	beef jerky	Correct	balsamic vinegar	Incorrect
+MC	<p>3e92_3f5c</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	matzo	Correct	hard cider	Incorrect	doenjang	Incorrect	tempeh	Incorrect	natto	Incorrect
+MC	<p>645a_4761</p> Which one of the following is fermented?	strawberry jam	Incorrect	ricotta cheese	Incorrect	oat milk	Incorrect	dried pasta	Incorrect	doenjang	Correct
+MC	<p>645a_b5b2</p> Which one of the following is fermented?	sauerkraut	Correct	whipped cream	Incorrect	malt extract	Incorrect	peanut butter	Incorrect	popcorn	Incorrect
+MC	<p>3e92_d4ad</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	doenjang	Incorrect	fruit smoothie	Correct	sauerkraut	Incorrect	kimchi	Incorrect	cheese	Incorrect
+MC	<p>645a_ac23</p> Which one of the following is fermented?	dried pasta	Incorrect	coleslaw	Incorrect	almond milk	Incorrect	margarine	Incorrect	feta cheese	Correct
+MC	<p>3e92_8c29</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	kombucha	Incorrect	fish sauce	Incorrect	hard cider	Incorrect	pita chips	Correct	parmesan cheese	Incorrect
+MC	<p>3e92_b28c</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	probiotic yogurt drink	Incorrect	paneer	Correct	natto	Incorrect	lassi	Incorrect	red wine	Incorrect
+MC	<p>3e92_6428</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	bagels	Incorrect	kombucha	Incorrect	Worcestershire sauce	Incorrect	canola oil	Correct	kefir	Incorrect
+MC	<p>3e92_5b84</p> Which one of the following is<strong> <strong>NOT</strong> </strong>fermented?	yogurt	Incorrect	edamame	Correct	miso	Incorrect	Double India Pale Ale	Incorrect	cultured cottage cheese	Incorrect
