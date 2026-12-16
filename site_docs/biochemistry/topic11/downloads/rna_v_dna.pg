@@ -6,7 +6,7 @@
 ## DBsubject('Molecular Biology')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-12-06')
+## Date('2026-12-16')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -37,12 +37,12 @@ $showPartialCorrectAnswers = 1;
     'thymine in <span style="color: mediumblue; font-weight:700;">DNA</span> takes the place of uracil in <span style="color: #c23500; font-weight:700;">RNA</span>',
   ],
   [
-    'the <span style="color: mediumblue; font-weight:700;">DNA</span> sugar is dexoyribose, <span style="color: #c23500; font-weight:700;">RNA</span> has a different sugar',
+    'the <span style="color: mediumblue; font-weight:700;">DNA</span> sugar is deoxyribose, and <span style="color: #c23500; font-weight:700;">RNA</span> has a different sugar',
     'the <span style="color: #c23500; font-weight:700;">RNA</span> sugar is ribose, <span style="color: mediumblue; font-weight:700;">DNA</span> has a different sugar',
   ],
   [
-    '<span style="color: #c23500; font-weight:700;">RNA</span> nucleotides have a 2&prime; hydroxide (-OH) group, <span style="color: mediumblue; font-weight:700;">DNA</span> does not',
-    '<span style="color: mediumblue; font-weight:700;">DNA</span> nucleotides are missing the 2&prime; hydroxide (-OH) group',
+    '<span style="color: #c23500; font-weight:700;">RNA</span> nucleotides have a 2&prime; hydroxyl (-OH) group, <span style="color: mediumblue; font-weight:700;">DNA</span> does not',
+    '<span style="color: mediumblue; font-weight:700;">DNA</span> nucleotides are missing the 2&prime; hydroxyl (-OH) group',
     '<span style="color: mediumblue; font-weight:700;">DNA</span> contains one less hydroxyl (-OH) group than <span style="color: #c23500; font-weight:700;">RNA</span>',
   ],
   [
@@ -85,10 +85,10 @@ $showPartialCorrectAnswers = 1;
     'the <span style="color: #c23500; font-weight:700;">RNA</span> sugar is deoxyribose, <span style="color: mediumblue; font-weight:700;">DNA</span> has a different sugar',
   ],
   [
-    '<span style="color: mediumblue; font-weight:700;">DNA</span> nucleotides have a 2&prime; hydroxide (-OH) group, <span style="color: #c23500; font-weight:700;">RNA</span> does not',
-    '<span style="color: #c23500; font-weight:700;">RNA</span> nucleotides are missing the 2&prime; hydroxide (-OH) group compared to <span style="color: mediumblue; font-weight:700;">DNA</span>',
-    '<span style="color: #c23500; font-weight:700;">RNA</span> nucleotides have an extra 4&prime; hydroxide (-OH) group, <span style="color: mediumblue; font-weight:700;">DNA</span> does not',
-    '<span style="color: mediumblue; font-weight:700;">DNA</span> nucleotides are missing the 4&prime; hydroxide (-OH) group compared to <span style="color: #c23500; font-weight:700;">RNA</span>',
+    '<span style="color: mediumblue; font-weight:700;">DNA</span> nucleotides have a 2&prime; hydroxyl (-OH) group, <span style="color: #c23500; font-weight:700;">RNA</span> does not',
+    '<span style="color: #c23500; font-weight:700;">RNA</span> nucleotides are missing the 2&prime; hydroxyl (-OH) group compared to <span style="color: mediumblue; font-weight:700;">DNA</span>',
+    '<span style="color: #c23500; font-weight:700;">RNA</span> nucleotides have an extra 4&prime; hydroxyl (-OH) group, <span style="color: mediumblue; font-weight:700;">DNA</span> does not',
+    '<span style="color: mediumblue; font-weight:700;">DNA</span> nucleotides are missing the 4&prime; hydroxyl (-OH) group compared to <span style="color: #c23500; font-weight:700;">RNA</span>',
     '<span style="color: #c23500; font-weight:700;">RNA</span> contains one less hydroxyl (-OH) group than <span style="color: mediumblue; font-weight:700;">DNA</span>',
   ],
   [
