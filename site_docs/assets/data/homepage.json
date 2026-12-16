@@ -4072,7 +4072,7 @@
       "name": "Protein Molecular Weights from SDS-PAGE Band Positions",
       "subject": "Laboratory",
       "topic": "PCR and Electrophoresis",
-      "updated": "2026-12-06",
+      "updated": "2026-12-10",
       "url": "laboratory/topic11/#kaleidoscope_ladder_mapping-button-container"
     },
     {
@@ -4083,7 +4083,7 @@
       "name": "Protein Molecular Weight from an SDS-PAGE Ladder",
       "subject": "Laboratory",
       "topic": "PCR and Electrophoresis",
-      "updated": "2026-09-28",
+      "updated": "2026-12-10",
       "url": "laboratory/topic11/#kaleidoscope_ladder_unknown_band-button-container"
     },
     {
@@ -4094,7 +4094,7 @@
       "name": "Restriction Fragment Sizes from Linear DNA Maps (12 kb, 3 Sites, Isolated Fragment)",
       "subject": "Laboratory",
       "topic": "PCR and Electrophoresis",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "laboratory/topic11/#linear_digest-len_12-sites_3-fragment-button-container"
     },
     {
@@ -6701,10 +6701,17 @@
     },
     {
       "date": "2026-12-10",
+      "name": "Protein Molecular Weights from SDS-PAGE Band Positions",
+      "subject": "Laboratory",
+      "topic": "PCR and Electrophoresis",
+      "url": "laboratory/topic11/#kaleidoscope_ladder_mapping-button-container"
+    },
+    {
+      "date": "2026-12-10",
       "name": "Protein Molecular Weight from an SDS-PAGE Ladder",
-      "subject": "Biotechnology",
-      "topic": "Protein Biotechnology",
-      "url": "biotechnology/topic03/#kaleidoscope_ladder_unknown_band-button-container"
+      "subject": "Laboratory",
+      "topic": "PCR and Electrophoresis",
+      "url": "laboratory/topic11/#kaleidoscope_ladder_unknown_band-button-container"
     },
     {
       "date": "2026-12-10",
@@ -6915,13 +6922,6 @@
       "subject": "Biochemistry",
       "topic": "Protein Purification",
       "url": "biochemistry/topic05/#isoelectric_one_protein-button-container"
-    },
-    {
-      "date": "2026-12-06",
-      "name": "Protein Molecular Weights from SDS-PAGE Band Positions",
-      "subject": "Laboratory",
-      "topic": "PCR and Electrophoresis",
-      "url": "laboratory/topic11/#kaleidoscope_ladder_mapping-button-container"
     },
     {
       "date": "2026-12-06",
