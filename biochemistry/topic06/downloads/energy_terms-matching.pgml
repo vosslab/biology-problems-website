@@ -5,7 +5,7 @@
 ## DBsubject('Biochemistry')
 ## DBchapter('')
 ## DBsection('')
-## Date('2026-12-06')
+## Date('2026-12-16')
 ## Author('Neil R. Voss')
 ## Institution('Roosevelt University')
 
@@ -156,7 +156,7 @@ HEADER_TEXT(<<END_STYLE);
 </style>
 END_STYLE
 
-$question_text = 'Match each energy requirement category with its corresponding energy term.';
+$question_text = 'Match each of the following energy requirement categories with their corresponding energy terms.';
 $note_text = 'Note: Each choice will be used exactly once.';
 
 BEGIN_PGML
