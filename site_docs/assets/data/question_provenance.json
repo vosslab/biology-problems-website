@@ -3960,7 +3960,7 @@
     "source_updated": "2026-01-19"
   },
   "molecular_biology/topic02/bbq-TFMS-dna_structure-questions.txt": {
-    "output_fingerprint": "e0134c61c7ec20afcd950b104bac1bddfd901bc8c842d41a5d36e3c9778ed66d",
+    "output_fingerprint": "20fb034604fb449dd3d974fcee4c571438b1683f842667db462ca0f9be4ea253",
     "source_commit": "37b159a85e3857afc98bf085e1cf3f85b824e472",
     "source_fingerprint": "493b898eabdba0ba1e4878028c73e810e50b2718b1a00c0d727701c009c58085",
     "source_id": "fbeffe6d545441f82f4ff58474a22f7e6bb03b6e:multiple_choice_statements/dna_structure.yml",
@@ -3968,7 +3968,7 @@
     "source_updated": "2026-01-23"
   },
   "molecular_biology/topic02/bbq-TFMS-melting_Tm_type_1-questions.txt": {
-    "output_fingerprint": "6471606b29f9eecec45e443e5c981ffa3281644deafa36488e0c5fd4bb323341",
+    "output_fingerprint": "ce69b10743a19dcc1dbbdeefe50fd18e02a050b8e56f7df9edebdca8a4e6abe1",
     "source_commit": "c6d43baa448e66e3d04bd4aea7bf7b97081b3e1f",
     "source_fingerprint": "bff062d9f535dbd6a30d62e5b6f2332526ef1c4005d5bb57eaecb95490f16626",
     "source_id": "9c93364910e7de4d382e266b5d5dfd6f373e3709:multiple_choice_statements/melting_Tm.yml",
@@ -3976,7 +3976,7 @@
     "source_updated": "2026-04-23"
   },
   "molecular_biology/topic02/bbq-TFMS-melting_Tm_type_2a-questions.txt": {
-    "output_fingerprint": "7653e99523f22c99ee951ae65e67e958bd5555822e145730c594a432a952b264",
+    "output_fingerprint": "817a5114a43a6da0e42e5d95a85126b3d3fae803b217458b6f18807621a2f900",
     "source_commit": "c6d43baa448e66e3d04bd4aea7bf7b97081b3e1f",
     "source_fingerprint": "233773de2ca5b445c0eabb05541068a8f37a193c46e9f40d70b42cfb95b5712d",
     "source_id": "9c93364910e7de4d382e266b5d5dfd6f373e3709:multiple_choice_statements/melting_Tm_type_2a.yml",
@@ -3984,7 +3984,7 @@
     "source_updated": "2026-04-23"
   },
   "molecular_biology/topic02/bbq-TFMS-melting_Tm_type_2b-questions.txt": {
-    "output_fingerprint": "e4434d4f5a3e2a829820f4799c7b4455a92935f530ffeaafefb2b08072e9e3ed",
+    "output_fingerprint": "9ea1db3a04c232451b0079d4f16a3f1240252bc2c2015d195767b2c844e17976",
     "source_commit": "c6d43baa448e66e3d04bd4aea7bf7b97081b3e1f",
     "source_fingerprint": "244067f12cd5df96ad8987d708a61e4a6da771eb462f9de691978b79155f64ea",
     "source_id": "9c93364910e7de4d382e266b5d5dfd6f373e3709:multiple_choice_statements/melting_Tm_type_2b.yml",
@@ -3992,7 +3992,7 @@
     "source_updated": "2026-04-23"
   },
   "molecular_biology/topic02/bbq-TFMS-nucleotide_components-questions.txt": {
-    "output_fingerprint": "255d263afbcb2a6f4cd899651ed35ad824e0ecfecb39eb43f4204721c795e436",
+    "output_fingerprint": "9d0f08a797de16830974443e074c438f489bed03333cae3b646a9f6a7463090c",
     "source_commit": "3dbf5745973d46b40629c35bd69f0587bddb45f6",
     "source_fingerprint": "790f345e9c258d22a7caed25a8e99cf456da41a43b8330f928222fa34dbdbbaa",
     "source_id": "32404819ca3d428f7d266605e1f82b309b4ff75d:multiple_choice_statements/nucleotide_components.yml",
@@ -4000,7 +4000,7 @@
     "source_updated": "2026-09-23"
   },
   "molecular_biology/topic02/bbq-TFMS-rna_v_dna-biol_301-questions.txt": {
-    "output_fingerprint": "50603c64c19df88c3a0dcb60ff2fc0912da019cd90cffbc31124587896ac06b7",
+    "output_fingerprint": "d6d925a1cb79cc1a83dc9ebee5e9fc7b7dca0d565e5e51bf9988db1b917ce383",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "e9b660eee5cfdc95b781f53082c9f90fb32882cc5ee6c315f3445f581699d25b",
     "source_id": "fbeffe6d545441f82f4ff58474a22f7e6bb03b6e:multiple_choice_statements/rna_v_dna.yml",
@@ -4008,31 +4008,31 @@
     "source_updated": "2026-11-09"
   },
   "molecular_biology/topic02/bbq-TFMS-rna_v_dna-questions.txt": {
-    "output_fingerprint": "7cbbecd80df4bcd5dcad3d989f57d325e192505a4722a4dbcab0f64c52f905b8",
-    "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
-    "source_fingerprint": "4abdd826113d0999f9d9d33b2cc6a4b89dc70f33ae05d4928ad24dbdd7c37987",
+    "output_fingerprint": "b56ea1e3f43d6beb58b0257af50a89e1f519b63c422c87258b66b85ddd8e3ac3",
+    "source_commit": "2d654ac31377b74b860fae2c389af1dba5d083a5",
+    "source_fingerprint": "fa1fe14beff6b928dc2275d629ebd98f5c067e1f0eeeac360f4e4453a1980ed3",
     "source_id": "fbeffe6d545441f82f4ff58474a22f7e6bb03b6e:multiple_choice_statements/rna_v_dna.yml",
     "source_path": "problems/multiple_choice_statements/biochemistry/rna_v_dna.yml",
-    "source_updated": "2026-11-09"
+    "source_updated": "2026-12-09"
   },
   "molecular_biology/topic02/bbq-chargaff_dna_percent-5_choices-questions.txt": {
-    "output_fingerprint": "d572393460ffe344ba7346ae1d1c29557743979ce04f7cc2ad7c0c75c75fdff0",
-    "source_commit": "6c513cc834dd2a352c94bde086e1a6389e2aaf58",
-    "source_fingerprint": "d4526251151e106c54d43d828ba84401fe97b8f7b2ddc369a5e8e534265294fd",
+    "output_fingerprint": "fef1ddeac0b5c2f2514df6babccfc08a7817793adc98e0181e6c3bf415e4bdd3",
+    "source_commit": "bc7a527c5f1f5b2feaa156cf84c5c0cfcb40ecbc",
+    "source_fingerprint": "665ac89e6dda77305795e1ad24133ea4ec569bf2f6d82f2c0b37ec0170bb2ad8",
     "source_id": "1cb7860dfe344cdb19dffb9e52411d3a6ef1063c:dna_percent.py",
     "source_path": "problems/molecular_biology-problems/chargaff_dna_percent.py",
-    "source_updated": "2026-12-06"
+    "source_updated": "2026-12-09"
   },
   "molecular_biology/topic02/bbq-complementary_sequences-mc-directionless-questions.txt": {
-    "output_fingerprint": "b53cf42dda8d38f504c0a6a29a67d04df679375efca72d0f4a8b56d16502e6b5",
-    "source_commit": "b3107fada391e20de5d407f24d0994bfd39b3476",
-    "source_fingerprint": "d4bbb59a1b1ef48b853400e7a2de6f6f234162307cd247f45921ccdca13320eb",
+    "output_fingerprint": "08783e3dbb0373147a6f15dfd7e246155cc2aa732d7a7abf3b4decd0e7e79a10",
+    "source_commit": "05f64ffcb44bc0b210dcb8baad8a03846a2b046a",
+    "source_fingerprint": "a609939c4861816de3da36e139fa1150ac633f58ac99afea0ddaf9ef9aa47619",
     "source_id": "198f957169e96c57c82dc847ec2e336464bdca61:molecular_biology-problems/complementary_sequences.py",
     "source_path": "problems/molecular_biology-problems/complementary_sequences.py",
-    "source_updated": "2026-12-06"
+    "source_updated": "2026-12-15"
   },
   "molecular_biology/topic02/bbq-dna_melting_temp-len_12-questions.txt": {
-    "output_fingerprint": "4bae8890c2963633ae0736228ce84eef5d6c3bc484a78921863877012b07ce43",
+    "output_fingerprint": "5835d9f4e80168279e993137958be50899e5c66f78cdb38670b309f64bcd62ab",
     "source_commit": "4e164afa7d2934c4eaeb7ed0a387d5f12a57a834",
     "source_fingerprint": "af31e13d57189af2a0ee5c14addafb7da40166490331ace040d072c33a9341da",
     "source_id": "21799f90519a2ed3ca205bad6fed1ae086afac75:molecular_biology-problems/dna_melting_temp.py",
@@ -4040,7 +4040,7 @@
     "source_updated": "2026-07-12"
   },
   "molecular_biology/topic04/bbq-amplicon_copies-questions.txt": {
-    "output_fingerprint": "b1519634c2339b6c4d293f96b1bf22576035bb871a92bd1114e2080a1fb647a1",
+    "output_fingerprint": "5aa3efd2e5a14024a509777922cfaef42fe958aa02746a5aae70dc029ef20716",
     "source_commit": "66d7ccf9ca42ada75afac9d36abb7fffa492b2d3",
     "source_fingerprint": "67b1aa5de82d33e97d7e8d6de664effbf96843d1cf03246e47d0e8b05e0bd02c",
     "source_id": "5490bc5e5b1e3a24805b1715922fe5979a31b1e1:amplicon_copies.py",
@@ -4048,7 +4048,7 @@
     "source_updated": "2026-09-30"
   },
   "molecular_biology/topic04/bbq-dna_gel-closest_farthest_MC-questions.txt": {
-    "output_fingerprint": "3fbb544e38cdb379197c0b84d2175416d1f569fd4ebe40c3026237974b839dc9",
+    "output_fingerprint": "a20a50a8387e24d87a3920ee2fb328adb9257149a4769b6a41822e8954517072",
     "source_commit": "14228a34abddf89f967e018d51fad808ee55e8fa",
     "source_fingerprint": "97ca7c99cbbbb586126de9125a16b5a2df58bac93b900347b9d920e5e17c481a",
     "source_id": "06da2314607c27e72ff7e195ffe842f1d06557ae:simple_dna_gel_migration.py",
@@ -4056,7 +4056,7 @@
     "source_updated": "2026-01-19"
   },
   "molecular_biology/topic04/bbq-dna_gel-estimate_size-MC_or_NUM-num-questions.txt": {
-    "output_fingerprint": "9d939f2270058594add4a21873c02d8373e9ff5a7a075a247c3f02c01c0f8976",
+    "output_fingerprint": "c4528eee5e7330c71e33918165c8f23955bb8e2ddcb5887980c746bab9ed827b",
     "source_commit": "b3107fada391e20de5d407f24d0994bfd39b3476",
     "source_fingerprint": "6c5e6729b2691ecba9c94959e36bea94c485f0e3d268df89632b875064e8972e",
     "source_id": "3e07e65d2359ea5fdca01a7afff12daad54f0a43:gel_migration.py",
@@ -4064,7 +4064,7 @@
     "source_updated": "2026-12-06"
   },
   "molecular_biology/topic04/bbq-inverse_pcr_design-len_15-questions.txt": {
-    "output_fingerprint": "d9f4852ab66da80c8a5f1254dfc1befc004fbc7d45cccffee5f97647a682e006",
+    "output_fingerprint": "1ce967491bff8d8eafacf3e2e743953d5663b81523f7e5e9250667d32d3cc9b7",
     "source_commit": "14228a34abddf89f967e018d51fad808ee55e8fa",
     "source_fingerprint": "0d040158688db7c22ff238580e84f073e40c4954cad68c406f4febd498c4c9d7",
     "source_id": "0cf277d53870485b50cadfe3bab314e522aaca5a:pcr_design.py",
@@ -4072,15 +4072,15 @@
     "source_updated": "2026-01-19"
   },
   "molecular_biology/topic04/bbq-linear_digest-len_12-sites_3-fragment-questions.txt": {
-    "output_fingerprint": "969821435786cce9e739ad576308e90982927579cfd2a9c3b029a6ecc18c312c",
-    "source_commit": "b3107fada391e20de5d407f24d0994bfd39b3476",
-    "source_fingerprint": "da4ae30aac06dbe15f10905f6d4f4ed85bcbe39c749fc09afe7597d1ddfc7d4d",
+    "output_fingerprint": "047ffb3c21db3c152797f5f92bec8746a2728e8a166d79a2614adca4ecc19161",
+    "source_commit": "bcd278c57633ae1e4eaea8f3de6fa4af1f03e606",
+    "source_fingerprint": "2251d7fc42236169694549a055716146891f01581e08a297c8a7519f6f2023c8",
     "source_id": "08c17b9a7ffa765036f8c5b7e2e71c17330d9907:linear_digest.py",
     "source_path": "problems/molecular_biology-problems/restriction_enzymes/linear_digest.py",
-    "source_updated": "2026-12-06"
+    "source_updated": "2026-12-15"
   },
   "molecular_biology/topic04/bbq-nested_pcr_design-len_24-questions.txt": {
-    "output_fingerprint": "4fb2168ca529f4fac7b3564cff3932367107302817979eb4a35bfb67890b7487",
+    "output_fingerprint": "a2ba3bc071e359a5f7eef4c5b2f37910697b2eea68370a583c91cbf5f6f26605",
     "source_commit": "14228a34abddf89f967e018d51fad808ee55e8fa",
     "source_fingerprint": "6a7788da39b0df6c5584c5e747a9340584e016c9d3a99af97521056be582ffdc",
     "source_id": "0cf277d53870485b50cadfe3bab314e522aaca5a:pcr_design.py",
@@ -4088,7 +4088,7 @@
     "source_updated": "2026-01-19"
   },
   "molecular_biology/topic04/bbq-overhang_sequence-mc-questions.txt": {
-    "output_fingerprint": "735d596243ffb77dfc9767f2a313dd65300f2d3d0589d7f5b42811821d6a81fc",
+    "output_fingerprint": "ef9bdebc63438ee0b9b1afe238007ddc8d4774c9c54683dc73adfb6c709c3fd2",
     "source_commit": "6c513cc834dd2a352c94bde086e1a6389e2aaf58",
     "source_fingerprint": "c5fe724a1f63bc42a6b630eb617749d04aa218ca1361d7d8fb3df1c2e1c5468f",
     "source_id": "7c5c1f653c0e2db9957e81add1f249e1812ad1ef:overhang_from_restriction.py",
@@ -4096,7 +4096,7 @@
     "source_updated": "2026-12-06"
   },
   "molecular_biology/topic04/bbq-overhang_type-5_3_blunt-questions.txt": {
-    "output_fingerprint": "657cb553c0418b1a7b72ccbebcaa7ab390815f307fbe948153cd971caa36da7f",
+    "output_fingerprint": "f117b4416f86eaca4ab67b2a7412b3449fc50b6cc5de9fdf2bf80ad1c921389a",
     "source_commit": "b3107fada391e20de5d407f24d0994bfd39b3476",
     "source_fingerprint": "2972fd71bc1a7014c0a3143ddada7dffac2e915709b503a65fd3d21bdbfcb9e8",
     "source_id": "7c5c1f653c0e2db9957e81add1f249e1812ad1ef:overhang_type.py",
@@ -4104,7 +4104,7 @@
     "source_updated": "2026-12-06"
   },
   "molecular_biology/topic04/bbq-palindrome_sequence_match-questions.txt": {
-    "output_fingerprint": "71cc7bd5ead6032e906a32b838d60e2a1550d2f5463b91266f1e9b5ef4c982e5",
+    "output_fingerprint": "afcc2929b04f74b411f9e996862320713cc95bf1f6e7f9c61d050515bbbeaeb8",
     "source_commit": "14228a34abddf89f967e018d51fad808ee55e8fa",
     "source_fingerprint": "b0c96a3dee81d0d20478bd377ca098a550d22543c57e0a159db6170cc1dc4320",
     "source_id": "e3bc01df2f37207e7f62eeba18de594123f49be2:palindrome.py",
@@ -4112,7 +4112,7 @@
     "source_updated": "2026-01-19"
   },
   "molecular_biology/topic04/bbq-pcr_design-36_bp-9_primer-questions.txt": {
-    "output_fingerprint": "2ed2879d86eaf8465c723a2247bee6230905f6b6507267b1c0f4b637832793e2",
+    "output_fingerprint": "75d4f3068bef443438621269c6fcca030eb17724abc6f63c3ad353d1937936ff",
     "source_commit": "14228a34abddf89f967e018d51fad808ee55e8fa",
     "source_fingerprint": "593ba51760332d7bb16c5f519ad72713f6d55fbf861d2bcbf2ab6a50fc96a11c",
     "source_id": "0cf277d53870485b50cadfe3bab314e522aaca5a:pcr_design.py",
@@ -4120,7 +4120,7 @@
     "source_updated": "2026-01-19"
   },
   "molecular_biology/topic05/bbq-RT-qPCR-questions.txt": {
-    "output_fingerprint": "7ff030adce2f29cf37b2d25e87bd618c0ff7484d76636bd664d44033d2b0622a",
+    "output_fingerprint": "3db5103b747bb53a566f536402ef0d573248fadbb4f81f304ffe9ff7f5a64406",
     "source_commit": "6c513cc834dd2a352c94bde086e1a6389e2aaf58",
     "source_fingerprint": "ee7b24555f1922466b8bc9a8c472c678ce26a41ac632df03f642286c69cb82d0",
     "source_id": "2488873bd4502f1ae151512dd63f507d9439c06c:molecular_biology-problems/RT-qPCR.py",
@@ -4128,7 +4128,7 @@
     "source_updated": "2026-12-06"
   },
   "molecular_biology/topic05/bbq-TFMS-long_run_pcr-questions.txt": {
-    "output_fingerprint": "f657cacb7b9587398e80fbf03b331c89bd9de824b8541fcb207e181ea5c55a09",
+    "output_fingerprint": "9ca60eb633a07c7825dcdf4948f50243f11bfc3ba7ea0d34c1a6c8b88878ad60",
     "source_commit": "37b159a85e3857afc98bf085e1cf3f85b824e472",
     "source_fingerprint": "737af01bc88020b049d242d0afb23fef123357767f3005a0a3c17d54558bfdba",
     "source_id": "2b842d6361c9059aff7e22ab265c09d7d1fe31ff:multiple_choice_statements/long_run_pcr.yml",
@@ -4136,7 +4136,7 @@
     "source_updated": "2026-01-23"
   },
   "molecular_biology/topic05/bbq-TFMS-pcr_components-questions.txt": {
-    "output_fingerprint": "3af28922953065e43ab8c1f90851a588ef1cb2001be6efbdd74c8fe9aa44807c",
+    "output_fingerprint": "dcfaf5579983d95e36cb26e25853adca1d8eb80820421b28797499aa24faaa18",
     "source_commit": "b661440d82a389dc8c126a24e3adf0cc7435be5e",
     "source_fingerprint": "a669622667f3791ed94761c93f43106c888b4e2edcc84950da791e6cda2123c2",
     "source_id": "555089bfb55d6917f955a22f9a6a6a2b4de9e99d:multiple_choice_statements/pcr_components.yml",
@@ -4144,7 +4144,7 @@
     "source_updated": "2026-08-19"
   },
   "molecular_biology/topic05/bbq-TFMS-pcr_primers-questions.txt": {
-    "output_fingerprint": "5c8429d95a15e3177477eb350ec712060a15f0e6378237bf9dafe76796194f3d",
+    "output_fingerprint": "6dd7381c50515a768fca26e3ffe6eaf7e61f5eef6f371901a94e8478d2d88cc1",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "ad7bdc3a753bcbb473cd52364b97d9dbe5f2c0962ddf83fea6e288dc1ec32ee2",
     "source_id": "555089bfb55d6917f955a22f9a6a6a2b4de9e99d:multiple_choice_statements/pcr_primers.yml",
@@ -4152,7 +4152,7 @@
     "source_updated": "2026-11-09"
   },
   "molecular_biology/topic05/bbq-TFMS-pcr_step_order-questions.txt": {
-    "output_fingerprint": "8703b4b9c2d89bfaf717ed20830a1568360e0e547351a92582d107db1c49d639",
+    "output_fingerprint": "b139157d0c973eda12bcfa3c9d0d2d62beb79f616e8faaa5d9cebf0a83bfccf6",
     "source_commit": "b661440d82a389dc8c126a24e3adf0cc7435be5e",
     "source_fingerprint": "b939d8c4351b5e830d44da7f78c6c49689ce2e4603c6f816f45034847aa1a8cf",
     "source_id": "555089bfb55d6917f955a22f9a6a6a2b4de9e99d:multiple_choice_statements/pcr_step_order.yml",
@@ -4160,7 +4160,7 @@
     "source_updated": "2026-08-19"
   },
   "molecular_biology/topic05/bbq-consensus_sequence_FIB-arbitrary_code-questions.txt": {
-    "output_fingerprint": "792be4e6b7f509c5b30df1d1fd21dcbc89375d1b7c0d1e1412eb57efeb2390db",
+    "output_fingerprint": "d0f53e80ddd2943e2d0399efce9b97e537df492be58e30d2d3a497ab63e0d3ee",
     "source_commit": "14228a34abddf89f967e018d51fad808ee55e8fa",
     "source_fingerprint": "f4f953c95e69a2c8a3e16db3725cca75ff0bd45909cbb6938232174d99d6575d",
     "source_id": "fd3c99a5f1d5e66572712acaeeac1eb50fb212b4:consensus_sequence_easy.py",
@@ -4168,7 +4168,7 @@
     "source_updated": "2026-01-19"
   },
   "molecular_biology/topic05/bbq-consensus_sequence_FIB-easy-questions.txt": {
-    "output_fingerprint": "9f13643646cbbce2315021612402677e70321cc2838e29ceffabe4324a613268",
+    "output_fingerprint": "a4a402788ad272cfc0a2b1f3365efc1af1b33420dec76f539eee86122a1c6374",
     "source_commit": "14228a34abddf89f967e018d51fad808ee55e8fa",
     "source_fingerprint": "f145e26d847a4100ab4674c46294c25063ba2131af98249b32ada7e1b11c70a3",
     "source_id": "fd3c99a5f1d5e66572712acaeeac1eb50fb212b4:consensus_sequence_easy.py",
@@ -4176,7 +4176,7 @@
     "source_updated": "2026-01-19"
   },
   "molecular_biology/topic05/bbq-consensus_sequence_FIB-hard-questions.txt": {
-    "output_fingerprint": "553ead494c244c09ed37636d5436d21c84fdf011609d1e6b8f2dee82366f6dbb",
+    "output_fingerprint": "f409d5f92f1ed087a958a46304fc6d7403c7d8caa9804c61ae720ab4efae516d",
     "source_commit": "14228a34abddf89f967e018d51fad808ee55e8fa",
     "source_fingerprint": "6d0e89161801f0c4971ec3ccb7ad3bf9149dfe7db7ef084eb231d6cdf6f3d6a7",
     "source_id": "fd3c99a5f1d5e66572712acaeeac1eb50fb212b4:consensus_sequence_easy.py",
@@ -4184,7 +4184,7 @@
     "source_updated": "2026-01-19"
   },
   "molecular_biology/topic05/bbq-consensus_sequence_MC-questions.txt": {
-    "output_fingerprint": "01feb5496b43ed8b7471223dbf7144b2452204ff9876e55d98315c4ecdc87393",
+    "output_fingerprint": "d0fed547744d61e1d1350993573a1b51978f2e35e991ec0c78814a27739d64f5",
     "source_commit": "14228a34abddf89f967e018d51fad808ee55e8fa",
     "source_fingerprint": "458b3a29c337675dd207dbb302821bbf5a5a361d99331b565f73effead1c5004",
     "source_id": "17d8ae251318a02c24a93d68b72180a0ddea865a:biol301/consensus_sequences.py",
@@ -4192,7 +4192,7 @@
     "source_updated": "2026-01-19"
   },
   "molecular_biology/topic06/bbq-MATCH-dna_replication_enzymes-biol_301-questions.txt": {
-    "output_fingerprint": "f3f79321fd65fd7245f890d54e3f22d901dcf8958d7dfa967f75eace80b0cb34",
+    "output_fingerprint": "7ed3ba65a3082c31209aa8a0f7c344632603c5691c11b344f6da8f868bc7c756",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "1689561912c3ce8b0245bd5520a14c540ce363c56c74e4e0745ac38fc3707559",
     "source_id": "d916c873308f5ffd4794ce558c742928fe1fde64:matching_sets/dna_replication_enzymes.yml",
@@ -4200,7 +4200,7 @@
     "source_updated": "2026-11-09"
   },
   "molecular_biology/topic06/bbq-MATCH-dna_replication_enzymes-questions.txt": {
-    "output_fingerprint": "884ea86c49ca998f167d6a4b1c0e85ca7da7e0b075f8f37bd368f62f7cc5e62d",
+    "output_fingerprint": "48934cd0ba3e899ca2ec5b1c09b8f5334f81be56ce05a87d307652081d640326",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "08e9963cccf5d051890a12c366d9616957e15e2e9917dd7471ecf157698e637b",
     "source_id": "d916c873308f5ffd4794ce558c742928fe1fde64:matching_sets/dna_replication_enzymes.yml",
@@ -4208,7 +4208,7 @@
     "source_updated": "2026-11-09"
   },
   "molecular_biology/topic06/bbq-TFMS-dna_replication-biol_301-questions.txt": {
-    "output_fingerprint": "12f68a276957361a567ce8215a560e998cb1313cfec38d7a2947421a04b724d5",
+    "output_fingerprint": "a49515131f208680f34f8ff1fdf31cf57d3158a68904b55cccfc1fdd62ca59bb",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "7a6dd208df8ec9e535e61d2d80765453db7f52aa1ae0c2803a6c9f9ab6fd1627",
     "source_id": "2b71d56e79175442e7111027f6255f592310e78d:multiple_choice_statements/dna_replication.yml",
@@ -4216,7 +4216,7 @@
     "source_updated": "2026-11-09"
   },
   "molecular_biology/topic06/bbq-TFMS-dna_replication-questions.txt": {
-    "output_fingerprint": "794fa2e6d630687c4f806e6c4ae7e7cb8d7f970fd111b121bf35b2b61f2f72fb",
+    "output_fingerprint": "4d1d86fec0f8bfd989b49592736f848486a2a097fe3ec4d4acdef7c372be03c1",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "fdfa7db64bf33c1487b05c86f46948248e4898cb208c819f17fdf683679140da",
     "source_id": "2b71d56e79175442e7111027f6255f592310e78d:multiple_choice_statements/dna_replication.yml",
@@ -4224,7 +4224,7 @@
     "source_updated": "2026-11-09"
   },
   "molecular_biology/topic06/bbq-TFMS-leading_v_lagging_strand-questions.txt": {
-    "output_fingerprint": "18435df97ce9090277d91ceba257be655f3b37d36843f693fcbee9fd8572f660",
+    "output_fingerprint": "2a774c27627bafea6943b2deb024fce05bb240e097b8649e902c45f738438764",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "bef7260228d6c7f5f6693144fd287a87912a9d9edef0b4a5fcb757c10e7ddc35",
     "source_id": "1f0d3637bdc8d7eff9b795025142e323a3c9d9ce:multiple_choice_statements/leading_v_lagging_strand.yml",
@@ -4232,7 +4232,7 @@
     "source_updated": "2026-11-09"
   },
   "molecular_biology/topic06/bbq-TFMS-proofreading-questions.txt": {
-    "output_fingerprint": "be2a80cc7b836414b953339cfe362f94b9069222ae88f35863edb2d3b60efcee",
+    "output_fingerprint": "588d6b20484d3b1549844eb2e56c87f5b750a2632639fae506f7c55ede11d659",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "e51c9834b922ac174e0a1f92b8c73a927f7fedf8d6da6cf4109e0b4be79ca63a",
     "source_id": "2ffcd19828acee849be1e95af74ae0a3902d8bd5:multiple_choice_statements/proofreading.yml",
@@ -4240,7 +4240,7 @@
     "source_updated": "2026-11-09"
   },
   "molecular_biology/topic06/bbq-WOMC-dna_replication_enzymes-biol_301-questions.txt": {
-    "output_fingerprint": "0ed660260ec4c0b822f2122242bf987012e1b17f02db914f0b35743c5a0c0660",
+    "output_fingerprint": "482570e407276faa716dfd3ce71e3a5d6c75bc555b156ab31341e4f307827a03",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "1689561912c3ce8b0245bd5520a14c540ce363c56c74e4e0745ac38fc3707559",
     "source_id": "d916c873308f5ffd4794ce558c742928fe1fde64:matching_sets/dna_replication_enzymes.yml",
@@ -4248,7 +4248,7 @@
     "source_updated": "2026-11-09"
   },
   "molecular_biology/topic06/bbq-WOMC-dna_replication_enzymes-questions.txt": {
-    "output_fingerprint": "58fe4fe67818ebb3e49c19aaf5235dc88573305b9ae8fb3343cf86f133778f16",
+    "output_fingerprint": "de420755ce6538b4f59db8a08c43030065dd8ea3ed83cd77bb645b4ea6afb4c4",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "08e9963cccf5d051890a12c366d9616957e15e2e9917dd7471ecf157698e637b",
     "source_id": "d916c873308f5ffd4794ce558c742928fe1fde64:matching_sets/dna_replication_enzymes.yml",
@@ -4256,7 +4256,7 @@
     "source_updated": "2026-11-09"
   },
   "molecular_biology/topic07/bbq-enhancer_gene_expression-questions.txt": {
-    "output_fingerprint": "3c0553e627f07453f95a5fb210b48eadc9a743f0f6a0e0b525202d9bd2553359",
+    "output_fingerprint": "7489bfcbc7c97f1e5eab19c13a7f3699af9fb78bd4febcfb38105f56bf6a0076",
     "source_commit": "6c513cc834dd2a352c94bde086e1a6389e2aaf58",
     "source_fingerprint": "6767be22c6c57103251258bb77861e82b7eeb8f7079eac88aa9ddeedfc81dfd2",
     "source_id": "80420db04e8cee54dfd261722553d4ac8ddb2f33:molecular_biology-problems/enhancer_gene_expression.py",
@@ -4264,7 +4264,7 @@
     "source_updated": "2026-12-06"
   },
   "molecular_biology/topic07/bbq-rna_transcribe-FIB-directionless-len_9-questions.txt": {
-    "output_fingerprint": "24238bf99d47dfac23095d4687540fffe8ec71d415e6bc0cde372704b721fb8e",
+    "output_fingerprint": "a7f18897f68ea0f71c9e879b07f1f9d2b87b6b4db2716ef145ad6a73f5b3accc",
     "source_commit": "ff42bcac92a5818530d4c72876b78ff20669d787",
     "source_fingerprint": "4c8c7652f45033a8c461f56c590e57bd7c8414e129aacf1c444188e87a4aea1a",
     "source_id": "ff42bcac92a5818530d4c72876b78ff20669d787:problems/molecular_biology-problems/rna_transcribe.py",
@@ -4272,7 +4272,7 @@
     "source_updated": "2026-09-28"
   },
   "molecular_biology/topic07/bbq-rna_transcribe-FIB-prime-len_9-questions.txt": {
-    "output_fingerprint": "4b910c3f5a30c6b83adabbbadb9ffd7f00a9d1d03cfd678b39f643cc76100589",
+    "output_fingerprint": "83f3dfc8a57e917e8f51d3755be9d58708aa59ad00a0fd4f95b34a201eaa8270",
     "source_commit": "ff42bcac92a5818530d4c72876b78ff20669d787",
     "source_fingerprint": "4c8c7652f45033a8c461f56c590e57bd7c8414e129aacf1c444188e87a4aea1a",
     "source_id": "ff42bcac92a5818530d4c72876b78ff20669d787:problems/molecular_biology-problems/rna_transcribe.py",
@@ -4280,7 +4280,7 @@
     "source_updated": "2026-09-28"
   },
   "molecular_biology/topic07/bbq-rna_transcribe-MC-prime-len_9-questions.txt": {
-    "output_fingerprint": "6c73193934d559ba3ee536eec818b66548f8382bd7bb746a587d6a48081a63bd",
+    "output_fingerprint": "4b06f69d9419c8f22633a8618b5549155cab8325b7f4a8963d23af3510b25399",
     "source_commit": "ff42bcac92a5818530d4c72876b78ff20669d787",
     "source_fingerprint": "4c8c7652f45033a8c461f56c590e57bd7c8414e129aacf1c444188e87a4aea1a",
     "source_id": "ff42bcac92a5818530d4c72876b78ff20669d787:problems/molecular_biology-problems/rna_transcribe.py",
@@ -4288,7 +4288,7 @@
     "source_updated": "2026-09-28"
   },
   "molecular_biology/topic08/bbq-TFMS-intron_splicing-questions.txt": {
-    "output_fingerprint": "8b0d645662ba31429a462c3a9c1f93c4618b09966d9bdc9619376862609de287",
+    "output_fingerprint": "cd3ae449a16494007b2c64c6ee132cc40d6080243e46705054cfdf07711c75ea",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "e4018f37b882c4c0be34e76b1d1f3cbc1664854c4e2c6e7bd3011aeccbb879db",
     "source_id": "f564a7c5a58ff28e7b5ca493c55ab9ba5e423f79:multiple_choice_statements/intron_splicing.yml",
@@ -4296,7 +4296,7 @@
     "source_updated": "2026-11-09"
   },
   "molecular_biology/topic08/bbq-TFMS-mRNA_processing-questions.txt": {
-    "output_fingerprint": "18b5e0a4ef1c3f171a3168f7485265e49d37a2c4600cd6b9d445dcc41209f6ed",
+    "output_fingerprint": "3a4cc80e9bbe73bfa427823604540ff45d87c0b880ec40b8ac72e9713a2b1429",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "1052ca59a0a8d21440d10b620b9ab316a0e704f65985d5aae2fac77b827b0214",
     "source_id": "74f51813be1bfc18ecb8430cda7a51fd221dcc7e:multiple_choice_statements/mRNA_processing.yml",
@@ -4304,7 +4304,7 @@
     "source_updated": "2026-11-09"
   },
   "molecular_biology/topic08/bbq-exon_splicing-questions.txt": {
-    "output_fingerprint": "c48e1bfa79718850f9b35a5ebe9007de6f573550ef641f88cadb403dcee4b50f",
+    "output_fingerprint": "f59cd34ff62ba2bd97f8cf3ff61e47a3b912c28e36b7a2136361c21d1c367ede",
     "source_commit": "6c513cc834dd2a352c94bde086e1a6389e2aaf58",
     "source_fingerprint": "b79115639678bed476f02be9477bd942a7c2aa35f72eaf985ea2145126bceb55",
     "source_id": "3c9f864bf9a4b2e385ebb543666680262eebd59d:molecular_biology-problems/exon_splicing.py",
@@ -4312,7 +4312,7 @@
     "source_updated": "2026-12-06"
   },
   "molecular_biology/topic09/bbq-MATCH-central_dogma_terms-questions.txt": {
-    "output_fingerprint": "e4fe92f0145aec3631d52e8c01a47904030ee93d157c19fe55b428ec0c9c8f9f",
+    "output_fingerprint": "58556b53948070fd8e6e5918ef72316f5b6ab2de1565b44d26937a899dd52822",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "79b09c2a8466d3506d14cf852b0bd51c4f1fbea15aa6357cbda53ced3b342774",
     "source_id": "9c7665ccc19d446f30532985ab448a6cd491ceb2:matching_sets/central_dogma_terms.yml",
@@ -4320,7 +4320,7 @@
     "source_updated": "2026-11-09"
   },
   "molecular_biology/topic09/bbq-TFMS-g-u_wobble-questions.txt": {
-    "output_fingerprint": "a744e77ce483c463e4b3512c00a603356867b97507fb528379901b37a6837ba2",
+    "output_fingerprint": "2b72eb9acc2d085e3897450cbc2d8bf97e8966123f7de15e577abb03f903e333",
     "source_commit": "3dbf5745973d46b40629c35bd69f0587bddb45f6",
     "source_fingerprint": "70bf21c5d665fa27b560230664e9c679940f391ac5876639931ace28cb1266c2",
     "source_id": "7c9511707e65b8e18e0cb381de56cf82863ac42e:multiple_choice_statements/g-u_wobble.yml",
@@ -4328,7 +4328,7 @@
     "source_updated": "2026-09-23"
   },
   "molecular_biology/topic09/bbq-TFMS-translation_accuracy-questions.txt": {
-    "output_fingerprint": "39bd597ce49cbd99ea99475f3a1e71f525c2cf2ccefbef650b88d92c3bd25735",
+    "output_fingerprint": "fe644a2897a583a5b3018d87b83284a4fe1b494318fc5432790feb36783c7997",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "bdb7a44c1f48f40feaa7e8abab998181514533a75db0b26661a145d7032ade23",
     "source_id": "67fd1075044d1a166d4af0b72da35f6d10975f8d:multiple_choice_statements/translation_accuracy.yml",
@@ -4336,7 +4336,7 @@
     "source_updated": "2026-11-09"
   },
   "molecular_biology/topic09/bbq-WOMC-central_dogma_terms-questions.txt": {
-    "output_fingerprint": "7801d7fad2942880f6ed2f2926d8150da21f2400969ba81bd475ad7a5531baa6",
+    "output_fingerprint": "2058f9901af3e793ff4ae3a84a840c37347fafcced52dfa2d6ad66907c8796fb",
     "source_commit": "c239bb43c5ce59d412ca57250f4b73a6263564ad",
     "source_fingerprint": "79b09c2a8466d3506d14cf852b0bd51c4f1fbea15aa6357cbda53ced3b342774",
     "source_id": "9c7665ccc19d446f30532985ab448a6cd491ceb2:matching_sets/central_dogma_terms.yml",
@@ -4344,15 +4344,15 @@
     "source_updated": "2026-11-09"
   },
   "molecular_biology/topic09/bbq-translate_genetic_code-10_aa-questions.txt": {
-    "output_fingerprint": "c8df73c3f7d3c54c950213378e5f50693316f7a0258a1d7fd8ae2ce1bb54e2bd",
-    "source_commit": "af123aeb148e02c6335cca1489fb509e9682344c",
-    "source_fingerprint": "9d5f9fe727fbffa7f9c5408f059a7b7b769034d9341b810bdc8ce4625278aee1",
+    "output_fingerprint": "300d4eefbc49b3f329536ab3fa49dc4a7a4569aef42f6a02920129f0fa3d69ab",
+    "source_commit": "b7e881fa970ba58f8e3d97c7c1266e26ac65f968",
+    "source_fingerprint": "3becd0b0609cd4772cb1cd2c33bcdd08d1a3cd4aae05cfccac1e5841b6e4583c",
     "source_id": "2c70a31db4fa88a77049efc7ac13303384aca588:molecular_biology-problems/translate_genetic_code.py",
     "source_path": "problems/molecular_biology-problems/translate_genetic_code.py",
-    "source_updated": "2026-09-28"
+    "source_updated": "2026-12-10"
   },
   "molecular_biology/topic10/bbq-beadle_tatum-metabolic_pathway-5_metabolites-questions.txt": {
-    "output_fingerprint": "314983e3e54282b6d01bcef81e77f96d4c73b628cb5e4d7dcf0369fd110f7d5f",
+    "output_fingerprint": "fe937e06549ab29997ecef5a7070c5c2b413490d9501d5af77c655a0e501e9a2",
     "source_commit": "7916e807ef90d741d849d520515f131f6a811aa5",
     "source_fingerprint": "ae8bddb0c0c9cbfcb8c074b0cdb03bc1ae17f080bfc47e5e8dfcc86d4b7db66c",
     "source_id": "e66a6538b317fd9a0b74785fa9319f090b9f3363:molecular_biology-problems/metabolic_pathway.py",
@@ -4360,7 +4360,7 @@
     "source_updated": "2026-10-12"
   },
   "molecular_biology/topic10/bbq-mutant_screen-fib-4_metabolites-questions.txt": {
-    "output_fingerprint": "5f91c708cf98728dd061f51d0e9c0bcc94afca1a41e1dcb39207bcfa19ef121e",
+    "output_fingerprint": "3f768293b2efd0e98a60c19a2110e22f72b043d4c65bea190e84df8e0c621b83",
     "source_commit": "b3107fada391e20de5d407f24d0994bfd39b3476",
     "source_fingerprint": "9a33f3a5b3fdd1a8c98f85607e01ba0bf35cc2ded579f80f9cc41b85ad2926bc",
     "source_id": "e3bc01df2f37207e7f62eeba18de594123f49be2:mutant_screen.py",

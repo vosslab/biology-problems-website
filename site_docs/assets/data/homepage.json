@@ -4248,7 +4248,7 @@
       "name": "RNA and DNA Differences (Helix Forms and Charge Included)",
       "subject": "Molecular Biology",
       "topic": "DNA Structure",
-      "updated": "2026-11-09",
+      "updated": "2026-12-09",
       "url": "molecular_biology/topic02/#TFMS-rna_v_dna-button-container"
     },
     {
@@ -4259,7 +4259,7 @@
       "name": "DNA Base Composition Using Chargaff's Rules (5 Choices)",
       "subject": "Molecular Biology",
       "topic": "DNA Structure",
-      "updated": "2026-12-06",
+      "updated": "2026-12-09",
       "url": "molecular_biology/topic02/#chargaff_dna_percent-5_choices-button-container"
     },
     {
@@ -4270,7 +4270,7 @@
       "name": "Complementary DNA Sequences (Directionless)",
       "subject": "Molecular Biology",
       "topic": "DNA Structure",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "molecular_biology/topic02/#complementary_sequences-mc-directionless-button-container"
     },
     {
@@ -4336,7 +4336,7 @@
       "name": "Restriction Fragment Sizes from Linear DNA Maps (12 kb, 3 Sites, Isolated Fragment)",
       "subject": "Molecular Biology",
       "topic": "Manipulation of Nucleic Acids",
-      "updated": "2026-12-06",
+      "updated": "2026-12-15",
       "url": "molecular_biology/topic04/#linear_digest-len_12-sites_3-fragment-button-container"
     },
     {
@@ -4710,7 +4710,7 @@
       "name": "Peptide Sequences from mRNA Using the Genetic Code (10 Amino Acids)",
       "subject": "Molecular Biology",
       "topic": "Translation",
-      "updated": "2026-09-28",
+      "updated": "2026-12-10",
       "url": "molecular_biology/topic09/#translate_genetic_code-10_aa-button-container"
     },
     {
@@ -6693,6 +6693,13 @@
     },
     {
       "date": "2026-12-10",
+      "name": "Peptide Sequences from mRNA Using the Genetic Code (10 Amino Acids)",
+      "subject": "Molecular Biology",
+      "topic": "Translation",
+      "url": "molecular_biology/topic09/#translate_genetic_code-10_aa-button-container"
+    },
+    {
+      "date": "2026-12-10",
       "name": "Monoploid and Haploid Numbers from Chromosome Counts",
       "subject": "Genetics",
       "topic": "Chromosomal Disorders",
@@ -6711,13 +6718,6 @@
       "subject": "Genetics",
       "topic": "Population Genetics",
       "url": "genetics/topic10/#hardy_weinberg_mc_type-button-container"
-    },
-    {
-      "date": "2026-12-10",
-      "name": "Genetic Code Translation of mRNA into Five-Amino-Acid Peptides (5 Choices)",
-      "subject": "Biotechnology",
-      "topic": "Biotech Basics and Central Dogma",
-      "url": "biotechnology/topic01/#translate_genetic_code-MC-5_aa-5_choices-button-container"
     },
     {
       "date": "2026-12-10",
